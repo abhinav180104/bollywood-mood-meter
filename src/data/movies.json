@@ -14,10 +14,10 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "aashiqui"
+      "aashiqui",
+      "sukoon"
     ],
-    "intensity": 18,
+    "intensity": 85,
     "synopsis": "A mistaken dabba delivery sparks a quiet, handwritten friendship between two lonely Mumbai souls. Its unhurried rhythm, warm food imagery, and gentle ache make it pure low-intensity sukoon.",
     "tags": [
       "Slow Burn",
@@ -26,8 +26,8 @@
       "Comfort Watch"
     ],
     "moodProfile": {
-      "sukoon": 18,
-      "aashiqui": 28
+      "aashiqui": 52,
+      "sukoon": 85
     }
   },
   {
@@ -45,11 +45,11 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "hasna",
-      "safar"
+      "safar",
+      "sukoon"
     ],
-    "intensity": 44,
+    "intensity": 52,
     "synopsis": "An irritable father, his fiercely independent daughter, and a philosophical cab owner take a road trip to Kolkata. Effortlessly funny and deeply affectionate, it hits the sweet spot of balanced feel-good cinema.",
     "tags": [
       "Family Warmth",
@@ -58,9 +58,9 @@
       "Great Soundtrack"
     ],
     "moodProfile": {
-      "sukoon": 44,
-      "hasna": 58,
-      "safar": 40
+      "hasna": 74,
+      "safar": 68,
+      "sukoon": 52
     }
   },
   {
@@ -78,10 +78,10 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "aansu"
+      "aansu",
+      "sukoon"
     ],
-    "intensity": 52,
+    "intensity": 58,
     "synopsis": "A quiet homemaker enrolls in an English-speaking class in New York to reclaim her confidence. Sridevi's luminous performance delivers a balanced, heartwarming triumph that leaves you smiling.",
     "tags": [
       "Self-Respect",
@@ -90,8 +90,8 @@
       "Iconic Comeback"
     ],
     "moodProfile": {
-      "sukoon": 52,
-      "aansu": 62
+      "aansu": 54,
+      "sukoon": 58
     }
   },
   {
@@ -100,7 +100,7 @@
     "year": 2017,
     "runtime": "2h 5m",
     "runtimeMinutes": 125,
-    "imdbRating": 7.1,
+    "imdbRating": 7.2,
     "director": "Tanuja Chandra",
     "cast": [
       "Irrfan Khan",
@@ -109,11 +109,11 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "aashiqui",
-      "safar"
+      "safar",
+      "sukoon"
     ],
-    "intensity": 28,
+    "intensity": 48,
     "synopsis": "Two mismatched thirty-somethings meet on a dating app and embark on a quirky train journey to visit his exes. Breezy, mature, and wonderfully low-key, it wraps you in easygoing comfort.",
     "tags": [
       "Mature Romance",
@@ -122,17 +122,17 @@
       "Irrfan Magic"
     ],
     "moodProfile": {
-      "sukoon": 28,
-      "aashiqui": 38,
-      "safar": 16
+      "aashiqui": 62,
+      "safar": 72,
+      "sukoon": 48
     }
   },
   {
     "id": "bajarangi-bhaijaan-2015",
     "title": "Bajrangi Bhaijaan",
     "year": 2015,
-    "runtime": "2h 43m",
-    "runtimeMinutes": 163,
+    "runtime": "2h 39m",
+    "runtimeMinutes": 159,
     "imdbRating": 8.1,
     "director": "Kabir Khan",
     "cast": [
@@ -142,11 +142,11 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "aansu",
-      "safar"
+      "safar",
+      "sukoon"
     ],
-    "intensity": 76,
+    "intensity": 82,
     "synopsis": "A big-hearted devotee crosses borders against all odds to reunite a mute Pakistani girl with her family. Big emotions, soaring music, and a crowd-pleasing finale deliver peak feel-good catharsis.",
     "tags": [
       "Crowd Pleaser",
@@ -155,9 +155,9 @@
       "Great Soundtrack"
     ],
     "moodProfile": {
-      "sukoon": 76,
-      "aansu": 86,
-      "safar": 64
+      "aansu": 78,
+      "safar": 68,
+      "sukoon": 82
     }
   },
   {
@@ -166,7 +166,7 @@
     "year": 2023,
     "runtime": "2h 2m",
     "runtimeMinutes": 122,
-    "imdbRating": 8.4,
+    "imdbRating": 8.3,
     "director": "Kiran Rao",
     "cast": [
       "Nitanshi Goel",
@@ -176,10 +176,10 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "hasna"
+      "hasna",
+      "sukoon"
     ],
-    "intensity": 68,
+    "intensity": 80,
     "synopsis": "Two young brides accidentally get swapped on a train in rural India, sparking a joyful journey of self-discovery. Bursting with charm, gentle satire, and radiant optimism, it's high-spirit sukoon.",
     "tags": [
       "Social Satire",
@@ -188,8 +188,8 @@
       "2020s Gem"
     ],
     "moodProfile": {
-      "sukoon": 68,
-      "hasna": 78
+      "hasna": 74,
+      "sukoon": 80
     }
   },
   {
@@ -198,20 +198,19 @@
     "year": 2023,
     "runtime": "2h 27m",
     "runtimeMinutes": 147,
-    "imdbRating": 8.8,
+    "imdbRating": 8.7,
     "director": "Vidhu Vinod Chopra",
     "cast": [
       "Vikrant Massey",
       "Medha Shankr",
       "Anant V Joshi"
     ],
-    "primaryMood": "sukoon",
+    "primaryMood": "josh",
     "moods": [
-      "sukoon",
-      "josh",
-      "aansu"
+      "aansu",
+      "josh"
     ],
-    "intensity": 84,
+    "intensity": 94,
     "synopsis": "Based on a true story of relentless grit, a village boy refuses to give up on his UPSC dream. Its soaring, hard-earned triumph delivers peak emotional warmth and pure inspiration.",
     "tags": [
       "True Story",
@@ -220,9 +219,8 @@
       "Zero to Hero"
     ],
     "moodProfile": {
-      "sukoon": 84,
-      "josh": 94,
-      "aansu": 72
+      "aansu": 72,
+      "josh": 94
     }
   },
   {
@@ -239,12 +237,12 @@
       "Shweta Tripathi",
       "Sanjay Mishra"
     ],
-    "primaryMood": "aashiqui",
+    "primaryMood": "aansu",
     "moods": [
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 30,
+    "intensity": 32,
     "synopsis": "By the ghats of Varanasi, two parallel lives navigate caste, grief, and fragile first love. Delicate, poetic, and quietly devastating, it captures love at a tender, low-intensity simmer.",
     "tags": [
       "Poetic",
@@ -253,8 +251,8 @@
       "Bittersweet"
     ],
     "moodProfile": {
-      "aashiqui": 30,
-      "aansu": 40
+      "aansu": 32,
+      "aashiqui": 62
     }
   },
   {
@@ -263,19 +261,19 @@
     "year": 2018,
     "runtime": "1h 55m",
     "runtimeMinutes": 115,
-    "imdbRating": 7.5,
+    "imdbRating": 7.6,
     "director": "Shoojit Sircar",
     "cast": [
       "Varun Dhawan",
       "Banita Sandhu",
       "Gitanjali Rao"
     ],
-    "primaryMood": "aashiqui",
+    "primaryMood": "aansu",
     "moods": [
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 22,
+    "intensity": 82,
     "synopsis": "A restless hotel intern finds himself inexplicably devoted to a colleague in a coma. Stripped of melodrama, this whisper-quiet meditation on selfless care is pure, subtle romance.",
     "tags": [
       "Slow Burn",
@@ -284,8 +282,8 @@
       "Atmospheric"
     ],
     "moodProfile": {
-      "aashiqui": 22,
-      "aansu": 32
+      "aansu": 82,
+      "aashiqui": 28
     }
   },
   {
@@ -304,10 +302,9 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "safar",
       "hasna"
     ],
-    "intensity": 55,
+    "intensity": 88,
     "synopsis": "A heartbroken businessman boards a train and collides with a vivacious, runaway optimist. Effortless chemistry, iconic music, and infectious joy make it the gold standard of balanced romance.",
     "tags": [
       "Great Soundtrack",
@@ -316,9 +313,8 @@
       "Feel-Good"
     ],
     "moodProfile": {
-      "aashiqui": 55,
-      "safar": 62,
-      "hasna": 70
+      "aashiqui": 88,
+      "hasna": 76
     }
   },
   {
@@ -336,10 +332,10 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 78,
+    "intensity": 92,
     "synopsis": "An Indian Air Force pilot and a Pakistani woman share a love that defies borders and twenty-two years of separation. Lush, timeless, and operatic, it's peak classic Bollywood romance.",
     "tags": [
       "Epic Romance",
@@ -348,8 +344,8 @@
       "Cross-Border"
     ],
     "moodProfile": {
-      "aashiqui": 78,
-      "aansu": 88
+      "aansu": 84,
+      "aashiqui": 92
     }
   },
   {
@@ -358,7 +354,7 @@
     "year": 2011,
     "runtime": "2h 39m",
     "runtimeMinutes": 159,
-    "imdbRating": 7.7,
+    "imdbRating": 7.8,
     "director": "Imtiaz Ali",
     "cast": [
       "Ranbir Kapoor",
@@ -367,10 +363,10 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 92,
+    "intensity": 94,
     "synopsis": "A naive Delhi musician chases heartbreak to find his artistic soul, only to be consumed by aforbidden love. Fueled by A.R. Rahman's blistering score, it's an all-consuming, peak-intensity storm.",
     "tags": [
       "Great Soundtrack",
@@ -379,8 +375,8 @@
       "Tragic"
     ],
     "moodProfile": {
-      "aashiqui": 92,
-      "aansu": 95
+      "aansu": 88,
+      "aashiqui": 94
     }
   },
   {
@@ -398,10 +394,10 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 88,
+    "intensity": 95,
     "synopsis": "Set against the valleys of Kashmir, two star-crossed lovers spiral from playful longing into feverish obsession. Its intoxicating second half delivers raw, peak-level romantic intensity.",
     "tags": [
       "Cult Classic",
@@ -410,8 +406,8 @@
       "Obsessive Love"
     ],
     "moodProfile": {
-      "aashiqui": 88,
-      "aansu": 95
+      "aansu": 88,
+      "aashiqui": 95
     }
   },
   {
@@ -430,10 +426,10 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "sukoon",
-      "hasna"
+      "hasna",
+      "sukoon"
     ],
-    "intensity": 48,
+    "intensity": 82,
     "synopsis": "A charming, deaf-mute prankster in 1970s Darjeeling navigates love with two very different women. Playful, Chaplinesque, and tender, it balances whimsy and romance effortlessly.",
     "tags": [
       "Whimsical",
@@ -442,9 +438,9 @@
       "Heartwarming"
     ],
     "moodProfile": {
-      "aashiqui": 48,
-      "sukoon": 74,
-      "hasna": 42
+      "aashiqui": 82,
+      "hasna": 62,
+      "sukoon": 76
     }
   },
   {
@@ -462,10 +458,10 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "sukoon"
+      "aansu",
+      "josh"
     ],
-    "intensity": 85,
+    "intensity": 95,
     "synopsis": "A disgraced hockey star coaches a fractured women's national team to World Cup glory. Every training montage and match builds to goosebump-inducing, peak-intensity sports euphoria.",
     "tags": [
       "Sports Drama",
@@ -474,8 +470,8 @@
       "Iconic"
     ],
     "moodProfile": {
-      "josh": 85,
-      "sukoon": 95
+      "aansu": 64,
+      "josh": 95
     }
   },
   {
@@ -493,10 +489,10 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aansu"
+      "aansu",
+      "josh"
     ],
-    "intensity": 80,
+    "intensity": 90,
     "synopsis": "The soaring biopic of 'The Flying Sikh' Milkha Singh, tracing his journey from Partition trauma to Olympic tracks. Relentless grit and thunderous music make it pure high-octane motivation.",
     "tags": [
       "Biopic",
@@ -505,8 +501,8 @@
       "Great Soundtrack"
     ],
     "moodProfile": {
-      "josh": 80,
-      "aansu": 90
+      "aansu": 68,
+      "josh": 90
     }
   },
   {
@@ -524,10 +520,9 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "josh"
     ],
-    "intensity": 90,
+    "intensity": 95,
     "synopsis": "Indian special forces plan and execute a covert cross-border operation in tight, tactical chapters. Razor-sharp pacing and relentless tension keep your adrenaline pinned at maximum.",
     "tags": [
       "Military Action",
@@ -536,8 +531,7 @@
       "How's The Josh"
     ],
     "moodProfile": {
-      "josh": 90,
-      "dimag": 95
+      "josh": 95
     }
   },
   {
@@ -555,11 +549,10 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
       "aansu",
-      "sukoon"
+      "josh"
     ],
-    "intensity": 78,
+    "intensity": 92,
     "synopsis": "A stubborn former wrestler trains his daughters in rural Haryana to become world-class champions. Grounded, fiercely exciting, and emotionally earned, it's peak crowd-roaring cinema.",
     "tags": [
       "Wrestling",
@@ -568,9 +561,8 @@
       "Empowering"
     ],
     "moodProfile": {
-      "josh": 78,
-      "aansu": 88,
-      "sukoon": 66
+      "aansu": 65,
+      "josh": 92
     }
   },
   {
@@ -591,7 +583,7 @@
       "josh",
       "safar"
     ],
-    "intensity": 54,
+    "intensity": 86,
     "synopsis": "An aimless young man joins the Indian Army on a whim and discovers his true calling on the icy peaks of Kargil. Its steady, coming-of-age arc delivers balanced, deeply satisfying inspiration.",
     "tags": [
       "Coming of Age",
@@ -600,8 +592,8 @@
       "Great Soundtrack"
     ],
     "moodProfile": {
-      "josh": 54,
-      "safar": 64
+      "josh": 86,
+      "safar": 58
     }
   },
   {
@@ -619,10 +611,9 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aansu"
+      "josh"
     ],
-    "intensity": 58,
+    "intensity": 82,
     "synopsis": "A small-town dreamer bends the rules of 1950s–80s India to build an industrial empire. Sweeping ambition, sharp boardroom drama, and Rahman's music create a balanced, engrossing rise.",
     "tags": [
       "Ambition",
@@ -631,8 +622,7 @@
       "Powerhouse Acting"
     ],
     "moodProfile": {
-      "josh": 58,
-      "aansu": 68
+      "josh": 82
     }
   },
   {
@@ -663,7 +653,7 @@
     ],
     "moodProfile": {
       "josh": 29,
-      "sukoon": 39
+      "sukoon": 65
     }
   },
   {
@@ -684,7 +674,7 @@
       "hasna",
       "purane-din"
     ],
-    "intensity": 86,
+    "intensity": 96,
     "synopsis": "Three perpetually broke roommates intercept a wrong-number ransom call and hatch a disastrous get-rich-quick scheme. Iconic dialogue and escalating chaos make it peak, timeless slapstick.",
     "tags": [
       "Cult Comedy",
@@ -693,8 +683,8 @@
       "Paresh Rawal"
     ],
     "moodProfile": {
-      "hasna": 86,
-      "purane-din": 95
+      "hasna": 96,
+      "purane-din": 78
     }
   },
   {
@@ -713,11 +703,11 @@
     ],
     "primaryMood": "hasna",
     "moods": [
+      "aansu",
       "hasna",
-      "sukoon",
-      "safar"
+      "sukoon"
     ],
-    "intensity": 60,
+    "intensity": 88,
     "synopsis": "Two friends search for their missing college buddy while reliving their rebellious engineering days. Blending belly laughs with heartfelt life lessons, it's balanced comedy perfection.",
     "tags": [
       "College Life",
@@ -726,9 +716,9 @@
       "All-Time Favorite"
     ],
     "moodProfile": {
-      "hasna": 60,
-      "sukoon": 72,
-      "safar": 54
+      "aansu": 66,
+      "hasna": 88,
+      "sukoon": 74
     }
   },
   {
@@ -737,7 +727,7 @@
     "year": 2003,
     "runtime": "2h 36m",
     "runtimeMinutes": 156,
-    "imdbRating": 8.1,
+    "imdbRating": 8.2,
     "director": "Rajkumar Hirani",
     "cast": [
       "Sanjay Dutt",
@@ -749,7 +739,7 @@
       "hasna",
       "sukoon"
     ],
-    "intensity": 55,
+    "intensity": 86,
     "synopsis": "A lovable Mumbai goon enrolls in medical college to make his father proud,armed with 'jadoo ki jhappi' instead of textbooks. Warm, witty, and endlessly quotable.",
     "tags": [
       "Jadoo Ki Jhappi",
@@ -758,8 +748,8 @@
       "Satire"
     ],
     "moodProfile": {
-      "hasna": 55,
-      "sukoon": 65
+      "hasna": 86,
+      "sukoon": 82
     }
   },
   {
@@ -779,10 +769,9 @@
     "primaryMood": "hasna",
     "moods": [
       "hasna",
-      "purane-din",
-      "sukoon"
+      "purane-din"
     ],
-    "intensity": 25,
+    "intensity": 28,
     "synopsis": "A botany professor poses as a Hindi-obsessed chauffeur to prank his pompous brother-in-law. Clean, gentle, and sparkling with wordplay, it's the ultimate low-intensity comfort comedy.",
     "tags": [
       "Clean Comedy",
@@ -791,9 +780,8 @@
       "Family Watch"
     ],
     "moodProfile": {
-      "hasna": 25,
-      "purane-din": 35,
-      "sukoon": 13
+      "hasna": 28,
+      "purane-din": 85
     }
   },
   {
@@ -815,7 +803,7 @@
       "hasna",
       "purane-din"
     ],
-    "intensity": 92,
+    "intensity": 96,
     "synopsis": "Two daydreaming slackers compete to marry a millionaire heiress, stumbling into Crime Master Gogo's absurd plot. Pure, unhinged 90s madness at peak comedic intensity.",
     "tags": [
       "Cult Classic",
@@ -824,8 +812,8 @@
       "Quotable"
     ],
     "moodProfile": {
-      "hasna": 92,
-      "purane-din": 95
+      "hasna": 96,
+      "purane-din": 84
     }
   },
   {
@@ -847,7 +835,7 @@
       "hasna",
       "sukoon"
     ],
-    "intensity": 42,
+    "intensity": 80,
     "synopsis": "A retired Delhi middle-class father recruits his quirky family and a theater actor to outsmart a crooked land-grabber. Smart, grounded, and dryly hilarious.",
     "tags": [
       "Delhi",
@@ -856,8 +844,8 @@
       "Ensemble Cast"
     ],
     "moodProfile": {
-      "hasna": 42,
-      "sukoon": 52
+      "hasna": 80,
+      "sukoon": 64
     }
   },
   {
@@ -875,10 +863,10 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "dimag"
+      "dimag",
+      "hasna"
     ],
-    "intensity": 72,
+    "intensity": 86,
     "synopsis": "In a small town haunted by a spirit that abducts men at night, a tailor and his friends try to survive with hilarious results. Punchy horror-comedy with sharp, high-energy laughs.",
     "tags": [
       "Horror Comedy",
@@ -887,8 +875,8 @@
       "Great Soundtrack"
     ],
     "moodProfile": {
-      "hasna": 72,
-      "dimag": 82
+      "dimag": 52,
+      "hasna": 86
     }
   },
   {
@@ -909,7 +897,7 @@
       "dimag",
       "hasna"
     ],
-    "intensity": 88,
+    "intensity": 94,
     "synopsis": "A pianist pretending to be blind 'witnesses' a murder and gets trapped in a wicked web of lies. Wickedly funny, unpredictable, and relentlessly twisty—peak mind-bending suspense.",
     "tags": [
       "Twist Ending",
@@ -918,8 +906,8 @@
       "Tabu"
     ],
     "moodProfile": {
-      "dimag": 88,
-      "hasna": 52
+      "dimag": 94,
+      "hasna": 56
     }
   },
   {
@@ -939,7 +927,7 @@
     "moods": [
       "dimag"
     ],
-    "intensity": 82,
+    "intensity": 94,
     "synopsis": "A cable operator uses his encyclopedic love of cinema to construct an airtight alibi when his family is cornered by a ruthless cop. Edge-of-your-seat cat-and-mouse brilliance.",
     "tags": [
       "Cat and Mouse",
@@ -948,7 +936,7 @@
       "Family"
     ],
     "moodProfile": {
-      "dimag": 82
+      "dimag": 94
     }
   },
   {
@@ -968,7 +956,7 @@
     "moods": [
       "dimag"
     ],
-    "intensity": 85,
+    "intensity": 90,
     "synopsis": "A pregnant woman arrives in Kolkata during Durga Puja searching for her missing husband, uncovering a chilling conspiracy. Atmospheric, taut, and capped by an unforgettable climax.",
     "tags": [
       "Kolkata",
@@ -977,7 +965,7 @@
       "Suspense"
     ],
     "moodProfile": {
-      "dimag": 85
+      "dimag": 90
     }
   },
   {
@@ -986,7 +974,7 @@
     "year": 2012,
     "runtime": "2h 20m",
     "runtimeMinutes": 140,
-    "imdbRating": 7.2,
+    "imdbRating": 7.3,
     "director": "Reema Kagti",
     "cast": [
       "Aamir Khan",
@@ -996,6 +984,7 @@
     ],
     "primaryMood": "dimag",
     "moods": [
+      "aansu",
       "dimag"
     ],
     "intensity": 30,
@@ -1007,6 +996,7 @@
       "Atmospheric"
     ],
     "moodProfile": {
+      "aansu": 62,
       "dimag": 30
     }
   },
@@ -1028,7 +1018,7 @@
       "dimag",
       "josh"
     ],
-    "intensity": 76,
+    "intensity": 84,
     "synopsis": "An ordinary man calls the Mumbai Police Commissioner with an ultimatum that paralyzes the city for four hours. Crisp, claustrophobic, and razor-sharp from start to finish.",
     "tags": [
       "Tightly Paced",
@@ -1037,8 +1027,8 @@
       "Suspense"
     ],
     "moodProfile": {
-      "dimag": 76,
-      "josh": 86
+      "dimag": 84,
+      "josh": 76
     }
   },
   {
@@ -1058,7 +1048,7 @@
     "moods": [
       "dimag"
     ],
-    "intensity": 55,
+    "intensity": 86,
     "synopsis": "A businesswoman accused of murder locks horns with a sharp defense lawyer over one evening of shifting truths. A sleek, dialogue-driven chamber mystery with balanced tension.",
     "tags": [
       "Whodunit",
@@ -1067,7 +1057,7 @@
       "Smart"
     ],
     "moodProfile": {
-      "dimag": 55
+      "dimag": 86
     }
   },
   {
@@ -1085,10 +1075,9 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "josh"
+      "dimag"
     ],
-    "intensity": 94,
+    "intensity": 85,
     "synopsis": "In a rain-drenched ancestral mansion, a man's greed leads him into the mythological womb of a cursed deity. Visually hypnotic and terrifyingly intense, it's peak folk-horror cinema.",
     "tags": [
       "Folk Horror",
@@ -1097,8 +1086,7 @@
       "Atmospheric"
     ],
     "moodProfile": {
-      "dimag": 94,
-      "josh": 95
+      "dimag": 85
     }
   },
   {
@@ -1119,7 +1107,7 @@
       "aansu",
       "sukoon"
     ],
-    "intensity": 75,
+    "intensity": 92,
     "synopsis": "An imaginative eight-year-old struggling with dyslexia is misunderstood until an art teacher unlocks his world. Deeply empathetic and tear-jerking, it delivers cathartic emotional release.",
     "tags": [
       "Tearjerker",
@@ -1128,8 +1116,8 @@
       "Great Soundtrack"
     ],
     "moodProfile": {
-      "aansu": 75,
-      "sukoon": 85
+      "aansu": 92,
+      "sukoon": 65
     }
   },
   {
@@ -1161,7 +1149,7 @@
     ],
     "moodProfile": {
       "aansu": 88,
-      "josh": 80
+      "josh": 84
     }
   },
   {
@@ -1182,7 +1170,7 @@
       "aansu",
       "safar"
     ],
-    "intensity": 52,
+    "intensity": 80,
     "synopsis": "Expelled from boarding school, a teenage poet returns to an authoritarian father and a younger half-brother he never knew. Raw, restrained, and deeply moving.",
     "tags": [
       "Coming of Age",
@@ -1191,8 +1179,8 @@
       "Father-Son"
     ],
     "moodProfile": {
-      "aansu": 52,
-      "safar": 62
+      "aansu": 80,
+      "safar": 74
     }
   },
   {
@@ -1201,7 +1189,7 @@
     "year": 2021,
     "runtime": "2h 42m",
     "runtimeMinutes": 162,
-    "imdbRating": 8.4,
+    "imdbRating": 8.3,
     "director": "Shoojit Sircar",
     "cast": [
       "Vicky Kaushal",
@@ -1213,7 +1201,7 @@
       "aansu",
       "josh"
     ],
-    "intensity": 92,
+    "intensity": 94,
     "synopsis": "A haunting, meticulously crafted portrait of revolutionary Udham Singh and the Jallianwala Bagh massacre. Unflinching and devastating, it's peak-intensity historical catharsis.",
     "tags": [
       "Historical",
@@ -1222,8 +1210,8 @@
       "Masterpiece"
     ],
     "moodProfile": {
-      "aansu": 92,
-      "josh": 95
+      "aansu": 94,
+      "josh": 55
     }
   },
   {
@@ -1241,10 +1229,9 @@
     ],
     "primaryMood": "aansu",
     "moods": [
-      "aansu",
-      "sukoon"
+      "aansu"
     ],
-    "intensity": 64,
+    "intensity": 88,
     "synopsis": "An eccentric, aging teacher fights to bring light and language to a blind-and-deaf girl's silent world. Theatrical, powerful, and deeply moving.",
     "tags": [
       "Teacher-Student",
@@ -1253,8 +1240,7 @@
       "Inspiring"
     ],
     "moodProfile": {
-      "aansu": 64,
-      "sukoon": 74
+      "aansu": 88
     }
   },
   {
@@ -1274,9 +1260,9 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "sukoon"
+      "hasna"
     ],
-    "intensity": 58,
+    "intensity": 78,
     "synopsis": "Two estranged brothers return to their Coonoor home for their grandfather's 90th birthday, where buried family secrets erupt. Honest, messy, and achingly relatable.",
     "tags": [
       "Family Drama",
@@ -1285,8 +1271,8 @@
       "Relatable"
     ],
     "moodProfile": {
-      "aansu": 58,
-      "sukoon": 68
+      "aansu": 78,
+      "hasna": 48
     }
   },
   {
@@ -1307,7 +1293,7 @@
       "aansu",
       "aashiqui"
     ],
-    "intensity": 28,
+    "intensity": 30,
     "synopsis": "A former world-famous magician, paralyzed for fourteen years, petitions for the right to die with dignity. Lush, operatic, and tender, it's a quiet, bittersweet meditation on life.",
     "tags": [
       "Poetic",
@@ -1316,8 +1302,8 @@
       "Visual Poetry"
     ],
     "moodProfile": {
-      "aansu": 28,
-      "aashiqui": 38
+      "aansu": 30,
+      "aashiqui": 58
     }
   },
   {
@@ -1336,11 +1322,11 @@
     ],
     "primaryMood": "safar",
     "moods": [
+      "hasna",
       "safar",
-      "sukoon",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 56,
+    "intensity": 95,
     "synopsis": "Three childhood friends embark on a bachelor road trip across Spain, confronting their deepest fears along the way. Sun-drenched, poetic, and liberating—the ultimate balanced wanderlust film.",
     "tags": [
       "Road Trip",
@@ -1349,9 +1335,9 @@
       "Poetry"
     ],
     "moodProfile": {
-      "safar": 56,
-      "sukoon": 68,
-      "hasna": 48
+      "hasna": 62,
+      "safar": 95,
+      "sukoon": 82
     }
   },
   {
@@ -1360,7 +1346,7 @@
     "year": 2001,
     "runtime": "3h 3m",
     "runtimeMinutes": 183,
-    "imdbRating": 8.1,
+    "imdbRating": 8,
     "director": "Farhan Akhtar",
     "cast": [
       "Aamir Khan",
@@ -1370,11 +1356,10 @@
     ],
     "primaryMood": "safar",
     "moods": [
-      "safar",
       "aashiqui",
-      "purane-din"
+      "safar"
     ],
-    "intensity": 50,
+    "intensity": 84,
     "synopsis": "Three inseparable Mumbai friends navigate love, ego, and adulthood from Goa's forts to Sydney's harbors. Fresh, witty, and timelessly cool.",
     "tags": [
       "Friendship",
@@ -1383,9 +1368,8 @@
       "Trendsetter"
     ],
     "moodProfile": {
-      "safar": 50,
-      "aashiqui": 56,
-      "purane-din": 64
+      "aashiqui": 72,
+      "safar": 84
     }
   },
   {
@@ -1403,11 +1387,11 @@
     ],
     "primaryMood": "safar",
     "moods": [
+      "hasna",
       "safar",
-      "sukoon",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 64,
+    "intensity": 90,
     "synopsis": "Jilted a day before her wedding, a sheltered Delhi girl flies solo on her honeymoon to Paris and Amsterdam. Joyful, liberating, and endlessly charming.",
     "tags": [
       "Solo Travel",
@@ -1416,9 +1400,9 @@
       "Paris"
     ],
     "moodProfile": {
-      "safar": 64,
-      "sukoon": 74,
-      "hasna": 52
+      "hasna": 76,
+      "safar": 90,
+      "sukoon": 74
     }
   },
   {
@@ -1437,10 +1421,9 @@
     "primaryMood": "safar",
     "moods": [
       "safar",
-      "sukoon",
-      "aashiqui"
+      "sukoon"
     ],
-    "intensity": 26,
+    "intensity": 84,
     "synopsis": "A spoiled Mumbai college graduate drifts through life until an aspiring writer helps him find purpose and independence. Rain-washed, gentle, and comforting—pure low-intensity coming-of-age.",
     "tags": [
       "Mumbai Rains",
@@ -1449,9 +1432,8 @@
       "Great Soundtrack"
     ],
     "moodProfile": {
-      "safar": 26,
-      "sukoon": 36,
-      "aashiqui": 14
+      "safar": 84,
+      "sukoon": 78
     }
   },
   {
@@ -1469,10 +1451,10 @@
     ],
     "primaryMood": "safar",
     "moods": [
-      "safar",
-      "aansu"
+      "aansu",
+      "safar"
     ],
-    "intensity": 78,
+    "intensity": 88,
     "synopsis": "A sheltered bride-to-be is kidnapped days before her wedding and discovers unexpected freedom on the open highways of North India. Raw, scenic, and emotionally intense.",
     "tags": [
       "Open Road",
@@ -1481,8 +1463,8 @@
       "Liberation"
     ],
     "moodProfile": {
-      "safar": 78,
-      "aansu": 88
+      "aansu": 82,
+      "safar": 88
     }
   },
   {
@@ -1491,7 +1473,7 @@
     "year": 2015,
     "runtime": "2h 19m",
     "runtimeMinutes": 139,
-    "imdbRating": 7.3,
+    "imdbRating": 7.4,
     "director": "Imtiaz Ali",
     "cast": [
       "Ranbir Kapoor",
@@ -1500,9 +1482,9 @@
     ],
     "primaryMood": "safar",
     "moods": [
-      "safar",
+      "aansu",
       "aashiqui",
-      "aansu"
+      "safar"
     ],
     "intensity": 82,
     "synopsis": "A man trapped in corporate conformity remembers who he truly is after a carefree week in Corsica. Theatrical, deeply introspective, and emotionally charged.",
@@ -1513,9 +1495,9 @@
       "Cult Favorite"
     ],
     "moodProfile": {
-      "safar": 82,
-      "aashiqui": 92,
-      "aansu": 70
+      "aansu": 72,
+      "aashiqui": 80,
+      "safar": 82
     }
   },
   {
@@ -1533,11 +1515,11 @@
     ],
     "primaryMood": "safar",
     "moods": [
+      "hasna",
       "safar",
-      "sukoon",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 24,
+    "intensity": 28,
     "synopsis": "A corpse mix-up forces a cynical IT worker, his deadpan friend, and a spirited teenager onto a road trip through Kerala. Breezy, witty, and effortlessly soothing.",
     "tags": [
       "Kerala",
@@ -1546,9 +1528,9 @@
       "Low-Key"
     ],
     "moodProfile": {
-      "safar": 24,
-      "sukoon": 34,
-      "hasna": 12
+      "hasna": 70,
+      "safar": 28,
+      "sukoon": 80
     }
   },
   {
@@ -1567,8 +1549,8 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
-      "josh"
+      "josh",
+      "purane-din"
     ],
     "intensity": 88,
     "synopsis": "Two charismatic outlaws are hired by a retired police officer to capture the ruthless dacoit Gabbar Singh. The ultimate larger-than-life Indian masala epic at peak retro intensity.",
@@ -1579,8 +1561,8 @@
       "Iconic"
     ],
     "moodProfile": {
-      "purane-din": 88,
-      "josh": 95
+      "josh": 92,
+      "purane-din": 88
     }
   },
   {
@@ -1596,12 +1578,11 @@
       "Kajol",
       "Amrish Puri"
     ],
-    "primaryMood": "purane-din",
+    "primaryMood": "aashiqui",
     "moods": [
-      "purane-din",
       "aashiqui"
     ],
-    "intensity": 62,
+    "intensity": 96,
     "synopsis": "Raj and Simran fall in love on a Eurail trip and must win over her traditional father in Punjab. Pure 90s nostalgia, iconic music, and balanced romantic charm.",
     "tags": [
       "90s Classic",
@@ -1610,8 +1591,7 @@
       "Iconic"
     ],
     "moodProfile": {
-      "purane-din": 62,
-      "aashiqui": 72
+      "aashiqui": 96
     }
   },
   {
@@ -1627,13 +1607,12 @@
       "Amitabh Bachchan",
       "Sumita Sanyal"
     ],
-    "primaryMood": "purane-din",
+    "primaryMood": "aansu",
     "moods": [
-      "purane-din",
-      "sukoon",
-      "aansu"
+      "aansu",
+      "sukoon"
     ],
-    "intensity": 45,
+    "intensity": 90,
     "synopsis": "A terminally ill man radiates infectious joy to everyone around him, transforming a cynical doctor's outlook on life. Gentle, luminous, and timeless.",
     "tags": [
       "Golden Era",
@@ -1642,17 +1621,16 @@
       "70s Classic"
     ],
     "moodProfile": {
-      "purane-din": 45,
-      "sukoon": 55,
-      "aansu": 33
+      "aansu": 90,
+      "sukoon": 82
     }
   },
   {
     "id": "gol-maal-1979",
     "title": "Gol Maal",
     "year": 1979,
-    "runtime": "2h 0m",
-    "runtimeMinutes": 120,
+    "runtime": "2h 24m",
+    "runtimeMinutes": 144,
     "imdbRating": 8.5,
     "director": "Hrishikesh Mukherjee",
     "cast": [
@@ -1660,12 +1638,12 @@
       "Utpal Dutt",
       "Bindiya Goswami"
     ],
-    "primaryMood": "purane-din",
+    "primaryMood": "hasna",
     "moods": [
-      "purane-din",
-      "hasna"
+      "hasna",
+      "purane-din"
     ],
-    "intensity": 30,
+    "intensity": 92,
     "synopsis": "A young man invents a fictional mustache-less twin to keep his job under a traditionalist boss. Effortless, clean, and endlessly charming—low-intensity retro perfection.",
     "tags": [
       "70s Comedy",
@@ -1674,8 +1652,8 @@
       "Timeless"
     ],
     "moodProfile": {
-      "purane-din": 30,
-      "hasna": 40
+      "hasna": 92,
+      "purane-din": 30
     }
   },
   {
@@ -1691,13 +1669,12 @@
       "Shashi Kapoor",
       "Nirupa Roy"
     ],
-    "primaryMood": "purane-din",
+    "primaryMood": "josh",
     "moods": [
-      "purane-din",
       "aansu",
       "josh"
     ],
-    "intensity": 84,
+    "intensity": 88,
     "synopsis": "Two brothers raised in poverty take opposite paths—one into Mumbai's underworld, the other into the police force. Electrifying 70s drama with peak 'Angry Young Man' intensity.",
     "tags": [
       "Angry Young Man",
@@ -1706,9 +1683,8 @@
       "Brotherhood"
     ],
     "moodProfile": {
-      "purane-din": 84,
-      "aansu": 94,
-      "josh": 72
+      "aansu": 84,
+      "josh": 88
     }
   },
   {
@@ -1725,12 +1701,12 @@
       "Om Puri",
       "Satish Shah"
     ],
-    "primaryMood": "purane-din",
+    "primaryMood": "hasna",
     "moods": [
-      "purane-din",
+      "dimag",
       "hasna"
     ],
-    "intensity": 72,
+    "intensity": 90,
     "synopsis": "Two struggling photographers stumble upon a municipal corruption scandal and a corpse in this razor-sharp 80s satire. Anarchic, witty, and unforgettable.",
     "tags": [
       "80s Satire",
@@ -1739,8 +1715,8 @@
       "Dark Humor"
     ],
     "moodProfile": {
-      "purane-din": 72,
-      "hasna": 82
+      "dimag": 82,
+      "hasna": 90
     }
   },
   {
@@ -1756,13 +1732,12 @@
       "Urmila Matondkar",
       "Jackie Shroff"
     ],
-    "primaryMood": "purane-din",
+    "primaryMood": "aashiqui",
     "moods": [
-      "purane-din",
       "aashiqui",
       "josh"
     ],
-    "intensity": 55,
+    "intensity": 84,
     "synopsis": "A spirited Mumbai dancer dreams of stardom while caught between her street-smart best friend and a suave film star. Vibrant 90s energy with A.R. Rahman's iconic score.",
     "tags": [
       "90s Nostalgia",
@@ -1771,9 +1746,8 @@
       "Vibrant"
     ],
     "moodProfile": {
-      "purane-din": 55,
-      "aashiqui": 65,
-      "josh": 43
+      "aashiqui": 84,
+      "josh": 78
     }
   },
   {
@@ -1782,7 +1756,7 @@
     "year": 1976,
     "runtime": "2h 57m",
     "runtimeMinutes": 177,
-    "imdbRating": 7.2,
+    "imdbRating": 7.1,
     "director": "Yash Chopra",
     "cast": [
       "Amitabh Bachchan",
@@ -1790,12 +1764,11 @@
       "Shashi Kapoor",
       "Waheeda Rehman"
     ],
-    "primaryMood": "purane-din",
+    "primaryMood": "aashiqui",
     "moods": [
-      "purane-din",
       "aashiqui"
     ],
-    "intensity": 24,
+    "intensity": 88,
     "synopsis": "A poet's lost love echoes across generations in this lush, lyrical saga of memory and marriage. Soft, nostalgic, and steeped in 70s melody.",
     "tags": [
       "70s Romance",
@@ -1804,8 +1777,8 @@
       "Slow Burn"
     ],
     "moodProfile": {
-      "purane-din": 24,
-      "aashiqui": 34
+      "aashiqui": 88,
+      "purane-din": 28
     }
   },
   {
@@ -1823,15 +1796,11 @@
     ],
     "primaryMood": "aansu",
     "moods": [
-      "aansu",
-      "purane-din",
-      "aashiqui"
+      "aansu"
     ],
-    "intensity": 82,
+    "intensity": 92,
     "moodProfile": {
-      "aansu": 82,
-      "purane-din": 75,
-      "aashiqui": 60
+      "aansu": 92
     },
     "synopsis": "A struggling poet is rejected by society until his presumed death turns his verses into gold. Hauntingly lyrical and deeply moving.",
     "tags": [
@@ -1854,17 +1823,15 @@
       "Sunil Dutt",
       "Rajendra Kumar"
     ],
-    "primaryMood": "purane-din",
+    "primaryMood": "aansu",
     "moods": [
-      "purane-din",
       "aansu",
       "josh"
     ],
     "intensity": 92,
     "moodProfile": {
-      "purane-din": 92,
-      "aansu": 88,
-      "josh": 72
+      "aansu": 92,
+      "josh": 76
     },
     "synopsis": "A resilient village woman endures poverty, betrayal, and heartbreak to raise her sons with unwavering moral strength. Monumental Indian cinema.",
     "tags": [
@@ -1889,13 +1856,13 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
-      "aashiqui"
+      "aashiqui",
+      "purane-din"
     ],
     "intensity": 95,
     "moodProfile": {
-      "purane-din": 95,
-      "aashiqui": 90
+      "aashiqui": 90,
+      "purane-din": 95
     },
     "synopsis": "Prince Salim defies Emperor Akbar for the love of courtesan Anarkali in a lavish, timeless spectacle of passion and grandeur.",
     "tags": [
@@ -1918,17 +1885,15 @@
       "Waheeda Rehman",
       "Leela Chitnis"
     ],
-    "primaryMood": "safar",
+    "primaryMood": "purane-din",
     "moods": [
-      "safar",
-      "purane-din",
-      "aashiqui"
+      "aashiqui",
+      "purane-din"
     ],
-    "intensity": 74,
+    "intensity": 86,
     "moodProfile": {
-      "safar": 74,
-      "purane-din": 80,
-      "aashiqui": 64
+      "aashiqui": 72,
+      "purane-din": 86
     },
     "synopsis": "A charismatic tourist guide transforms a dancer's life before embarking on an unexpected spiritual journey of his own.",
     "tags": [
@@ -1944,7 +1909,7 @@
     "year": 1968,
     "runtime": "2h 37m",
     "runtimeMinutes": 157,
-    "imdbRating": 8,
+    "imdbRating": 8.1,
     "director": "Jyoti Swaroop",
     "cast": [
       "Sunil Dutt",
@@ -1955,14 +1920,12 @@
     "primaryMood": "hasna",
     "moods": [
       "hasna",
-      "purane-din",
-      "aashiqui"
+      "purane-din"
     ],
-    "intensity": 84,
+    "intensity": 90,
     "moodProfile": {
-      "hasna": 84,
-      "purane-din": 78,
-      "aashiqui": 50
+      "hasna": 90,
+      "purane-din": 82
     },
     "synopsis": "A simpleton enlists his eccentric theatre-loving friends to woo his neighbor through hilarious musical deception.",
     "tags": [
@@ -1976,9 +1939,9 @@
     "id": "bawarchi-1972",
     "title": "Bawarchi",
     "year": 1972,
-    "runtime": "2h 12m",
-    "runtimeMinutes": 132,
-    "imdbRating": 8,
+    "runtime": "2h 10m",
+    "runtimeMinutes": 130,
+    "imdbRating": 8.1,
     "director": "Hrishikesh Mukherjee",
     "cast": [
       "Rajesh Khanna",
@@ -1987,15 +1950,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "purane-din",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 82,
+    "intensity": 85,
     "moodProfile": {
-      "sukoon": 82,
-      "purane-din": 70,
-      "hasna": 62
+      "purane-din": 74,
+      "sukoon": 85
     },
     "synopsis": "A cheerful cook enters a bickering joint family and quietly heals their fractured bonds with warmth and wit.",
     "tags": [
@@ -2009,9 +1970,9 @@
     "id": "abhimaan-1973",
     "title": "Abhimaan",
     "year": 1973,
-    "runtime": "2h 10m",
-    "runtimeMinutes": 130,
-    "imdbRating": 7.9,
+    "runtime": "2h 2m",
+    "runtimeMinutes": 122,
+    "imdbRating": 7.8,
     "director": "Hrishikesh Mukherjee",
     "cast": [
       "Amitabh Bachchan",
@@ -2020,15 +1981,15 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
+      "aansu",
       "aashiqui",
-      "purane-din",
-      "aansu"
+      "purane-din"
     ],
-    "intensity": 68,
+    "intensity": 76,
     "moodProfile": {
-      "aashiqui": 68,
-      "purane-din": 72,
-      "aansu": 66
+      "aansu": 70,
+      "aashiqui": 76,
+      "purane-din": 72
     },
     "synopsis": "A celebrated singer marries a gifted village vocalist, only for professional jealousy to test their tender bond.",
     "tags": [
@@ -2042,8 +2003,8 @@
     "id": "zanjeer-1973",
     "title": "Zanjeer",
     "year": 1973,
-    "runtime": "2h 25m",
-    "runtimeMinutes": 145,
+    "runtime": "2h 26m",
+    "runtimeMinutes": 146,
     "imdbRating": 7.5,
     "director": "Prakash Mehra",
     "cast": [
@@ -2056,9 +2017,9 @@
       "josh",
       "purane-din"
     ],
-    "intensity": 84,
+    "intensity": 86,
     "moodProfile": {
-      "josh": 84,
+      "josh": 86,
       "purane-din": 82
     },
     "synopsis": "A brooding police inspector haunted by childhood trauma takes on a ruthless smuggling syndicate. The birth of the Angry Young Man.",
@@ -2073,8 +2034,8 @@
     "id": "don-1978",
     "title": "Don",
     "year": 1978,
-    "runtime": "2h 43m",
-    "runtimeMinutes": 163,
+    "runtime": "2h 46m",
+    "runtimeMinutes": 166,
     "imdbRating": 7.7,
     "director": "Chandra Barot",
     "cast": [
@@ -2084,15 +2045,13 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
       "josh",
-      "dimag"
+      "purane-din"
     ],
-    "intensity": 85,
+    "intensity": 86,
     "moodProfile": {
-      "purane-din": 85,
-      "josh": 80,
-      "dimag": 72
+      "josh": 82,
+      "purane-din": 86
     },
     "synopsis": "A lookalike street performer is planted by police to infiltrate a deadly underworld gang after the real crime boss dies.",
     "tags": [
@@ -2119,14 +2078,14 @@
     "primaryMood": "hasna",
     "moods": [
       "hasna",
-      "sukoon",
-      "purane-din"
+      "purane-din",
+      "sukoon"
     ],
-    "intensity": 62,
+    "intensity": 84,
     "moodProfile": {
-      "hasna": 62,
-      "sukoon": 74,
-      "purane-din": 68
+      "hasna": 84,
+      "purane-din": 70,
+      "sukoon": 74
     },
     "synopsis": "Three Delhi roommates fall for the same charming neighbor, leading to gentle, sun-drenched romantic comedy.",
     "tags": [
@@ -2142,7 +2101,7 @@
     "year": 1982,
     "runtime": "2h 18m",
     "runtimeMinutes": 138,
-    "imdbRating": 7.9,
+    "imdbRating": 7.8,
     "director": "Mahesh Bhatt",
     "cast": [
       "Shabana Azmi",
@@ -2154,10 +2113,10 @@
       "aansu",
       "purane-din"
     ],
-    "intensity": 76,
+    "intensity": 80,
     "moodProfile": {
-      "aansu": 76,
-      "purane-din": 60
+      "aansu": 80,
+      "purane-din": 64
     },
     "synopsis": "A woman rebuilds her identity with quiet dignity after her filmmaker husband leaves her for another actress.",
     "tags": [
@@ -2173,7 +2132,7 @@
     "year": 1983,
     "runtime": "2h 45m",
     "runtimeMinutes": 165,
-    "imdbRating": 8.4,
+    "imdbRating": 8.3,
     "director": "Shekhar Kapur",
     "cast": [
       "Naseeruddin Shah",
@@ -2184,14 +2143,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "sukoon",
       "purane-din"
     ],
-    "intensity": 86,
+    "intensity": 88,
     "moodProfile": {
-      "aansu": 86,
-      "sukoon": 58,
-      "purane-din": 74
+      "aansu": 88,
+      "purane-din": 76
     },
     "synopsis": "A happily married man's life is upended when his illegitimate young son arrives at his doorstep. Tender, humane, and deeply moving.",
     "tags": [
@@ -2205,8 +2162,8 @@
     "id": "saaransh-1984",
     "title": "Saaransh",
     "year": 1984,
-    "runtime": "2h 18m",
-    "runtimeMinutes": 138,
+    "runtime": "2h 17m",
+    "runtimeMinutes": 137,
     "imdbRating": 8.1,
     "director": "Mahesh Bhatt",
     "cast": [
@@ -2219,10 +2176,10 @@
       "aansu",
       "purane-din"
     ],
-    "intensity": 84,
+    "intensity": 88,
     "moodProfile": {
-      "aansu": 84,
-      "purane-din": 64
+      "aansu": 88,
+      "purane-din": 68
     },
     "synopsis": "An elderly couple in Mumbai grapples with grief and bureaucratic apathy after losing their only son abroad.",
     "tags": [
@@ -2247,15 +2204,13 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
       "josh",
-      "hasna"
+      "purane-din"
     ],
-    "intensity": 88,
+    "intensity": 90,
     "moodProfile": {
-      "purane-din": 88,
       "josh": 78,
-      "hasna": 64
+      "purane-din": 90
     },
     "synopsis": "A kind-hearted violinist discovers an invisibility bracelet and uses it to protect orphans from the megalomaniac Mogambo.",
     "tags": [
@@ -2269,8 +2224,8 @@
     "id": "qayamat-se-qayamat-tak-1988",
     "title": "Qayamat Se Qayamat Tak",
     "year": 1988,
-    "runtime": "2h 43m",
-    "runtimeMinutes": 163,
+    "runtime": "2h 42m",
+    "runtimeMinutes": 162,
     "imdbRating": 7.4,
     "director": "Mansoor Khan",
     "cast": [
@@ -2280,15 +2235,15 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
+      "aansu",
       "aashiqui",
-      "purane-din",
-      "aansu"
+      "purane-din"
     ],
-    "intensity": 82,
+    "intensity": 86,
     "moodProfile": {
-      "aashiqui": 82,
-      "purane-din": 76,
-      "aansu": 70
+      "aansu": 74,
+      "aashiqui": 86,
+      "purane-din": 78
     },
     "synopsis": "Two young lovers from feuding Rajput families elope into the wilderness, igniting a fresh, tragic 80s romance.",
     "tags": [
@@ -2302,9 +2257,9 @@
     "id": "parinda-1989",
     "title": "Parinda",
     "year": 1989,
-    "runtime": "2h 6m",
-    "runtimeMinutes": 126,
-    "imdbRating": 7.9,
+    "runtime": "2h 28m",
+    "runtimeMinutes": 148,
+    "imdbRating": 7.8,
     "director": "Vidhu Vinod Chopra",
     "cast": [
       "Jackie Shroff",
@@ -2317,9 +2272,9 @@
       "dimag",
       "purane-din"
     ],
-    "intensity": 84,
+    "intensity": 82,
     "moodProfile": {
-      "dimag": 84,
+      "dimag": 82,
       "purane-din": 72
     },
     "synopsis": "A young man returns from abroad only to find his elder brother entrenched in Mumbai's ruthless underworld.",
@@ -2346,14 +2301,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "purane-din",
-      "sukoon"
+      "purane-din"
     ],
-    "intensity": 74,
+    "intensity": 86,
     "moodProfile": {
-      "aashiqui": 74,
-      "purane-din": 80,
-      "sukoon": 68
+      "aashiqui": 86,
+      "purane-din": 82
     },
     "synopsis": "A wealthy boy and a small-town girl fall in love against class barriers, anchored by innocence and evergreen melodies.",
     "tags": [
@@ -2400,7 +2353,7 @@
     "year": 1992,
     "runtime": "2h 54m",
     "runtimeMinutes": 174,
-    "imdbRating": 8.2,
+    "imdbRating": 8.1,
     "director": "Mansoor Khan",
     "cast": [
       "Aamir Khan",
@@ -2409,13 +2362,11 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "purane-din"
+      "josh"
     ],
-    "intensity": 78,
+    "intensity": 84,
     "moodProfile": {
-      "josh": 78,
-      "purane-din": 80
+      "josh": 84
     },
     "synopsis": "A carefree youngster steps up to train for Dehradun's prestigious inter-college cycle race after his brother is injured.",
     "tags": [
@@ -2440,15 +2391,11 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "dimag",
-      "purane-din"
+      "aashiqui"
     ],
-    "intensity": 76,
+    "intensity": 82,
     "moodProfile": {
-      "aashiqui": 76,
-      "dimag": 70,
-      "purane-din": 74
+      "aashiqui": 82
     },
     "synopsis": "A newlywed woman fights relentlessly to rescue her cryptologist husband after he is kidnapped by militants in Kashmir.",
     "tags": [
@@ -2462,8 +2409,8 @@
     "id": "damini-1993",
     "title": "Damini",
     "year": 1993,
-    "runtime": "2h 50m",
-    "runtimeMinutes": 170,
+    "runtime": "2h 55m",
+    "runtimeMinutes": 175,
     "imdbRating": 7.8,
     "director": "Rajkumar Santoshi",
     "cast": [
@@ -2474,13 +2421,11 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "purane-din"
+      "josh"
     ],
     "intensity": 88,
     "moodProfile": {
-      "josh": 88,
-      "purane-din": 72
+      "josh": 88
     },
     "synopsis": "A courageous daughter-in-law battles her own wealthy family in court to get justice for an assaulted housemaid.",
     "tags": [
@@ -2496,7 +2441,7 @@
     "year": 1994,
     "runtime": "2h 38m",
     "runtimeMinutes": 158,
-    "imdbRating": 7.7,
+    "imdbRating": 7.6,
     "director": "Kundan Shah",
     "cast": [
       "Shah Rukh Khan",
@@ -2505,15 +2450,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "aashiqui",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 72,
+    "intensity": 76,
     "moodProfile": {
-      "sukoon": 72,
-      "aashiqui": 60,
-      "hasna": 58
+      "aashiqui": 64,
+      "sukoon": 76
     },
     "synopsis": "A lovable, clumsy musician tries every trick to win his best friend's heart in sun-soaked Goa.",
     "tags": [
@@ -2530,7 +2473,7 @@
     "runtime": "3h 26m",
     "runtimeMinutes": 206,
     "imdbRating": 7.5,
-    "director": "Sooraj Barjatya",
+    "director": "Sooraj R. Barjatya",
     "cast": [
       "Salman Khan",
       "Madhuri Dixit",
@@ -2538,15 +2481,15 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
+      "aashiqui",
       "sukoon",
-      "aashiqui"
+      "purane-din"
     ],
     "intensity": 84,
     "moodProfile": {
-      "purane-din": 84,
+      "aashiqui": 66,
       "sukoon": 78,
-      "aashiqui": 66
+      "purane-din": 84
     },
     "synopsis": "Two families celebrate love, weddings, and tradition until an unexpected tragedy tests their devotion.",
     "tags": [
@@ -2572,14 +2515,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
     "intensity": 88,
     "moodProfile": {
       "aansu": 88,
-      "aashiqui": 74,
-      "purane-din": 76
+      "aashiqui": 74
     },
     "synopsis": "An inter-faith couple elopes to Mumbai, only to be caught in the terrifying communal riots of 1992–93.",
     "tags": [
@@ -2593,9 +2534,9 @@
     "id": "maachis-1996",
     "title": "Maachis",
     "year": 1996,
-    "runtime": "2h 38m",
-    "runtimeMinutes": 158,
-    "imdbRating": 7.6,
+    "runtime": "2h 40m",
+    "runtimeMinutes": 160,
+    "imdbRating": 7.7,
     "director": "Gulzar",
     "cast": [
       "Chandrachur Singh",
@@ -2604,15 +2545,11 @@
     ],
     "primaryMood": "aansu",
     "moods": [
-      "aansu",
-      "dimag",
-      "purane-din"
+      "aansu"
     ],
     "intensity": 84,
     "moodProfile": {
-      "aansu": 84,
-      "dimag": 68,
-      "purane-din": 70
+      "aansu": 84
     },
     "synopsis": "A peaceful young man in 1980s Punjab is pushed into militancy after his friend is brutally framed by police.",
     "tags": [
@@ -2638,15 +2575,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
       "aansu",
-      "purane-din"
+      "josh"
     ],
     "intensity": 92,
     "moodProfile": {
-      "josh": 92,
       "aansu": 80,
-      "purane-din": 82
+      "josh": 92
     },
     "synopsis": "A small battalion of Indian soldiers defends the Longewala post through a relentless night during the 1971 war.",
     "tags": [
@@ -2672,14 +2607,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "dimag",
-      "purane-din"
+      "dimag"
     ],
     "intensity": 90,
     "moodProfile": {
       "aashiqui": 90,
-      "dimag": 68,
-      "purane-din": 72
+      "dimag": 68
     },
     "synopsis": "An All India Radio executive becomes obsessed with a mysterious woman carrying a dark, explosive secret.",
     "tags": [
@@ -2695,7 +2628,7 @@
     "year": 1998,
     "runtime": "2h 50m",
     "runtimeMinutes": 170,
-    "imdbRating": 8.3,
+    "imdbRating": 8.2,
     "director": "Ram Gopal Varma",
     "cast": [
       "J.D. Chakravarthy",
@@ -2704,13 +2637,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "purane-din"
+      "dimag"
     ],
     "intensity": 88,
     "moodProfile": {
-      "dimag": 88,
-      "purane-din": 76
+      "dimag": 88
     },
     "synopsis": "A newcomer to Mumbai drifts into the city's underworld alongside the unforgettable Bhiku Mhatre.",
     "tags": [
@@ -2736,14 +2667,12 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "josh",
-      "purane-din"
+      "josh"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "dimag": 80,
-      "josh": 78,
-      "purane-din": 74
+      "dimag": 82,
+      "josh": 78
     },
     "synopsis": "A principled IPS officer tracks an arms-smuggling network linked to a celebrated ghazal singer.",
     "tags": [
@@ -2768,13 +2697,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "purane-din"
+      "dimag"
     ],
     "intensity": 82,
     "moodProfile": {
-      "dimag": 82,
-      "purane-din": 74
+      "dimag": 82
     },
     "synopsis": "An unemployed Mumbai youth accidentally kills a gangster and spirals into becoming the city's feared don.",
     "tags": [
@@ -2799,15 +2726,13 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
       "aansu",
-      "purane-din"
+      "aashiqui"
     ],
     "intensity": 84,
     "moodProfile": {
-      "aashiqui": 84,
       "aansu": 72,
-      "purane-din": 70
+      "aashiqui": 84
     },
     "synopsis": "A newlywed woman's husband travels across Europe to reunite her with the passionate lover she was forced to leave.",
     "tags": [
@@ -2832,15 +2757,11 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "sukoon",
-      "purane-din"
+      "josh"
     ],
-    "intensity": 88,
+    "intensity": 90,
     "moodProfile": {
-      "josh": 88,
-      "sukoon": 72,
-      "purane-din": 76
+      "josh": 90
     },
     "synopsis": "Victorian-era villagers stake their livelihood on a high-stakes cricket match against arrogant British officers.",
     "tags": [
@@ -2856,7 +2777,7 @@
     "year": 2001,
     "runtime": "3h 30m",
     "runtimeMinutes": 210,
-    "imdbRating": 7.4,
+    "imdbRating": 7.5,
     "director": "Karan Johar",
     "cast": [
       "Amitabh Bachchan",
@@ -2866,15 +2787,15 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
       "aansu",
-      "aashiqui"
+      "aashiqui",
+      "purane-din"
     ],
     "intensity": 78,
     "moodProfile": {
-      "purane-din": 78,
-      "aansu": 72,
-      "aashiqui": 64
+      "aansu": 74,
+      "aashiqui": 64,
+      "purane-din": 78
     },
     "synopsis": "A patriarch disowns his adopted son over love, prompting the younger brother to reunite the fractured family years later.",
     "tags": [
@@ -2890,7 +2811,7 @@
     "year": 2002,
     "runtime": "2h 35m",
     "runtimeMinutes": 155,
-    "imdbRating": 8,
+    "imdbRating": 7.9,
     "director": "Ram Gopal Varma",
     "cast": [
       "Ajay Devgn",
@@ -2921,7 +2842,7 @@
     "year": 2002,
     "runtime": "3h 5m",
     "runtimeMinutes": 185,
-    "imdbRating": 7.5,
+    "imdbRating": 7.6,
     "director": "Sanjay Leela Bhansali",
     "cast": [
       "Shah Rukh Khan",
@@ -3015,7 +2936,7 @@
     "year": 2003,
     "runtime": "2h 33m",
     "runtimeMinutes": 153,
-    "imdbRating": 7.6,
+    "imdbRating": 7.7,
     "director": "Priyadarshan",
     "cast": [
       "Akshaye Khanna",
@@ -3025,13 +2946,11 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "purane-din"
+      "hasna"
     ],
-    "intensity": 88,
+    "intensity": 90,
     "moodProfile": {
-      "hasna": 88,
-      "purane-din": 62
+      "hasna": 90
     },
     "synopsis": "A series of hilarious mistaken identities entangles a millionaire, a struggling singer, and a bachelor in chaos.",
     "tags": [
@@ -3045,8 +2964,8 @@
     "id": "swades-2004",
     "title": "Swades",
     "year": 2004,
-    "runtime": "3h 9m",
-    "runtimeMinutes": 189,
+    "runtime": "3h 15m",
+    "runtimeMinutes": 195,
     "imdbRating": 8.2,
     "director": "Ashutosh Gowariker",
     "cast": [
@@ -3056,15 +2975,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "safar",
-      "aansu"
+      "aansu",
+      "sukoon"
     ],
-    "intensity": 78,
+    "intensity": 84,
     "moodProfile": {
-      "sukoon": 78,
-      "safar": 70,
-      "aansu": 64
+      "aansu": 66,
+      "sukoon": 84
     },
     "synopsis": "A NASA scientist visits rural India to bring his nanny back, and discovers a deeper purpose in his homeland.",
     "tags": [
@@ -3090,14 +3007,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "sukoon",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 46,
+    "intensity": 76,
     "moodProfile": {
-      "aashiqui": 46,
-      "sukoon": 64,
-      "hasna": 48
+      "aashiqui": 76,
+      "sukoon": 70
     },
     "synopsis": "Two young people reject an arranged match only to realize they've fallen in love while helping each other out.",
     "tags": [
@@ -3156,10 +3071,10 @@
       "hasna",
       "sukoon"
     ],
-    "intensity": 68,
+    "intensity": 78,
     "moodProfile": {
-      "hasna": 68,
-      "sukoon": 80
+      "hasna": 78,
+      "sukoon": 74
     },
     "synopsis": "Mumbai's favorite goon begins seeing Mahatma Gandhi and solves modern problems using 'Gandhigiri'.",
     "tags": [
@@ -3175,7 +3090,7 @@
     "year": 2006,
     "runtime": "2h 33m",
     "runtimeMinutes": 153,
-    "imdbRating": 7.3,
+    "imdbRating": 7.4,
     "director": "Neeraj Vora",
     "cast": [
       "Akshay Kumar",
@@ -3203,9 +3118,9 @@
     "id": "johnny-gaddaar-2007",
     "title": "Johnny Gaddaar",
     "year": 2007,
-    "runtime": "2h 16m",
-    "runtimeMinutes": 136,
-    "imdbRating": 7.9,
+    "runtime": "2h 15m",
+    "runtimeMinutes": 135,
+    "imdbRating": 7.8,
     "director": "Sriram Raghavan",
     "cast": [
       "Neil Nitin Mukesh",
@@ -3215,13 +3130,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "josh"
+      "dimag"
     ],
-    "intensity": 86,
+    "intensity": 88,
     "moodProfile": {
-      "dimag": 86,
-      "josh": 68
+      "dimag": 88
     },
     "synopsis": "A young member of a five-man crime syndicate double-crosses his crew, triggering a taut, retro-noir spiral.",
     "tags": [
@@ -3246,13 +3159,11 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "sukoon"
+      "hasna"
     ],
-    "intensity": 72,
+    "intensity": 84,
     "moodProfile": {
-      "hasna": 72,
-      "sukoon": 45
+      "hasna": 84
     },
     "synopsis": "A smug music producer invites a painfully earnest tax inspector to dinner, only for his evening to unravel.",
     "tags": [
@@ -3268,7 +3179,7 @@
     "year": 2007,
     "runtime": "2h 39m",
     "runtimeMinutes": 159,
-    "imdbRating": 7.4,
+    "imdbRating": 7.5,
     "director": "Priyadarshan",
     "cast": [
       "Akshay Kumar",
@@ -3278,13 +3189,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "dimag"
+      "dimag",
+      "hasna"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "hasna": 76,
-      "dimag": 72
+      "dimag": 74,
+      "hasna": 78
     },
     "synopsis": "A psychiatrist investigates a supposedly haunted ancestral palace where a vengeful spirit threatens a newlywed couple.",
     "tags": [
@@ -3298,9 +3209,9 @@
     "id": "welcome-2007",
     "title": "Welcome",
     "year": 2007,
-    "runtime": "2h 39m",
-    "runtimeMinutes": 159,
-    "imdbRating": 7.1,
+    "runtime": "2h 38m",
+    "runtimeMinutes": 158,
+    "imdbRating": 7.2,
     "director": "Anees Bazmee",
     "cast": [
       "Akshay Kumar",
@@ -3340,14 +3251,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "josh",
-      "sukoon"
+      "josh"
     ],
-    "intensity": 74,
+    "intensity": 80,
     "moodProfile": {
-      "aashiqui": 74,
-      "josh": 68,
-      "sukoon": 60
+      "aashiqui": 80,
+      "josh": 70
     },
     "synopsis": "A political marriage between Emperor Akbar and Rajput princess Jodhaa blossoms into mutual respect and sweeping love.",
     "tags": [
@@ -3373,14 +3282,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "sukoon",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 60,
+    "intensity": 78,
     "moodProfile": {
-      "aashiqui": 60,
-      "sukoon": 72,
-      "hasna": 54
+      "aashiqui": 78,
+      "sukoon": 72
     },
     "synopsis": "Two inseparable college best friends insist they aren't in love until life forces them to confront the truth.",
     "tags": [
@@ -3394,9 +3301,9 @@
     "id": "oye-lucky-lucky-oye-2008",
     "title": "Oye Lucky! Lucky Oye!",
     "year": 2008,
-    "runtime": "2h 6m",
-    "runtimeMinutes": 126,
-    "imdbRating": 7.7,
+    "runtime": "2h 2m",
+    "runtimeMinutes": 122,
+    "imdbRating": 7.6,
     "director": "Dibakar Banerjee",
     "cast": [
       "Abhay Deol",
@@ -3405,13 +3312,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "dimag"
+      "dimag",
+      "hasna"
     ],
-    "intensity": 64,
+    "intensity": 68,
     "moodProfile": {
-      "hasna": 64,
-      "dimag": 54
+      "dimag": 62,
+      "hasna": 68
     },
     "synopsis": "A charismatic Delhi burglar steals from the rich with effortless charm, chasing status in a class-obsessed city.",
     "tags": [
@@ -3437,14 +3344,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "aashiqui",
-      "dimag"
+      "aashiqui"
     ],
-    "intensity": 74,
+    "intensity": 76,
     "moodProfile": {
-      "aansu": 74,
-      "aashiqui": 68,
-      "dimag": 62
+      "aansu": 76,
+      "aashiqui": 68
     },
     "synopsis": "A rebellious, neon-soaked modern retelling of Devdas set across Punjab and Delhi's gritty underbelly.",
     "tags": [
@@ -3458,8 +3363,8 @@
     "id": "kaminey-2009",
     "title": "Kaminey",
     "year": 2009,
-    "runtime": "2h 10m",
-    "runtimeMinutes": 130,
+    "runtime": "2h 14m",
+    "runtimeMinutes": 134,
     "imdbRating": 7.4,
     "director": "Vishal Bhardwaj",
     "cast": [
@@ -3489,8 +3394,8 @@
     "id": "rocket-singh-2009",
     "title": "Rocket Singh: Salesman of the Year",
     "year": 2009,
-    "runtime": "2h 30m",
-    "runtimeMinutes": 150,
+    "runtime": "2h 36m",
+    "runtimeMinutes": 156,
     "imdbRating": 7.5,
     "director": "Shimit Amin",
     "cast": [
@@ -3500,15 +3405,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "josh",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 68,
+    "intensity": 72,
     "moodProfile": {
-      "sukoon": 68,
-      "josh": 60,
-      "hasna": 48
+      "josh": 64,
+      "sukoon": 72
     },
     "synopsis": "An honest, average-scoring graduate starts a secret parallel sales company inside his corrupt corporate office.",
     "tags": [
@@ -3534,14 +3437,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "safar",
-      "sukoon"
+      "aashiqui"
     ],
-    "intensity": 84,
+    "intensity": 86,
     "moodProfile": {
-      "aansu": 84,
-      "safar": 66,
-      "sukoon": 60
+      "aansu": 86,
+      "aashiqui": 66
     },
     "synopsis": "An Indian man with Asperger's syndrome embarks on an extraordinary journey across post-9/11 America to win back his wife.",
     "tags": [
@@ -3566,13 +3467,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "hasna"
+      "hasna",
+      "sukoon"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "sukoon": 76,
-      "hasna": 62
+      "hasna": 64,
+      "sukoon": 78
     },
     "synopsis": "A middle-class Delhi schoolteacher schemes to buy a car for his family's dignity in this warm slice-of-life gem.",
     "tags": [
@@ -3588,7 +3489,7 @@
     "year": 2011,
     "runtime": "1h 43m",
     "runtimeMinutes": 103,
-    "imdbRating": 7.5,
+    "imdbRating": 7.6,
     "director": "Abhinay Deo",
     "cast": [
       "Imran Khan",
@@ -3629,13 +3530,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "aansu"
+      "aansu",
+      "sukoon"
     ],
-    "intensity": 74,
+    "intensity": 76,
     "moodProfile": {
-      "sukoon": 74,
-      "aansu": 68
+      "aansu": 72,
+      "sukoon": 76
     },
     "synopsis": "A beloved schoolboy without a lunchbox charms his classmates while hiding a poignant secret from his strict teacher.",
     "tags": [
@@ -3661,15 +3562,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
       "dimag",
-      "hasna"
+      "josh"
     ],
     "intensity": 90,
     "moodProfile": {
-      "josh": 90,
       "dimag": 82,
-      "hasna": 58
+      "josh": 90
     },
     "synopsis": "Three generations of coal-mafia rivalry unfold in Dhanbad with ferocious wit, blood, and unforgettable swagger.",
     "tags": [
@@ -3694,13 +3593,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 92,
     "moodProfile": {
-      "josh": 92,
-      "dimag": 84
+      "dimag": 84,
+      "josh": 92
     },
     "synopsis": "Faizal Khan steps out of the shadows to avenge his family's bloodline in an explosive, operatic crime saga.",
     "tags": [
@@ -3725,15 +3624,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
       "aansu",
-      "dimag"
+      "josh"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "josh": 80,
       "aansu": 72,
-      "dimag": 66
+      "josh": 82
     },
     "synopsis": "A decorated Indian Army steeplechase champion is driven by systemic injustice to become a dreaded Chambal rebel.",
     "tags": [
@@ -3747,9 +3644,9 @@
     "id": "vicky-donor-2012",
     "title": "Vicky Donor",
     "year": 2012,
-    "runtime": "2h 6m",
-    "runtimeMinutes": 126,
-    "imdbRating": 7.8,
+    "runtime": "2h 5m",
+    "runtimeMinutes": 125,
+    "imdbRating": 7.7,
     "director": "Shoojit Sircar",
     "cast": [
       "Ayushmann Khurrana",
@@ -3759,14 +3656,12 @@
     "primaryMood": "hasna",
     "moods": [
       "hasna",
-      "sukoon",
-      "aashiqui"
+      "sukoon"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "hasna": 76,
-      "sukoon": 68,
-      "aashiqui": 50
+      "hasna": 78,
+      "sukoon": 68
     },
     "synopsis": "A carefree Delhi boy becomes a star sperm donor for a fertility clinic, sparking hilarious family friction.",
     "tags": [
@@ -3791,13 +3686,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "sukoon"
+      "dimag",
+      "hasna"
     ],
-    "intensity": 74,
+    "intensity": 76,
     "moodProfile": {
-      "hasna": 74,
-      "sukoon": 66
+      "dimag": 68,
+      "hasna": 76
     },
     "synopsis": "An atheist shopkeeper sues God in court after an earthquake destroys his livelihood, exposing commercialized religion.",
     "tags": [
@@ -3828,7 +3723,7 @@
     "intensity": 82,
     "moodProfile": {
       "aansu": 82,
-      "josh": 70
+      "josh": 72
     },
     "synopsis": "The true story of lawyer and human-rights activist Shahid Azmi, who fought for justice despite relentless threats.",
     "tags": [
@@ -3855,14 +3750,12 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "hasna",
       "josh"
     ],
-    "intensity": 78,
+    "intensity": 82,
     "moodProfile": {
-      "dimag": 78,
-      "hasna": 52,
-      "josh": 68
+      "dimag": 82,
+      "josh": 70
     },
     "synopsis": "A clever gang poses as CBI officers to pull off brazen daylight raids on corrupt politicians and businessmen in the 1980s.",
     "tags": [
@@ -3888,13 +3781,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "aansu",
+      "dimag"
     ],
     "intensity": 92,
     "moodProfile": {
-      "dimag": 92,
-      "aansu": 78
+      "aansu": 78,
+      "dimag": 92
     },
     "synopsis": "When a young girl vanishes from a car, her estranged parents and a ruthless cop expose their darkest greed.",
     "tags": [
@@ -3919,15 +3812,13 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
       "aansu",
-      "sukoon"
+      "aashiqui"
     ],
-    "intensity": 76,
+    "intensity": 82,
     "moodProfile": {
-      "aashiqui": 76,
-      "aansu": 72,
-      "sukoon": 40
+      "aansu": 76,
+      "aashiqui": 82
     },
     "synopsis": "A charming conman posing as an archaeologist falls for a zamindar's daughter in 1950s Bengal, leaving heartbreak behind.",
     "tags": [
@@ -4334,7 +4225,7 @@
     "year": 2015,
     "runtime": "1h 54m",
     "runtimeMinutes": 114,
-    "imdbRating": 7.8,
+    "imdbRating": 7.7,
     "director": "Hansal Mehta",
     "cast": [
       "Manoj Bajpayee",
@@ -4374,15 +4265,15 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
       "aansu",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 84,
     "moodProfile": {
-      "josh": 84,
       "aansu": 82,
-      "dimag": 76
+      "dimag": 74,
+      "josh": 84
     },
     "synopsis": "Flight purser Neerja Bhanot risks everything to save 359 passengers during the 1986 Pan Am 73 hijacking.",
     "tags": [
@@ -4398,7 +4289,7 @@
     "year": 2016,
     "runtime": "2h 16m",
     "runtimeMinutes": 136,
-    "imdbRating": 8.1,
+    "imdbRating": 8,
     "director": "Aniruddha Roy Chowdhury",
     "cast": [
       "Amitabh Bachchan",
@@ -4408,13 +4299,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 80,
     "moodProfile": {
-      "josh": 80,
-      "dimag": 74
+      "dimag": 74,
+      "josh": 80
     },
     "synopsis": "Three young women fight a gripping courtroom battle against influential men after an assault in Delhi.",
     "tags": [
@@ -4439,15 +4330,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "safar",
-      "aansu"
+      "sukoon"
     ],
-    "intensity": 70,
+    "intensity": 76,
     "moodProfile": {
-      "sukoon": 70,
-      "safar": 62,
-      "aansu": 48
+      "safar": 58,
+      "sukoon": 76
     },
     "synopsis": "A restless cinematographer finds clarity on love, family, and self-worth through unconventional therapy sessions.",
     "tags": [
@@ -4495,7 +4384,7 @@
     "year": 2016,
     "runtime": "3h 4m",
     "runtimeMinutes": 184,
-    "imdbRating": 7.9,
+    "imdbRating": 8,
     "director": "Neeraj Pandey",
     "cast": [
       "Sushant Singh Rajput",
@@ -4508,10 +4397,10 @@
       "josh",
       "sukoon"
     ],
-    "intensity": 78,
+    "intensity": 80,
     "moodProfile": {
-      "josh": 78,
-      "sukoon": 68
+      "josh": 80,
+      "sukoon": 66
     },
     "synopsis": "From a ticket collector in Kharagpur to India's World Cup-winning captain, the inspiring rise of Mahendra Singh Dhoni.",
     "tags": [
@@ -4557,7 +4446,7 @@
     "year": 2017,
     "runtime": "1h 46m",
     "runtimeMinutes": 106,
-    "imdbRating": 7.7,
+    "imdbRating": 7.6,
     "director": "Amit V. Masurkar",
     "cast": [
       "Rajkummar Rao",
@@ -4565,17 +4454,15 @@
       "Anjali Patil",
       "Raghubir Yadav"
     ],
-    "primaryMood": "hasna",
+    "primaryMood": "dimag",
     "moods": [
-      "hasna",
-      "sukoon",
-      "dimag"
+      "dimag",
+      "hasna"
     ],
-    "intensity": 60,
+    "intensity": 70,
     "moodProfile": {
-      "hasna": 60,
-      "sukoon": 52,
-      "dimag": 54
+      "dimag": 70,
+      "hasna": 60
     },
     "synopsis": "An idealistic clerk is sent to conduct elections in a conflict-ridden Chhattisgarh jungle against cynical odds.",
     "tags": [
@@ -4601,15 +4488,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
       "aashiqui",
-      "sukoon"
+      "hasna"
     ],
-    "intensity": 72,
+    "intensity": 74,
     "moodProfile": {
-      "hasna": 72,
-      "aashiqui": 64,
-      "sukoon": 68
+      "aashiqui": 66,
+      "hasna": 74
     },
     "synopsis": "A free-spirited small-town girl falls for an author, triggering a sweet, hilarious triangle of mistaken authorship.",
     "tags": [
@@ -4625,7 +4510,7 @@
     "year": 2017,
     "runtime": "2h 12m",
     "runtimeMinutes": 132,
-    "imdbRating": 7.8,
+    "imdbRating": 7.9,
     "director": "Saket Chaudhary",
     "cast": [
       "Irrfan Khan",
@@ -4637,10 +4522,10 @@
       "hasna",
       "sukoon"
     ],
-    "intensity": 72,
+    "intensity": 74,
     "moodProfile": {
-      "hasna": 72,
-      "sukoon": 68
+      "hasna": 74,
+      "sukoon": 66
     },
     "synopsis": "A wealthy Chandni Chowk couple goes to absurd lengths to get their daughter admitted into an elite Delhi school.",
     "tags": [
@@ -4656,7 +4541,7 @@
     "year": 2017,
     "runtime": "2h 30m",
     "runtimeMinutes": 150,
-    "imdbRating": 7.8,
+    "imdbRating": 7.7,
     "director": "Advait Chandan",
     "cast": [
       "Zaira Wasim",
@@ -4665,15 +4550,15 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "aansu",
-      "josh"
+      "josh",
+      "sukoon"
     ],
-    "intensity": 78,
+    "intensity": 76,
     "moodProfile": {
-      "sukoon": 78,
       "aansu": 74,
-      "josh": 64
+      "josh": 66,
+      "sukoon": 76
     },
     "synopsis": "A teenage girl in Baroda uploads her songs anonymously in a burqa while standing up for her mother.",
     "tags": [
@@ -4699,13 +4584,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aashiqui"
+      "aashiqui",
+      "josh"
     ],
     "intensity": 86,
     "moodProfile": {
-      "josh": 86,
-      "aashiqui": 54
+      "aashiqui": 54,
+      "josh": 86
     },
     "synopsis": "A lower-caste boxer in Uttar Pradesh battles corrupt sports politics to win both the ring and his love.",
     "tags": [
@@ -4765,10 +4650,10 @@
       "hasna",
       "sukoon"
     ],
-    "intensity": 76,
+    "intensity": 80,
     "moodProfile": {
-      "hasna": 76,
-      "sukoon": 78
+      "hasna": 80,
+      "sukoon": 74
     },
     "synopsis": "A twenty-something Delhi man is mortified when his middle-aged parents unexpectedly announce they are pregnant.",
     "tags": [
@@ -4797,10 +4682,10 @@
       "josh",
       "sukoon"
     ],
-    "intensity": 82,
+    "intensity": 84,
     "moodProfile": {
-      "josh": 82,
-      "sukoon": 58
+      "josh": 84,
+      "sukoon": 56
     },
     "synopsis": "Inspired by Mumbai street rappers, a Dharavi college student finds his voice and refuses to stay in his lane.",
     "tags": [
@@ -4825,13 +4710,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "hasna"
+      "hasna",
+      "sukoon"
     ],
     "intensity": 78,
     "moodProfile": {
-      "sukoon": 78,
-      "hasna": 72
+      "hasna": 72,
+      "sukoon": 78
     },
     "synopsis": "A group of middle-aged college friends reunites at a hospital to remind a teenager that losing isn't the end.",
     "tags": [
@@ -4860,10 +4745,10 @@
       "dimag",
       "josh"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "dimag": 80,
-      "josh": 72
+      "dimag": 82,
+      "josh": 62
     },
     "synopsis": "A city-bred IPS officer confronts brutal caste hierarchies while investigating the disappearance of three girls in rural UP.",
     "tags": [
@@ -4891,10 +4776,10 @@
       "josh",
       "sukoon"
     ],
-    "intensity": 76,
+    "intensity": 80,
     "moodProfile": {
-      "josh": 76,
-      "sukoon": 74
+      "josh": 80,
+      "sukoon": 66
     },
     "synopsis": "Mathematician Anand Kumar gives up lucrative coaching to train 30 underprivileged students for the IIT entrance.",
     "tags": [
@@ -4920,13 +4805,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "josh"
+      "dimag"
     ],
-    "intensity": 78,
+    "intensity": 85,
     "moodProfile": {
-      "dimag": 78,
-      "josh": 60
+      "dimag": 85
     },
     "synopsis": "Two razor-sharp lawyers clash over law versus truth in a high-profile sexual assault trial.",
     "tags": [
@@ -4952,13 +4835,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "josh"
+      "aansu",
+      "dimag"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "dimag": 76,
-      "josh": 68
+      "aansu": 60,
+      "dimag": 78
     },
     "synopsis": "A band of haunted Chambal dacoits seeks redemption while protecting a young girl on the run in 1975.",
     "tags": [
@@ -4972,9 +4855,9 @@
     "id": "photograph-2019",
     "title": "Photograph",
     "year": 2019,
-    "runtime": "1h 50m",
-    "runtimeMinutes": 110,
-    "imdbRating": 7,
+    "runtime": "1h 48m",
+    "runtimeMinutes": 108,
+    "imdbRating": 6.8,
     "director": "Ritesh Batra",
     "cast": [
       "Nawazuddin Siddiqui",
@@ -4983,13 +4866,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "aashiqui"
+      "aashiqui",
+      "sukoon"
     ],
-    "intensity": 32,
+    "intensity": 28,
     "moodProfile": {
-      "sukoon": 32,
-      "aashiqui": 38
+      "aashiqui": 66,
+      "sukoon": 28
     },
     "synopsis": "A struggling Mumbai street photographer convinces a shy student to pose as his fiancée for his grandmother.",
     "tags": [
@@ -5003,8 +4886,8 @@
     "id": "ludo-2020",
     "title": "Ludo",
     "year": 2020,
-    "runtime": "2h 29m",
-    "runtimeMinutes": 149,
+    "runtime": "2h 30m",
+    "runtimeMinutes": 150,
     "imdbRating": 7.6,
     "director": "Anurag Basu",
     "cast": [
@@ -5015,15 +4898,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
       "dimag",
-      "sukoon"
+      "hasna"
     ],
-    "intensity": 72,
+    "intensity": 76,
     "moodProfile": {
-      "hasna": 72,
-      "dimag": 68,
-      "sukoon": 52
+      "dimag": 70,
+      "hasna": 76
     },
     "synopsis": "Four wildly different stories collide through a ruthless gangster's ledger in a colorful dark-comedy anthology.",
     "tags": [
@@ -5051,9 +4932,9 @@
     "moods": [
       "dimag"
     ],
-    "intensity": 74,
+    "intensity": 80,
     "moodProfile": {
-      "dimag": 74
+      "dimag": 80
     },
     "synopsis": "A stubborn small-town inspector investigates a wealthy patriarch's wedding-night murder amid a web of family secrets.",
     "tags": [
@@ -5080,12 +4961,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "sukoon"
+      "dimag"
     ],
-    "intensity": 68,
+    "intensity": 74,
     "moodProfile": {
-      "aansu": 68,
-      "sukoon": 42
+      "aansu": 74,
+      "dimag": 64
     },
     "synopsis": "A single slap at a house party forces a devoted homemaker to question everything she accepted in her marriage.",
     "tags": [
@@ -5110,15 +4991,15 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
+      "aansu",
       "aashiqui",
-      "aansu"
+      "josh"
     ],
     "intensity": 88,
     "moodProfile": {
-      "josh": 88,
+      "aansu": 84,
       "aashiqui": 70,
-      "aansu": 84
+      "josh": 88
     },
     "synopsis": "The inspiring true story of Kargil war hero Captain Vikram Batra—his fearless leadership and enduring love.",
     "tags": [
@@ -5144,15 +5025,15 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
+      "aansu",
       "hasna",
-      "aansu"
+      "sukoon"
     ],
-    "intensity": 74,
+    "intensity": 76,
     "moodProfile": {
-      "sukoon": 74,
+      "aansu": 72,
       "hasna": 68,
-      "aansu": 70
+      "sukoon": 76
     },
     "synopsis": "An aspiring actress in Rajasthan agrees to be a surrogate for a foreign couple, only for plans to turn upside down.",
     "tags": [
@@ -5212,10 +5093,10 @@
       "aansu",
       "dimag"
     ],
-    "intensity": 78,
+    "intensity": 80,
     "moodProfile": {
-      "aansu": 78,
-      "dimag": 60
+      "aansu": 80,
+      "dimag": 68
     },
     "synopsis": "In 1940s Kolkata, a celebrated playback singer is haunted by her mother's disapproval and a rival's memory.",
     "tags": [
@@ -5244,10 +5125,10 @@
       "dimag",
       "josh"
     ],
-    "intensity": 86,
+    "intensity": 88,
     "moodProfile": {
-      "dimag": 86,
-      "josh": 70
+      "dimag": 88,
+      "josh": 68
     },
     "synopsis": "Seven years after covering up a crime, Vijay Salgaonkar faces a razor-sharp IG determined to crack his alibi.",
     "tags": [
@@ -5261,8 +5142,8 @@
     "id": "three-of-us-2022",
     "title": "Three of Us",
     "year": 2022,
-    "runtime": "1h 40m",
-    "runtimeMinutes": 100,
+    "runtime": "1h 39m",
+    "runtimeMinutes": 99,
     "imdbRating": 7.5,
     "director": "Avinash Arun",
     "cast": [
@@ -5272,15 +5153,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "aansu",
-      "safar"
+      "sukoon"
     ],
     "intensity": 26,
     "moodProfile": {
-      "sukoon": 26,
-      "aansu": 48,
-      "safar": 44
+      "aansu": 74,
+      "sukoon": 26
     },
     "synopsis": "A woman with early-onset dementia revisits her Konkan childhood town with her husband and first love.",
     "tags": [
@@ -5308,10 +5187,10 @@
       "hasna",
       "sukoon"
     ],
-    "intensity": 70,
+    "intensity": 72,
     "moodProfile": {
-      "hasna": 70,
-      "sukoon": 68
+      "hasna": 72,
+      "sukoon": 62
     },
     "synopsis": "A devout father fights a landmark courtroom battle for sex education in schools after his son is expelled.",
     "tags": [
@@ -5336,13 +5215,11 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "sukoon"
+      "josh"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "josh": 76,
-      "sukoon": 58
+      "josh": 78
     },
     "synopsis": "The charismatic life and military brilliance of India's first Field Marshal, Sam Manekshaw.",
     "tags": [
@@ -5358,7 +5235,7 @@
     "year": 2023,
     "runtime": "1h 45m",
     "runtimeMinutes": 105,
-    "imdbRating": 7.6,
+    "imdbRating": 7.4,
     "director": "Nikhil Nagesh Bhat",
     "cast": [
       "Lakshya",
@@ -5367,13 +5244,11 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "josh"
     ],
     "intensity": 96,
     "moodProfile": {
-      "josh": 96,
-      "dimag": 72
+      "josh": 96
     },
     "synopsis": "An NSG commando wages a relentless, close-quarters war against ruthless bandits aboard a night train to New Delhi.",
     "tags": [
@@ -5389,7 +5264,7 @@
     "year": 2024,
     "runtime": "2h 25m",
     "runtimeMinutes": 145,
-    "imdbRating": 7.9,
+    "imdbRating": 7.8,
     "director": "Imtiaz Ali",
     "cast": [
       "Diljit Dosanjh",
@@ -5429,15 +5304,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
       "aansu",
-      "sukoon"
+      "josh"
     ],
     "intensity": 84,
     "moodProfile": {
-      "josh": 84,
       "aansu": 72,
-      "sukoon": 64
+      "josh": 84
     },
     "synopsis": "Coach Syed Abdul Rahim builds India's golden-era football team from scratch against bureaucratic sabotage.",
     "tags": [
@@ -5453,7 +5326,7 @@
     "year": 2024,
     "runtime": "2h 23m",
     "runtimeMinutes": 143,
-    "imdbRating": 7.3,
+    "imdbRating": 7,
     "director": "Kunal Kemmu",
     "cast": [
       "Divyenndu",
@@ -5463,13 +5336,11 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "safar"
+      "hasna"
     ],
-    "intensity": 86,
+    "intensity": 88,
     "moodProfile": {
-      "hasna": 86,
-      "safar": 68
+      "hasna": 88
     },
     "synopsis": "Three childhood friends finally take their dream Goa trip, only to land in a hilarious cocaine-and-mobster mess.",
     "tags": [
@@ -5494,15 +5365,15 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
       "aansu",
-      "aashiqui"
+      "aashiqui",
+      "purane-din"
     ],
     "intensity": 86,
     "moodProfile": {
-      "purane-din": 86,
       "aansu": 76,
-      "aashiqui": 64
+      "aashiqui": 64,
+      "purane-din": 86
     },
     "synopsis": "A carefree vagabond raised in poverty collides with the stern judge who cast him out years earlier.",
     "tags": [
@@ -5527,13 +5398,11 @@
     ],
     "primaryMood": "aansu",
     "moods": [
-      "aansu",
-      "purane-din"
+      "aansu"
     ],
     "intensity": 88,
     "moodProfile": {
-      "aansu": 88,
-      "purane-din": 78
+      "aansu": 88
     },
     "synopsis": "A debt-ridden farmer migrates to Calcutta to pull rickshaws in a heartbreaking bid to save his two acres of land.",
     "tags": [
@@ -5558,15 +5427,13 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
-      "sukoon",
-      "hasna"
+      "hasna",
+      "purane-din"
     ],
     "intensity": 82,
     "moodProfile": {
-      "purane-din": 82,
-      "sukoon": 64,
-      "hasna": 58
+      "hasna": 62,
+      "purane-din": 82
     },
     "synopsis": "An honest small-town graduate arrives in Bombay and is tempted by quick wealth before finding his conscience.",
     "tags": [
@@ -5582,7 +5449,7 @@
     "year": 1957,
     "runtime": "2h 53m",
     "runtimeMinutes": 173,
-    "imdbRating": 7.7,
+    "imdbRating": 7.9,
     "director": "B.R. Chopra",
     "cast": [
       "Dilip Kumar",
@@ -5591,15 +5458,11 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "purane-din",
-      "sukoon"
+      "josh"
     ],
-    "intensity": 76,
+    "intensity": 80,
     "moodProfile": {
-      "josh": 76,
-      "purane-din": 80,
-      "sukoon": 68
+      "josh": 80
     },
     "synopsis": "A tonga driver rallies his village against mechanization in a spirited race of human grit versus machines.",
     "tags": [
@@ -5625,13 +5488,11 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "purane-din",
       "aashiqui"
     ],
     "intensity": 86,
     "moodProfile": {
       "aansu": 86,
-      "purane-din": 76,
       "aashiqui": 64
     },
     "synopsis": "A celebrated filmmaker spirals into loneliness after his marriage collapses and his protégée rises to stardom.",
@@ -5657,13 +5518,11 @@
     ],
     "primaryMood": "aansu",
     "moods": [
-      "aansu",
-      "purane-din"
+      "aansu"
     ],
     "intensity": 84,
     "moodProfile": {
-      "aansu": 84,
-      "purane-din": 80
+      "aansu": 84
     },
     "synopsis": "In decaying feudal Bengal, a neglected zamindar wife resorts to desperate measures to win her husband back.",
     "tags": [
@@ -5679,7 +5538,7 @@
     "year": 1963,
     "runtime": "2h 37m",
     "runtimeMinutes": 157,
-    "imdbRating": 7.8,
+    "imdbRating": 7.6,
     "director": "Bimal Roy",
     "cast": [
       "Nutan",
@@ -5689,14 +5548,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
     "intensity": 82,
     "moodProfile": {
       "aansu": 82,
-      "aashiqui": 68,
-      "purane-din": 74
+      "aashiqui": 68
     },
     "synopsis": "A female prisoner serving a life sentence reflects on the sacrifice and forbidden love that brought her there.",
     "tags": [
@@ -5712,7 +5569,7 @@
     "year": 1964,
     "runtime": "3h 58m",
     "runtimeMinutes": 238,
-    "imdbRating": 7.4,
+    "imdbRating": 7.3,
     "director": "Raj Kapoor",
     "cast": [
       "Raj Kapoor",
@@ -5721,15 +5578,13 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 78,
+    "intensity": 80,
     "moodProfile": {
-      "aashiqui": 78,
-      "purane-din": 80,
-      "aansu": 72
+      "aansu": 72,
+      "aashiqui": 80
     },
     "synopsis": "Two childhood friends fall for the same woman, testing loyalty, marriage, and unspoken sacrifice across Europe.",
     "tags": [
@@ -5745,7 +5600,7 @@
     "year": 1965,
     "runtime": "3h 26m",
     "runtimeMinutes": 206,
-    "imdbRating": 7.7,
+    "imdbRating": 7.6,
     "director": "Yash Chopra",
     "cast": [
       "Sunil Dutt",
@@ -5755,15 +5610,13 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
       "aansu",
-      "dimag"
+      "purane-din"
     ],
     "intensity": 84,
     "moodProfile": {
-      "purane-din": 84,
       "aansu": 72,
-      "dimag": 56
+      "purane-din": 84
     },
     "synopsis": "An earthquake separates three brothers who grow up in vastly different worlds before fate reunites them in court.",
     "tags": [
@@ -5777,8 +5630,8 @@
     "id": "teesri-manzil-1966",
     "title": "Teesri Manzil",
     "year": 1966,
-    "runtime": "2h 51m",
-    "runtimeMinutes": 171,
+    "runtime": "2h 52m",
+    "runtimeMinutes": 172,
     "imdbRating": 7.5,
     "director": "Vijay Anand",
     "cast": [
@@ -5788,15 +5641,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "purane-din",
-      "aashiqui"
+      "dimag"
     ],
-    "intensity": 72,
+    "intensity": 80,
     "moodProfile": {
-      "dimag": 72,
-      "purane-din": 80,
-      "aashiqui": 58
+      "dimag": 80
     },
     "synopsis": "A drummer is suspected of a young woman's murder while her sister secretly plots to uncover the truth.",
     "tags": [
@@ -5810,8 +5659,8 @@
     "id": "jewel-thief-1967",
     "title": "Jewel Thief",
     "year": 1967,
-    "runtime": "2h 50m",
-    "runtimeMinutes": 170,
+    "runtime": "3h 6m",
+    "runtimeMinutes": 186,
     "imdbRating": 7.9,
     "director": "Vijay Anand",
     "cast": [
@@ -5821,13 +5670,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "purane-din"
+      "dimag"
     ],
-    "intensity": 78,
+    "intensity": 84,
     "moodProfile": {
-      "dimag": 78,
-      "purane-din": 82
+      "dimag": 84
     },
     "synopsis": "A suave gem expert is mistaken for an international jewel thief in a twisty, stylish Hitchcockian caper.",
     "tags": [
@@ -5841,8 +5688,8 @@
     "id": "aradhana-1969",
     "title": "Aradhana",
     "year": 1969,
-    "runtime": "2h 53m",
-    "runtimeMinutes": 173,
+    "runtime": "2h 49m",
+    "runtimeMinutes": 169,
     "imdbRating": 7.6,
     "director": "Shakti Samanta",
     "cast": [
@@ -5852,15 +5699,13 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
       "aansu",
-      "purane-din"
+      "aashiqui"
     ],
-    "intensity": 76,
+    "intensity": 84,
     "moodProfile": {
-      "aashiqui": 76,
-      "aansu": 78,
-      "purane-din": 82
+      "aansu": 80,
+      "aashiqui": 84
     },
     "synopsis": "A secret marriage ends in tragedy, forcing a devoted mother to raise her son from the shadows.",
     "tags": [
@@ -5886,15 +5731,11 @@
     ],
     "primaryMood": "aansu",
     "moods": [
-      "aansu",
-      "purane-din",
-      "safar"
+      "aansu"
     ],
-    "intensity": 80,
+    "intensity": 86,
     "moodProfile": {
-      "aansu": 80,
-      "purane-din": 84,
-      "safar": 62
+      "aansu": 86
     },
     "synopsis": "An aging circus clown looks back on three chapters of heartbreak while making the world laugh.",
     "tags": [
@@ -5908,8 +5749,8 @@
     "id": "guddi-1971",
     "title": "Guddi",
     "year": 1971,
-    "runtime": "2h 3m",
-    "runtimeMinutes": 123,
+    "runtime": "2h 1m",
+    "runtimeMinutes": 121,
     "imdbRating": 7.2,
     "director": "Hrishikesh Mukherjee",
     "cast": [
@@ -5919,15 +5760,11 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "hasna",
-      "purane-din"
+      "sukoon"
     ],
-    "intensity": 74,
+    "intensity": 80,
     "moodProfile": {
-      "sukoon": 74,
-      "hasna": 62,
-      "purane-din": 70
+      "sukoon": 80
     },
     "synopsis": "A star-struck schoolgirl obsessed with Dharmendra is gently shown the real, unglamorous world behind cinema.",
     "tags": [
@@ -5943,7 +5780,7 @@
     "year": 1971,
     "runtime": "2h 40m",
     "runtimeMinutes": 160,
-    "imdbRating": 7.4,
+    "imdbRating": 7.2,
     "director": "Shakti Samanta",
     "cast": [
       "Rajesh Khanna",
@@ -5953,14 +5790,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
-    "intensity": 70,
+    "intensity": 78,
     "moodProfile": {
-      "aansu": 70,
-      "aashiqui": 68,
-      "purane-din": 78
+      "aansu": 78,
+      "aashiqui": 74
     },
     "synopsis": "A runaway bride assumes a dead friend's identity, only to fall for the man who knew her secret.",
     "tags": [
@@ -5974,9 +5809,9 @@
     "id": "pakeezah-1972",
     "title": "Pakeezah",
     "year": 1972,
-    "runtime": "2h 6m",
-    "runtimeMinutes": 126,
-    "imdbRating": 7.3,
+    "runtime": "2h 27m",
+    "runtimeMinutes": 147,
+    "imdbRating": 7.2,
     "director": "Kamal Amrohi",
     "cast": [
       "Meena Kumari",
@@ -5985,15 +5820,13 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 80,
+    "intensity": 84,
     "moodProfile": {
-      "aashiqui": 80,
-      "purane-din": 86,
-      "aansu": 74
+      "aansu": 82,
+      "aashiqui": 84
     },
     "synopsis": "A Lucknow courtesan dreams of dignity and love after a stranger leaves an admiring note on her train.",
     "tags": [
@@ -6009,7 +5842,7 @@
     "year": 1972,
     "runtime": "2h 42m",
     "runtimeMinutes": 162,
-    "imdbRating": 7.6,
+    "imdbRating": 6.9,
     "director": "Ramesh Sippy",
     "cast": [
       "Hema Malini",
@@ -6018,15 +5851,11 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "purane-din",
-      "josh"
+      "hasna"
     ],
-    "intensity": 78,
+    "intensity": 82,
     "moodProfile": {
-      "hasna": 78,
-      "purane-din": 82,
-      "josh": 64
+      "hasna": 82
     },
     "synopsis": "Identical twins separated at birth—one timid, one fiery—accidentally swap lives and turn the tables on greedy relatives.",
     "tags": [
@@ -6052,15 +5881,13 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
       "josh",
-      "aashiqui"
+      "purane-din"
     ],
     "intensity": 84,
     "moodProfile": {
-      "purane-din": 84,
-      "josh": 72,
-      "aashiqui": 60
+      "josh": 78,
+      "purane-din": 84
     },
     "synopsis": "Three brothers separated by a childhood tragedy reunite years later through a shared family song.",
     "tags": [
@@ -6076,7 +5903,7 @@
     "year": 1973,
     "runtime": "2h 48m",
     "runtimeMinutes": 168,
-    "imdbRating": 7,
+    "imdbRating": 6.9,
     "director": "Raj Kapoor",
     "cast": [
       "Rishi Kapoor",
@@ -6085,13 +5912,11 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
-    "intensity": 76,
+    "intensity": 84,
     "moodProfile": {
-      "aashiqui": 76,
-      "purane-din": 80
+      "aashiqui": 84
     },
     "synopsis": "A wealthy teenager and a Goan fisherman's daughter spark a rebellious, trendsetting young romance.",
     "tags": [
@@ -6105,9 +5930,9 @@
     "id": "namak-haraam-1973",
     "title": "Namak Haraam",
     "year": 1973,
-    "runtime": "2h 27m",
-    "runtimeMinutes": 147,
-    "imdbRating": 7.7,
+    "runtime": "2h 26m",
+    "runtimeMinutes": 146,
+    "imdbRating": 7.2,
     "director": "Hrishikesh Mukherjee",
     "cast": [
       "Rajesh Khanna",
@@ -6116,15 +5941,11 @@
     ],
     "primaryMood": "aansu",
     "moods": [
-      "aansu",
-      "purane-din",
-      "josh"
+      "aansu"
     ],
-    "intensity": 78,
+    "intensity": 82,
     "moodProfile": {
-      "aansu": 78,
-      "purane-din": 76,
-      "josh": 66
+      "aansu": 82
     },
     "synopsis": "Two best friends from opposite sides of a labor dispute are torn apart by corporate ego and class.",
     "tags": [
@@ -6140,7 +5961,7 @@
     "year": 1974,
     "runtime": "1h 50m",
     "runtimeMinutes": 110,
-    "imdbRating": 7.4,
+    "imdbRating": 7.3,
     "director": "Basu Chatterjee",
     "cast": [
       "Vidya Sinha",
@@ -6149,15 +5970,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "aashiqui",
-      "purane-din"
+      "sukoon"
     ],
     "intensity": 30,
     "moodProfile": {
-      "sukoon": 30,
-      "aashiqui": 34,
-      "purane-din": 52
+      "aashiqui": 74,
+      "sukoon": 30
     },
     "synopsis": "A Delhi postgraduate quietly torn between her steady boyfriend and a charismatic ex in Bombay.",
     "tags": [
@@ -6171,26 +5990,24 @@
     "id": "mili-1975",
     "title": "Mili",
     "year": 1975,
-    "runtime": "2h 8m",
-    "runtimeMinutes": 128,
-    "imdbRating": 7.7,
+    "runtime": "2h 4m",
+    "runtimeMinutes": 124,
+    "imdbRating": 7.4,
     "director": "Hrishikesh Mukherjee",
     "cast": [
       "Jaya Bachchan",
       "Amitabh Bachchan",
       "Ashok Kumar"
     ],
-    "primaryMood": "sukoon",
+    "primaryMood": "aansu",
     "moods": [
-      "sukoon",
       "aansu",
-      "purane-din"
+      "sukoon"
     ],
-    "intensity": 64,
+    "intensity": 80,
     "moodProfile": {
-      "sukoon": 64,
-      "aansu": 72,
-      "purane-din": 68
+      "aansu": 80,
+      "sukoon": 74
     },
     "synopsis": "A vivacious young woman with a terminal illness melts the heart of her brooding, reclusive neighbor.",
     "tags": [
@@ -6204,8 +6021,8 @@
     "id": "chhoti-si-baat-1976",
     "title": "Chhoti Si Baat",
     "year": 1976,
-    "runtime": "2h 1m",
-    "runtimeMinutes": 121,
+    "runtime": "2h 3m",
+    "runtimeMinutes": 123,
     "imdbRating": 8.2,
     "director": "Basu Chatterjee",
     "cast": [
@@ -6215,15 +6032,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "hasna",
-      "purane-din"
+      "sukoon"
     ],
-    "intensity": 40,
+    "intensity": 82,
     "moodProfile": {
-      "sukoon": 40,
-      "hasna": 52,
-      "purane-din": 62
+      "hasna": 80,
+      "sukoon": 82
     },
     "synopsis": "A painfully shy Bombay office clerk takes confidence lessons from a retired colonel to win his crush.",
     "tags": [
@@ -6248,15 +6063,15 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
       "hasna",
-      "josh"
+      "josh",
+      "purane-din"
     ],
     "intensity": 90,
     "moodProfile": {
-      "purane-din": 90,
-      "hasna": 78,
-      "josh": 76
+      "hasna": 84,
+      "josh": 80,
+      "purane-din": 90
     },
     "synopsis": "Three brothers separated in childhood are raised in different faiths before uniting in peak 70s masala style.",
     "tags": [
@@ -6272,24 +6087,22 @@
     "year": 1977,
     "runtime": "2h 9m",
     "runtimeMinutes": 129,
-    "imdbRating": 7.6,
+    "imdbRating": 7.5,
     "director": "Satyajit Ray",
     "cast": [
       "Sanjeev Kumar",
       "Saeed Jaffrey",
       "Amjad Khan"
     ],
-    "primaryMood": "purane-din",
+    "primaryMood": "dimag",
     "moods": [
-      "purane-din",
-      "hasna",
-      "dimag"
+      "dimag",
+      "purane-din"
     ],
-    "intensity": 66,
+    "intensity": 76,
     "moodProfile": {
-      "purane-din": 66,
-      "hasna": 44,
-      "dimag": 48
+      "dimag": 76,
+      "purane-din": 72
     },
     "synopsis": "Two Awadh noblemen obsess over chess while the British quietly annex Lucknow in 1856.",
     "tags": [
@@ -6305,7 +6118,7 @@
     "year": 1978,
     "runtime": "3h 9m",
     "runtimeMinutes": 189,
-    "imdbRating": 7.5,
+    "imdbRating": 7.4,
     "director": "Prakash Mehra",
     "cast": [
       "Amitabh Bachchan",
@@ -6315,15 +6128,15 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
       "aansu",
-      "aashiqui"
+      "aashiqui",
+      "purane-din"
     ],
     "intensity": 86,
     "moodProfile": {
-      "purane-din": 86,
-      "aansu": 76,
-      "aashiqui": 70
+      "aansu": 78,
+      "aashiqui": 70,
+      "purane-din": 86
     },
     "synopsis": "An orphan rises from Bombay's streets to immense wealth while carrying an unrequited childhood love.",
     "tags": [
@@ -6337,9 +6150,9 @@
     "id": "trishul-1978",
     "title": "Trishul",
     "year": 1978,
-    "runtime": "2h 47m",
-    "runtimeMinutes": 167,
-    "imdbRating": 7.8,
+    "runtime": "2h 48m",
+    "runtimeMinutes": 168,
+    "imdbRating": 7.6,
     "director": "Yash Chopra",
     "cast": [
       "Amitabh Bachchan",
@@ -6370,7 +6183,7 @@
     "year": 1980,
     "runtime": "2h 6m",
     "runtimeMinutes": 126,
-    "imdbRating": 7.7,
+    "imdbRating": 7.6,
     "director": "Hrishikesh Mukherjee",
     "cast": [
       "Rekha",
@@ -6379,15 +6192,15 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "hasna",
-      "purane-din"
+      "purane-din",
+      "sukoon"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "sukoon": 76,
-      "hasna": 68,
-      "purane-din": 70
+      "hasna": 72,
+      "purane-din": 70,
+      "sukoon": 78
     },
     "synopsis": "A spirited young woman upends a rigid matriarch's joyless household with warmth, laughter, and rebellion.",
     "tags": [
@@ -6403,7 +6216,7 @@
     "year": 1980,
     "runtime": "2h 37m",
     "runtimeMinutes": 157,
-    "imdbRating": 7.2,
+    "imdbRating": 7.1,
     "director": "Feroz Khan",
     "cast": [
       "Feroz Khan",
@@ -6434,7 +6247,7 @@
     "year": 1981,
     "runtime": "2h 25m",
     "runtimeMinutes": 145,
-    "imdbRating": 7.8,
+    "imdbRating": 7.7,
     "director": "Muzaffar Ali",
     "cast": [
       "Rekha",
@@ -6444,14 +6257,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "purane-din",
-      "aashiqui"
+      "purane-din"
     ],
-    "intensity": 78,
+    "intensity": 80,
     "moodProfile": {
-      "aansu": 78,
-      "purane-din": 76,
-      "aashiqui": 64
+      "aansu": 80,
+      "purane-din": 78
     },
     "synopsis": "Kidnapped as a child and raised in a Lucknow kotha, a gifted poetess searches for belonging and love.",
     "tags": [
@@ -6477,15 +6288,15 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
       "aansu",
+      "aashiqui",
       "purane-din"
     ],
-    "intensity": 80,
+    "intensity": 84,
     "moodProfile": {
-      "aashiqui": 80,
       "aansu": 72,
-      "purane-din": 74
+      "aashiqui": 84,
+      "purane-din": 76
     },
     "synopsis": "Duty-bound marriages collide with an inextinguishable former love in Yash Chopra's lush romantic drama.",
     "tags": [
@@ -6499,9 +6310,9 @@
     "id": "ek-duuje-ke-liye-1981",
     "title": "Ek Duuje Ke Liye",
     "year": 1981,
-    "runtime": "2h 42m",
-    "runtimeMinutes": 162,
-    "imdbRating": 7.4,
+    "runtime": "2h 43m",
+    "runtimeMinutes": 163,
+    "imdbRating": 7.5,
     "director": "K. Balachander",
     "cast": [
       "Kamal Haasan",
@@ -6510,14 +6321,14 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
       "aansu",
+      "aashiqui",
       "purane-din"
     ],
-    "intensity": 86,
+    "intensity": 88,
     "moodProfile": {
-      "aashiqui": 86,
-      "aansu": 84,
+      "aansu": 86,
+      "aashiqui": 88,
       "purane-din": 74
     },
     "synopsis": "A Tamil man and a North Indian woman fall deeply in love despite language barriers and fierce family opposition.",
@@ -6532,8 +6343,8 @@
     "id": "angoor-1982",
     "title": "Angoor",
     "year": 1982,
-    "runtime": "2h 11m",
-    "runtimeMinutes": 131,
+    "runtime": "2h 16m",
+    "runtimeMinutes": 136,
     "imdbRating": 8.3,
     "director": "Gulzar",
     "cast": [
@@ -6544,14 +6355,12 @@
     "primaryMood": "hasna",
     "moods": [
       "hasna",
-      "purane-din",
-      "sukoon"
+      "purane-din"
     ],
-    "intensity": 74,
+    "intensity": 86,
     "moodProfile": {
-      "hasna": 74,
-      "purane-din": 72,
-      "sukoon": 64
+      "hasna": 86,
+      "purane-din": 74
     },
     "synopsis": "Two pairs of identical twins separated at birth cross paths in the same town, sparking Shakespearean confusion.",
     "tags": [
@@ -6565,9 +6374,9 @@
     "id": "nadiya-ke-paar-1982",
     "title": "Nadiya Ke Paar",
     "year": 1982,
-    "runtime": "2h 28m",
-    "runtimeMinutes": 148,
-    "imdbRating": 8.1,
+    "runtime": "2h 29m",
+    "runtimeMinutes": 149,
+    "imdbRating": 8.2,
     "director": "Govind Moonis",
     "cast": [
       "Sachin Pilgaonkar",
@@ -6576,15 +6385,15 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "aashiqui",
-      "purane-din"
+      "purane-din",
+      "sukoon"
     ],
-    "intensity": 76,
+    "intensity": 82,
     "moodProfile": {
-      "sukoon": 76,
-      "aashiqui": 64,
-      "purane-din": 72
+      "aashiqui": 68,
+      "purane-din": 74,
+      "sukoon": 82
     },
     "synopsis": "A gentle, sun-lit village romance blossoms between a farmer's younger brother and a visiting bride's sister.",
     "tags": [
@@ -6600,7 +6409,7 @@
     "year": 1982,
     "runtime": "2h 46m",
     "runtimeMinutes": 166,
-    "imdbRating": 7.7,
+    "imdbRating": 7.6,
     "director": "Ramesh Sippy",
     "cast": [
       "Dilip Kumar",
@@ -6632,8 +6441,8 @@
     "id": "sadma-1983",
     "title": "Sadma",
     "year": 1983,
-    "runtime": "2h 20m",
-    "runtimeMinutes": 140,
+    "runtime": "2h 21m",
+    "runtimeMinutes": 141,
     "imdbRating": 8.3,
     "director": "Balu Mahendra",
     "cast": [
@@ -6644,14 +6453,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "purane-din",
-      "aashiqui"
+      "purane-din"
     ],
-    "intensity": 90,
+    "intensity": 92,
     "moodProfile": {
-      "aansu": 90,
-      "purane-din": 72,
-      "aashiqui": 60
+      "aansu": 92,
+      "purane-din": 74
     },
     "synopsis": "A lonely schoolteacher cares for a woman with childhood amnesia in Ooty, dreading the day she remembers.",
     "tags": [
@@ -6678,14 +6485,12 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "aansu",
-      "josh"
+      "purane-din"
     ],
-    "intensity": 80,
+    "intensity": 88,
     "moodProfile": {
-      "dimag": 80,
-      "aansu": 76,
-      "josh": 70
+      "dimag": 88,
+      "purane-din": 68
     },
     "synopsis": "An honest Mumbai sub-inspector is slowly crushed between political corruption and his own simmering rage.",
     "tags": [
@@ -6701,7 +6506,7 @@
     "year": 1987,
     "runtime": "2h 8m",
     "runtimeMinutes": 128,
-    "imdbRating": 7.7,
+    "imdbRating": 7.8,
     "director": "Ketan Mehta",
     "cast": [
       "Smita Patil",
@@ -6710,12 +6515,14 @@
     ],
     "primaryMood": "josh",
     "moods": [
+      "dimag",
       "josh",
       "purane-din"
     ],
-    "intensity": 78,
+    "intensity": 80,
     "moodProfile": {
-      "josh": 78,
+      "dimag": 74,
+      "josh": 80,
       "purane-din": 66
     },
     "synopsis": "When a tyrannical tax collector targets a village woman, the women inside a spice factory make a fierce stand.",
@@ -6730,26 +6537,26 @@
     "id": "ijaazat-1987",
     "title": "Ijaazat",
     "year": 1987,
-    "runtime": "2h 18m",
-    "runtimeMinutes": 138,
-    "imdbRating": 7.9,
+    "runtime": "2h 17m",
+    "runtimeMinutes": 137,
+    "imdbRating": 8.3,
     "director": "Gulzar",
     "cast": [
       "Rekha",
       "Naseeruddin Shah",
       "Anuradha Patel"
     ],
-    "primaryMood": "aashiqui",
+    "primaryMood": "aansu",
     "moods": [
-      "aashiqui",
       "aansu",
+      "aashiqui",
       "purane-din"
     ],
-    "intensity": 44,
+    "intensity": 78,
     "moodProfile": {
-      "aashiqui": 44,
-      "aansu": 58,
-      "purane-din": 60
+      "aansu": 78,
+      "aashiqui": 72,
+      "purane-din": 70
     },
     "synopsis": "Two divorced spouses accidentally share a rainy railway waiting room, unpacking the love they could not keep.",
     "tags": [
@@ -6774,13 +6581,11 @@
     ],
     "primaryMood": "aansu",
     "moods": [
-      "aansu",
-      "purane-din"
+      "aansu"
     ],
-    "intensity": 86,
+    "intensity": 88,
     "moodProfile": {
-      "aansu": 86,
-      "purane-din": 64
+      "aansu": 88
     },
     "synopsis": "A young boy surviving on Mumbai's streets dreams of earning 500 rupees to return home to his mother.",
     "tags": [
@@ -6796,7 +6601,7 @@
     "year": 1989,
     "runtime": "3h 6m",
     "runtimeMinutes": 186,
-    "imdbRating": 6.9,
+    "imdbRating": 6.7,
     "director": "Yash Chopra",
     "cast": [
       "Sridevi",
@@ -6805,13 +6610,11 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
-    "intensity": 74,
+    "intensity": 82,
     "moodProfile": {
-      "aashiqui": 74,
-      "purane-din": 80
+      "aashiqui": 82
     },
     "synopsis": "A tragic accident separates Chandni from her fiancé, leading her to rebuild her life in Bombay.",
     "tags": [
@@ -6827,7 +6630,7 @@
     "year": 1990,
     "runtime": "2h 43m",
     "runtimeMinutes": 163,
-    "imdbRating": 7.6,
+    "imdbRating": 7.7,
     "director": "Rajkumar Santoshi",
     "cast": [
       "Sunny Deol",
@@ -6836,13 +6639,11 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "purane-din"
+      "josh"
     ],
     "intensity": 90,
     "moodProfile": {
-      "josh": 90,
-      "purane-din": 78
+      "josh": 90
     },
     "synopsis": "An amateur boxer framed for his brother's murder breaks out of jail to hunt down a corrupt tycoon.",
     "tags": [
@@ -6867,15 +6668,11 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din",
-      "aansu"
+      "aashiqui"
     ],
-    "intensity": 70,
+    "intensity": 78,
     "moodProfile": {
-      "aashiqui": 70,
-      "purane-din": 74,
-      "aansu": 64
+      "aashiqui": 78
     },
     "synopsis": "A man haunted by an unrequited love in Rajasthan is stunned years later by her spitting-image daughter.",
     "tags": [
@@ -6889,8 +6686,8 @@
     "id": "baazigar-1993",
     "title": "Baazigar",
     "year": 1993,
-    "runtime": "2h 55m",
-    "runtimeMinutes": 175,
+    "runtime": "3h 2m",
+    "runtimeMinutes": 182,
     "imdbRating": 7.6,
     "director": "Abbas-Mustan",
     "cast": [
@@ -6900,15 +6697,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "josh",
-      "purane-din"
+      "dimag"
     ],
-    "intensity": 80,
+    "intensity": 84,
     "moodProfile": {
-      "dimag": 80,
-      "josh": 76,
-      "purane-din": 78
+      "dimag": 84
     },
     "synopsis": "A charming young man infiltrates a business tycoon's family with a chilling, methodical agenda of revenge.",
     "tags": [
@@ -6933,15 +6726,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aashiqui",
-      "purane-din"
+      "dimag"
     ],
-    "intensity": 84,
+    "intensity": 86,
     "moodProfile": {
-      "dimag": 84,
-      "aashiqui": 74,
-      "purane-din": 76
+      "dimag": 86
     },
     "synopsis": "A newlywed couple's peaceful life turns into a nightmare when an obsessed stalker refuses to let go.",
     "tags": [
@@ -6969,10 +6758,10 @@
       "aansu",
       "josh"
     ],
-    "intensity": 88,
+    "intensity": 90,
     "moodProfile": {
-      "aansu": 88,
-      "josh": 76
+      "aansu": 90,
+      "josh": 72
     },
     "synopsis": "The unflinching true story of Phoolan Devi, who survived brutal caste violence to become Chambal's feared rebel.",
     "tags": [
@@ -6997,13 +6786,11 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
     "intensity": 78,
     "moodProfile": {
-      "aashiqui": 78,
-      "purane-din": 76
+      "aashiqui": 78
     },
     "synopsis": "A carefree young man falls for a revolutionary's daughter in 1942, swept into India's freedom struggle.",
     "tags": [
@@ -7017,9 +6804,9 @@
     "id": "khamoshi-1996",
     "title": "Khamoshi: The Musical",
     "year": 1996,
-    "runtime": "2h 20m",
-    "runtimeMinutes": 140,
-    "imdbRating": 7.5,
+    "runtime": "2h 39m",
+    "runtimeMinutes": 159,
+    "imdbRating": 7.4,
     "director": "Sanjay Leela Bhansali",
     "cast": [
       "Manisha Koirala",
@@ -7030,13 +6817,11 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "sukoon",
       "aashiqui"
     ],
-    "intensity": 76,
+    "intensity": 80,
     "moodProfile": {
-      "aansu": 76,
-      "sukoon": 64,
+      "aansu": 80,
       "aashiqui": 62
     },
     "synopsis": "A gifted singer raised by deaf-mute parents in Goa struggles to balance her music with their world of silence.",
@@ -7051,9 +6836,9 @@
     "id": "virasat-1997",
     "title": "Virasat",
     "year": 1997,
-    "runtime": "2h 37m",
-    "runtimeMinutes": 157,
-    "imdbRating": 7.5,
+    "runtime": "2h 48m",
+    "runtimeMinutes": 168,
+    "imdbRating": 7.4,
     "director": "Priyadarshan",
     "cast": [
       "Anil Kapoor",
@@ -7062,15 +6847,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "purane-din",
-      "aansu"
+      "aansu",
+      "josh"
     ],
     "intensity": 78,
     "moodProfile": {
-      "josh": 78,
-      "purane-din": 74,
-      "aansu": 68
+      "aansu": 68,
+      "josh": 78
     },
     "synopsis": "A London-educated man returns to his ancestral village and reluctantly inherits his father's feud.",
     "tags": [
@@ -7095,13 +6878,11 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
-    "intensity": 76,
+    "intensity": 84,
     "moodProfile": {
-      "aashiqui": 76,
-      "purane-din": 78
+      "aashiqui": 84
     },
     "synopsis": "A musical director searches for his dream dancer while caught between two women who love him.",
     "tags": [
@@ -7115,9 +6896,9 @@
     "id": "gupt-1997",
     "title": "Gupt: The Hidden Truth",
     "year": 1997,
-    "runtime": "2h 28m",
-    "runtimeMinutes": 148,
-    "imdbRating": 7.2,
+    "runtime": "2h 55m",
+    "runtimeMinutes": 175,
+    "imdbRating": 7.3,
     "director": "Rajiv Rai",
     "cast": [
       "Bobby Deol",
@@ -7126,13 +6907,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "purane-din"
+      "dimag"
     ],
-    "intensity": 82,
+    "intensity": 84,
     "moodProfile": {
-      "dimag": 82,
-      "purane-din": 76
+      "dimag": 84
     },
     "synopsis": "Framed for his stepfather's murder, a young man escapes prison to unmask the real killer.",
     "tags": [
@@ -7146,8 +6925,8 @@
     "id": "kuch-kuch-hota-hai-1998",
     "title": "Kuch Kuch Hota Hai",
     "year": 1998,
-    "runtime": "2h 57m",
-    "runtimeMinutes": 177,
+    "runtime": "3h 5m",
+    "runtimeMinutes": 185,
     "imdbRating": 7.5,
     "director": "Karan Johar",
     "cast": [
@@ -7157,15 +6936,13 @@
     ],
     "primaryMood": "purane-din",
     "moods": [
-      "purane-din",
       "aashiqui",
-      "hasna"
+      "purane-din"
     ],
     "intensity": 84,
     "moodProfile": {
-      "purane-din": 84,
-      "aashiqui": 76,
-      "hasna": 54
+      "aashiqui": 80,
+      "purane-din": 84
     },
     "synopsis": "Eight years after losing his wife, a widower's daughter sets out to reunite him with his college best friend.",
     "tags": [
@@ -7179,9 +6956,9 @@
     "id": "zakhm-1998",
     "title": "Zakhm",
     "year": 1998,
-    "runtime": "2h 0m",
-    "runtimeMinutes": 120,
-    "imdbRating": 7.9,
+    "runtime": "2h 5m",
+    "runtimeMinutes": 125,
+    "imdbRating": 7.8,
     "director": "Mahesh Bhatt",
     "cast": [
       "Ajay Devgn",
@@ -7191,13 +6968,11 @@
     ],
     "primaryMood": "aansu",
     "moods": [
-      "aansu",
-      "purane-din"
+      "aansu"
     ],
-    "intensity": 86,
+    "intensity": 88,
     "moodProfile": {
-      "aansu": 86,
-      "purane-din": 66
+      "aansu": 88
     },
     "synopsis": "During Mumbai's communal riots, a music director fights to fulfill his dying mother's final wish.",
     "tags": [
@@ -7213,7 +6988,7 @@
     "year": 1999,
     "runtime": "2h 59m",
     "runtimeMinutes": 179,
-    "imdbRating": 7.1,
+    "imdbRating": 6.7,
     "director": "Subhash Ghai",
     "cast": [
       "Aishwarya Rai",
@@ -7222,13 +6997,11 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
-    "intensity": 74,
+    "intensity": 78,
     "moodProfile": {
-      "aashiqui": 74,
-      "purane-din": 74
+      "aashiqui": 78
     },
     "synopsis": "A folk singer's daughter from Chamba rises to stardom while caught between first love and ambition.",
     "tags": [
@@ -7242,8 +7015,8 @@
     "id": "shool-1999",
     "title": "Shool",
     "year": 1999,
-    "runtime": "2h 9m",
-    "runtimeMinutes": 129,
+    "runtime": "2h 15m",
+    "runtimeMinutes": 135,
     "imdbRating": 7.7,
     "director": "E. Nivas",
     "cast": [
@@ -7253,13 +7026,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 86,
     "moodProfile": {
-      "josh": 86,
-      "dimag": 72
+      "dimag": 72,
+      "josh": 86
     },
     "synopsis": "An incorruptible police inspector transferred to Bihar wages a lone war against a ruthless local politician.",
     "tags": [
@@ -7275,22 +7048,22 @@
     "year": 2000,
     "runtime": "3h 6m",
     "runtimeMinutes": 186,
-    "imdbRating": 7.9,
+    "imdbRating": 8,
     "director": "Kamal Haasan",
     "cast": [
       "Kamal Haasan",
       "Shah Rukh Khan",
       "Rani Mukerji"
     ],
-    "primaryMood": "aansu",
+    "primaryMood": "dimag",
     "moods": [
       "aansu",
       "dimag"
     ],
-    "intensity": 86,
+    "intensity": 88,
     "moodProfile": {
-      "aansu": 86,
-      "dimag": 76
+      "aansu": 76,
+      "dimag": 88
     },
     "synopsis": "Scarred by Partition riots, an archaeologist's journey toward extremism takes a profound turn.",
     "tags": [
@@ -7306,7 +7079,7 @@
     "year": 2000,
     "runtime": "3h 36m",
     "runtimeMinutes": 216,
-    "imdbRating": 7,
+    "imdbRating": 7.1,
     "director": "Aditya Chopra",
     "cast": [
       "Amitabh Bachchan",
@@ -7315,13 +7088,11 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
-    "intensity": 78,
+    "intensity": 84,
     "moodProfile": {
-      "aashiqui": 78,
-      "purane-din": 76
+      "aashiqui": 84
     },
     "synopsis": "A music teacher enters a strict gurukul to challenge its stern principal with the power of love.",
     "tags": [
@@ -7337,7 +7108,7 @@
     "year": 2001,
     "runtime": "2h 33m",
     "runtimeMinutes": 153,
-    "imdbRating": 6.9,
+    "imdbRating": 6.6,
     "director": "Shyam Benegal",
     "cast": [
       "Karisma Kapoor",
@@ -7349,9 +7120,9 @@
       "aansu",
       "aashiqui"
     ],
-    "intensity": 74,
+    "intensity": 76,
     "moodProfile": {
-      "aansu": 74,
+      "aansu": 76,
       "aashiqui": 72
     },
     "synopsis": "A young man pieces together the tragic, passionate life of the mother he never truly knew.",
@@ -7379,9 +7150,9 @@
     "moods": [
       "aansu"
     ],
-    "intensity": 84,
+    "intensity": 86,
     "moodProfile": {
-      "aansu": 84
+      "aansu": 86
     },
     "synopsis": "A displaced woman working in a Mumbai dance bar fights desperately to keep her children away from crime.",
     "tags": [
@@ -7395,8 +7166,8 @@
     "id": "rhtdm-2001",
     "title": "Rehnaa Hai Terre Dil Mein",
     "year": 2001,
-    "runtime": "2h 40m",
-    "runtimeMinutes": 160,
+    "runtime": "2h 49m",
+    "runtimeMinutes": 169,
     "imdbRating": 7.5,
     "director": "Gautham Vasudev Menon",
     "cast": [
@@ -7406,13 +7177,11 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "purane-din"
+      "aashiqui"
     ],
-    "intensity": 76,
+    "intensity": 80,
     "moodProfile": {
-      "aashiqui": 76,
-      "purane-din": 72
+      "aashiqui": 80
     },
     "synopsis": "A hot-headed young man impersonates a woman's fiancé to win her heart, leading to a bittersweet reckoning.",
     "tags": [
@@ -7428,7 +7197,7 @@
     "year": 2002,
     "runtime": "2h 18m",
     "runtimeMinutes": 138,
-    "imdbRating": 6.9,
+    "imdbRating": 6.8,
     "director": "Shaad Ali",
     "cast": [
       "Vivek Oberoi",
@@ -7440,10 +7209,10 @@
       "aashiqui",
       "sukoon"
     ],
-    "intensity": 64,
+    "intensity": 82,
     "moodProfile": {
-      "aashiqui": 64,
-      "sukoon": 58
+      "aashiqui": 82,
+      "sukoon": 64
     },
     "synopsis": "Two young lovers elope in secret, only to discover the quiet friction of everyday married life.",
     "tags": [
@@ -7459,7 +7228,7 @@
     "year": 2002,
     "runtime": "2h 35m",
     "runtimeMinutes": 155,
-    "imdbRating": 8.1,
+    "imdbRating": 8.2,
     "director": "Rajkumar Santoshi",
     "cast": [
       "Ajay Devgn",
@@ -7468,13 +7237,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aansu"
+      "aansu",
+      "josh"
     ],
     "intensity": 88,
     "moodProfile": {
-      "josh": 88,
-      "aansu": 80
+      "aansu": 80,
+      "josh": 88
     },
     "synopsis": "The stirring chronicle of revolutionary Bhagat Singh's fearless fight against British colonial rule.",
     "tags": [
@@ -7490,7 +7259,7 @@
     "year": 2003,
     "runtime": "2h 12m",
     "runtimeMinutes": 132,
-    "imdbRating": 7.1,
+    "imdbRating": 7.2,
     "director": "Satish Kaushik",
     "cast": [
       "Salman Khan",
@@ -7499,13 +7268,13 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
     "intensity": 86,
     "moodProfile": {
-      "aashiqui": 86,
-      "aansu": 84
+      "aansu": 84,
+      "aashiqui": 86
     },
     "synopsis": "A brash college rowdy falls deeply for a gentle woman, only for a brutal attack to shatter their world.",
     "tags": [
@@ -7519,8 +7288,8 @@
     "id": "ek-hasina-thi-2004",
     "title": "Ek Hasina Thi",
     "year": 2004,
-    "runtime": "2h 0m",
-    "runtimeMinutes": 120,
+    "runtime": "2h 19m",
+    "runtimeMinutes": 139,
     "imdbRating": 7.5,
     "director": "Sriram Raghavan",
     "cast": [
@@ -7533,9 +7302,9 @@
       "dimag",
       "josh"
     ],
-    "intensity": 84,
+    "intensity": 86,
     "moodProfile": {
-      "dimag": 84,
+      "dimag": 86,
       "josh": 72
     },
     "synopsis": "Framed by a charming mobster, a naive woman endures prison and emerges with a cold, calculated plan.",
@@ -7562,13 +7331,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 80,
     "moodProfile": {
-      "josh": 80,
-      "dimag": 68
+      "dimag": 68,
+      "josh": 80
     },
     "synopsis": "Three young men from vastly different worlds collide on Kolkata's Howrah Bridge, altering their fates.",
     "tags": [
@@ -7594,14 +7363,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "hasna",
-      "sukoon"
+      "hasna"
     ],
-    "intensity": 56,
+    "intensity": 78,
     "moodProfile": {
-      "aashiqui": 56,
-      "hasna": 58,
-      "sukoon": 64
+      "aashiqui": 78,
+      "hasna": 72
     },
     "synopsis": "Two sparring acquaintances keep crossing paths across continents over a decade before realizing they belong together.",
     "tags": [
@@ -7630,10 +7397,10 @@
       "dimag",
       "josh"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "dimag": 80,
-      "josh": 82
+      "dimag": 82,
+      "josh": 78
     },
     "synopsis": "A battered police escort unit must transport an alleged terrorist across Maharashtra while hunted by insiders.",
     "tags": [
@@ -7649,7 +7416,7 @@
     "year": 2004,
     "runtime": "2h 30m",
     "runtimeMinutes": 150,
-    "imdbRating": 7,
+    "imdbRating": 7.1,
     "director": "Priyadarshan",
     "cast": [
       "Akshaye Khanna",
@@ -7659,13 +7426,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "aashiqui"
+      "aashiqui",
+      "hasna"
     ],
-    "intensity": 84,
+    "intensity": 86,
     "moodProfile": {
-      "hasna": 84,
-      "aashiqui": 48
+      "aashiqui": 48,
+      "hasna": 86
     },
     "synopsis": "Two feuding rural families are thrown into chaos when their youngest members pretend to fall in love.",
     "tags": [
@@ -7679,8 +7446,8 @@
     "id": "ab-tak-chhappan-2004",
     "title": "Ab Tak Chhappan",
     "year": 2004,
-    "runtime": "1h 52m",
-    "runtimeMinutes": 112,
+    "runtime": "2h 9m",
+    "runtimeMinutes": 129,
     "imdbRating": 7.8,
     "director": "Shimit Amin",
     "cast": [
@@ -7693,10 +7460,10 @@
       "dimag",
       "josh"
     ],
-    "intensity": 82,
+    "intensity": 84,
     "moodProfile": {
-      "dimag": 82,
-      "josh": 76
+      "dimag": 84,
+      "josh": 74
     },
     "synopsis": "A seasoned Mumbai encounter specialist navigates underworld politics and shifting loyalties inside his own force.",
     "tags": [
@@ -7712,7 +7479,7 @@
     "year": 2004,
     "runtime": "2h 59m",
     "runtimeMinutes": 179,
-    "imdbRating": 7,
+    "imdbRating": 7.1,
     "director": "Farah Khan",
     "cast": [
       "Shah Rukh Khan",
@@ -7722,15 +7489,15 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
+      "aashiqui",
       "hasna",
-      "aashiqui"
+      "josh"
     ],
-    "intensity": 78,
+    "intensity": 80,
     "moodProfile": {
-      "josh": 78,
-      "hasna": 66,
-      "aashiqui": 56
+      "aashiqui": 56,
+      "hasna": 68,
+      "josh": 80
     },
     "synopsis": "An Army major goes undercover as a college student in Darjeeling to protect his general's daughter and reconcile his family.",
     "tags": [
@@ -7746,7 +7513,7 @@
     "year": 2004,
     "runtime": "2h 0m",
     "runtimeMinutes": 120,
-    "imdbRating": 7.6,
+    "imdbRating": 7.7,
     "director": "Rituparno Ghosh",
     "cast": [
       "Ajay Devgn",
@@ -7758,10 +7525,10 @@
       "aansu",
       "aashiqui"
     ],
-    "intensity": 58,
+    "intensity": 72,
     "moodProfile": {
-      "aansu": 58,
-      "aashiqui": 48
+      "aansu": 72,
+      "aashiqui": 56
     },
     "synopsis": "Two former lovers reunite for one rainy afternoon in Kolkata, hiding their quiet hardships behind white lies.",
     "tags": [
@@ -7792,7 +7559,7 @@
     "intensity": 76,
     "moodProfile": {
       "aansu": 76,
-      "dimag": 64
+      "dimag": 70
     },
     "synopsis": "Three idealistic friends in 1970s Emergency-era India take divergent paths of revolution, power, and love.",
     "tags": [
@@ -7806,8 +7573,8 @@
     "id": "parineeta-2005",
     "title": "Parineeta",
     "year": 2005,
-    "runtime": "2h 11m",
-    "runtimeMinutes": 131,
+    "runtime": "2h 10m",
+    "runtimeMinutes": 130,
     "imdbRating": 7.2,
     "director": "Pradeep Sarkar",
     "cast": [
@@ -7820,10 +7587,10 @@
       "aashiqui",
       "sukoon"
     ],
-    "intensity": 72,
+    "intensity": 76,
     "moodProfile": {
-      "aashiqui": 72,
-      "sukoon": 60
+      "aashiqui": 76,
+      "sukoon": 62
     },
     "synopsis": "In 1960s Calcutta, childhood friends navigate unspoken love, pride, and family debt.",
     "tags": [
@@ -7837,8 +7604,8 @@
     "id": "sarkar-2005",
     "title": "Sarkar",
     "year": 2005,
-    "runtime": "2h 4m",
-    "runtimeMinutes": 124,
+    "runtime": "2h 3m",
+    "runtimeMinutes": 123,
     "imdbRating": 7.6,
     "director": "Ram Gopal Varma",
     "cast": [
@@ -7851,10 +7618,10 @@
       "dimag",
       "josh"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "dimag": 80,
-      "josh": 74
+      "dimag": 82,
+      "josh": 72
     },
     "synopsis": "An influential Mumbai patriarch who dispenses parallel justice faces a ruthless conspiracy against his family.",
     "tags": [
@@ -7870,7 +7637,7 @@
     "year": 2005,
     "runtime": "2h 50m",
     "runtimeMinutes": 170,
-    "imdbRating": 6.2,
+    "imdbRating": 6.3,
     "director": "Shaad Ali",
     "cast": [
       "Abhishek Bachchan",
@@ -7879,15 +7646,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "safar",
-      "aashiqui"
+      "aashiqui",
+      "hasna"
     ],
-    "intensity": 74,
+    "intensity": 76,
     "moodProfile": {
-      "hasna": 74,
-      "safar": 68,
-      "aashiqui": 52
+      "aashiqui": 54,
+      "hasna": 76
     },
     "synopsis": "Two small-town dreamers run away and become India's most flamboyant con artists, chased by a relentless cop.",
     "tags": [
@@ -7912,13 +7677,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "aansu",
+      "dimag"
     ],
-    "intensity": 64,
+    "intensity": 70,
     "moodProfile": {
-      "dimag": 64,
-      "aansu": 60
+      "aansu": 58,
+      "dimag": 70
     },
     "synopsis": "An idealistic entertainment journalist peeks behind the glittering, cynical facade of Mumbai's high society.",
     "tags": [
@@ -7934,7 +7699,7 @@
     "year": 2005,
     "runtime": "1h 30m",
     "runtimeMinutes": 90,
-    "imdbRating": 7.2,
+    "imdbRating": 7.1,
     "director": "Homi Adajania",
     "cast": [
       "Saif Ali Khan",
@@ -7947,10 +7712,10 @@
       "dimag",
       "hasna"
     ],
-    "intensity": 76,
+    "intensity": 80,
     "moodProfile": {
-      "dimag": 76,
-      "hasna": 48
+      "dimag": 80,
+      "hasna": 50
     },
     "synopsis": "A mysterious drifter enters a dysfunctional Parsi family in Panchgani, uncovering dark, twisted secrets.",
     "tags": [
@@ -7966,7 +7731,7 @@
     "year": 2006,
     "runtime": "2h 44m",
     "runtimeMinutes": 164,
-    "imdbRating": 6.9,
+    "imdbRating": 7.1,
     "director": "Priyadarshan",
     "cast": [
       "Shahid Kapoor",
@@ -8024,8 +7789,8 @@
     "id": "dor-2006",
     "title": "Dor",
     "year": 2006,
-    "runtime": "2h 27m",
-    "runtimeMinutes": 147,
+    "runtime": "2h 3m",
+    "runtimeMinutes": 123,
     "imdbRating": 7.9,
     "director": "Nagesh Kukunoor",
     "cast": [
@@ -8033,17 +7798,15 @@
       "Gul Panag",
       "Shreyas Talpade"
     ],
-    "primaryMood": "safar",
+    "primaryMood": "aansu",
     "moods": [
-      "safar",
       "aansu",
       "sukoon"
     ],
-    "intensity": 66,
+    "intensity": 78,
     "moodProfile": {
-      "safar": 66,
-      "aansu": 76,
-      "sukoon": 60
+      "aansu": 78,
+      "sukoon": 62
     },
     "synopsis": "A spirited Himachal woman journeys across Rajasthan to seek forgiveness from a grieving widow.",
     "tags": [
@@ -8068,15 +7831,15 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
+      "aansu",
       "aashiqui",
-      "dimag",
-      "aansu"
+      "dimag"
     ],
     "intensity": 80,
     "moodProfile": {
+      "aansu": 74,
       "aashiqui": 80,
-      "dimag": 74,
-      "aansu": 72
+      "dimag": 72
     },
     "synopsis": "A blind Kashmiri girl falls for a charming Delhi tour guide who hides a dangerous double life.",
     "tags": [
@@ -8092,7 +7855,7 @@
     "year": 2006,
     "runtime": "2h 51m",
     "runtimeMinutes": 171,
-    "imdbRating": 7.1,
+    "imdbRating": 7.2,
     "director": "Farhan Akhtar",
     "cast": [
       "Shah Rukh Khan",
@@ -8101,13 +7864,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 82,
     "moodProfile": {
-      "josh": 82,
-      "dimag": 78
+      "dimag": 78,
+      "josh": 82
     },
     "synopsis": "A slick Mumbai underworld boss is replaced by a simple lookalike—until the game flips on everyone.",
     "tags": [
@@ -8131,17 +7894,15 @@
       "Kay Kay Menon",
       "Shilpa Shetty"
     ],
-    "primaryMood": "sukoon",
+    "primaryMood": "aashiqui",
     "moods": [
-      "sukoon",
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 58,
+    "intensity": 70,
     "moodProfile": {
-      "sukoon": 58,
-      "aashiqui": 64,
-      "aansu": 60
+      "aansu": 62,
+      "aashiqui": 70
     },
     "synopsis": "Nine urban souls navigate loneliness, infidelity, and second chances across bustling Mumbai.",
     "tags": [
@@ -8157,7 +7918,7 @@
     "year": 2007,
     "runtime": "2h 17m",
     "runtimeMinutes": 137,
-    "imdbRating": 7.6,
+    "imdbRating": 7.5,
     "director": "Navdeep Singh",
     "cast": [
       "Abhay Deol",
@@ -8169,9 +7930,9 @@
     "moods": [
       "dimag"
     ],
-    "intensity": 78,
+    "intensity": 82,
     "moodProfile": {
-      "dimag": 78
+      "dimag": 82
     },
     "synopsis": "A suspended Rajasthan engineer-turned-detective-novelist gets pulled into a real small-town conspiracy.",
     "tags": [
@@ -8187,7 +7948,7 @@
     "year": 2007,
     "runtime": "2h 16m",
     "runtimeMinutes": 136,
-    "imdbRating": 7.4,
+    "imdbRating": 7.6,
     "director": "Indra Kumar",
     "cast": [
       "Sanjay Dutt",
@@ -8203,7 +7964,7 @@
     "intensity": 90,
     "moodProfile": {
       "hasna": 90,
-      "safar": 62
+      "safar": 60
     },
     "synopsis": "Four jobless friends race against a crooked cop to unearth a hidden treasure in Goa.",
     "tags": [
@@ -8229,14 +7990,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "sukoon",
       "hasna"
     ],
-    "intensity": 66,
+    "intensity": 78,
     "moodProfile": {
-      "aashiqui": 66,
-      "sukoon": 70,
-      "hasna": 54
+      "aashiqui": 78,
+      "hasna": 62
     },
     "synopsis": "A London-born woman marries a desi boy in Punjab to appease her father, only to fall for his quiet grace.",
     "tags": [
@@ -8252,24 +8011,22 @@
     "year": 2007,
     "runtime": "2h 20m",
     "runtimeMinutes": 140,
-    "imdbRating": 7.2,
+    "imdbRating": 6.8,
     "director": "R. Balki",
     "cast": [
       "Amitabh Bachchan",
       "Tabu",
       "Paresh Rawal"
     ],
-    "primaryMood": "sukoon",
+    "primaryMood": "aashiqui",
     "moods": [
-      "sukoon",
       "aashiqui",
       "hasna"
     ],
-    "intensity": 52,
+    "intensity": 74,
     "moodProfile": {
-      "sukoon": 52,
-      "aashiqui": 54,
-      "hasna": 56
+      "aashiqui": 74,
+      "hasna": 66
     },
     "synopsis": "A grumpy 64-year-old London chef falls for a spirited 34-year-old woman—and must win over her younger father.",
     "tags": [
@@ -8283,9 +8040,9 @@
     "id": "1971-2007",
     "title": "1971",
     "year": 2007,
-    "runtime": "2h 16m",
-    "runtimeMinutes": 136,
-    "imdbRating": 8.1,
+    "runtime": "2h 40m",
+    "runtimeMinutes": 160,
+    "imdbRating": 8.2,
     "director": "Amrit Sagar",
     "cast": [
       "Manoj Bajpayee",
@@ -8295,15 +8052,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
       "aansu",
-      "dimag"
+      "josh"
     ],
-    "intensity": 80,
+    "intensity": 84,
     "moodProfile": {
-      "josh": 80,
-      "aansu": 76,
-      "dimag": 72
+      "aansu": 78,
+      "josh": 84
     },
     "synopsis": "Six Indian POWs attempt a harrowing escape across Pakistani territory six years after the 1971 war.",
     "tags": [
@@ -8327,17 +8082,15 @@
       "Purab Kohli",
       "Prachi Desai"
     ],
-    "primaryMood": "safar",
+    "primaryMood": "josh",
     "moods": [
-      "safar",
-      "sukoon",
-      "josh"
+      "josh",
+      "sukoon"
     ],
-    "intensity": 68,
+    "intensity": 82,
     "moodProfile": {
-      "safar": 68,
-      "sukoon": 64,
-      "josh": 70
+      "josh": 82,
+      "sukoon": 70
     },
     "synopsis": "Four estranged members of a once-promising Mumbai rock band reunite a decade later to reclaim their music.",
     "tags": [
@@ -8351,9 +8104,9 @@
     "id": "aamir-2008",
     "title": "Aamir",
     "year": 2008,
-    "runtime": "1h 39m",
-    "runtimeMinutes": 99,
-    "imdbRating": 7.7,
+    "runtime": "1h 36m",
+    "runtimeMinutes": 96,
+    "imdbRating": 7.6,
     "director": "Raj Kumar Gupta",
     "cast": [
       "Rajeev Khandelwal",
@@ -8361,13 +8114,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "josh"
+      "dimag"
     ],
-    "intensity": 84,
+    "intensity": 88,
     "moodProfile": {
-      "dimag": 84,
-      "josh": 74
+      "dimag": 88
     },
     "synopsis": "A young doctor returning from London is blackmailed by a mysterious voice on the phone across Mumbai.",
     "tags": [
@@ -8383,7 +8134,7 @@
     "year": 2008,
     "runtime": "3h 3m",
     "runtimeMinutes": 183,
-    "imdbRating": 7.3,
+    "imdbRating": 7.4,
     "director": "A.R. Murugadoss",
     "cast": [
       "Aamir Khan",
@@ -8392,15 +8143,15 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
+      "aansu",
       "dimag",
-      "aansu"
+      "josh"
     ],
     "intensity": 88,
     "moodProfile": {
-      "josh": 88,
-      "dimag": 78,
-      "aansu": 70
+      "aansu": 72,
+      "dimag": 76,
+      "josh": 88
     },
     "synopsis": "A tycoon suffering from short-term memory loss uses Polaroids and tattoos to hunt down his fiancée's killer.",
     "tags": [
@@ -8426,14 +8177,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "sukoon",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 66,
+    "intensity": 82,
     "moodProfile": {
-      "aashiqui": 66,
-      "sukoon": 74,
-      "hasna": 52
+      "aashiqui": 82,
+      "sukoon": 68
     },
     "synopsis": "A shy Amritsar clerk creates a flamboyant alter ego to make his heartbroken new wife fall in love.",
     "tags": [
@@ -8447,8 +8196,8 @@
     "id": "dasvidaniya-2008",
     "title": "Dasvidaniya",
     "year": 2008,
-    "runtime": "1h 53m",
-    "runtimeMinutes": 113,
+    "runtime": "1h 57m",
+    "runtimeMinutes": 117,
     "imdbRating": 7.8,
     "director": "Shashant Shah",
     "cast": [
@@ -8457,17 +8206,15 @@
       "Neha Dhupia",
       "Rajat Kapoor"
     ],
-    "primaryMood": "sukoon",
+    "primaryMood": "aansu",
     "moods": [
-      "sukoon",
       "aansu",
-      "hasna"
+      "sukoon"
     ],
-    "intensity": 64,
+    "intensity": 80,
     "moodProfile": {
-      "sukoon": 64,
-      "aansu": 72,
-      "hasna": 48
+      "aansu": 80,
+      "sukoon": 70
     },
     "synopsis": "An ordinary, overlooked Mumbai accountant diagnosed with terminal cancer writes a 10-item bucket list.",
     "tags": [
@@ -8481,8 +8228,8 @@
     "id": "love-aaj-kal-2009",
     "title": "Love Aaj Kal",
     "year": 2009,
-    "runtime": "2h 8m",
-    "runtimeMinutes": 128,
+    "runtime": "2h 9m",
+    "runtimeMinutes": 129,
     "imdbRating": 6.8,
     "director": "Imtiaz Ali",
     "cast": [
@@ -8495,9 +8242,9 @@
       "aashiqui",
       "sukoon"
     ],
-    "intensity": 62,
+    "intensity": 78,
     "moodProfile": {
-      "aashiqui": 62,
+      "aashiqui": 78,
       "sukoon": 58
     },
     "synopsis": "Modern career-first romance is mirrored against an old-school 1960s love story in this Imtiaz Ali favorite.",
@@ -8526,9 +8273,9 @@
       "aansu",
       "sukoon"
     ],
-    "intensity": 74,
+    "intensity": 80,
     "moodProfile": {
-      "aansu": 74,
+      "aansu": 80,
       "sukoon": 68
     },
     "synopsis": "A bright 12-year-old boy with progeria brings his estranged parents closer together with humor and grace.",
@@ -8558,10 +8305,10 @@
       "dimag",
       "josh"
     ],
-    "intensity": 84,
+    "intensity": 86,
     "moodProfile": {
-      "dimag": 84,
-      "josh": 80
+      "dimag": 86,
+      "josh": 78
     },
     "synopsis": "A law student in Rajasthan gets sucked into ruthless student politics and a separatist conspiracy.",
     "tags": [
@@ -8587,15 +8334,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "safar",
-      "hasna"
+      "dimag",
+      "sukoon"
     ],
-    "intensity": 56,
+    "intensity": 70,
     "moodProfile": {
-      "sukoon": 56,
-      "safar": 58,
-      "hasna": 48
+      "dimag": 64,
+      "sukoon": 70
     },
     "synopsis": "An ambitious outsider and a struggling actress navigate the compromises and luck of Bollywood.",
     "tags": [
@@ -8624,10 +8369,10 @@
       "aansu",
       "dimag"
     ],
-    "intensity": 74,
+    "intensity": 78,
     "moodProfile": {
-      "aansu": 74,
-      "dimag": 70
+      "aansu": 78,
+      "dimag": 72
     },
     "synopsis": "Three college friends in America have their lives shattered in the aftermath of 9/11.",
     "tags": [
@@ -8641,8 +8386,8 @@
     "id": "ishqiya-2010",
     "title": "Ishqiya",
     "year": 2010,
-    "runtime": "1h 58m",
-    "runtimeMinutes": 118,
+    "runtime": "1h 55m",
+    "runtimeMinutes": 115,
     "imdbRating": 7.3,
     "director": "Abhishek Chaubey",
     "cast": [
@@ -8652,15 +8397,15 @@
     ],
     "primaryMood": "dimag",
     "moods": [
+      "aashiqui",
       "dimag",
-      "hasna",
-      "aashiqui"
+      "hasna"
     ],
-    "intensity": 72,
+    "intensity": 76,
     "moodProfile": {
-      "dimag": 72,
-      "hasna": 64,
-      "aashiqui": 60
+      "aashiqui": 62,
+      "dimag": 76,
+      "hasna": 68
     },
     "synopsis": "Two small-time crooks hiding in rural UP fall for a seductive widow who has plans of her own.",
     "tags": [
@@ -8686,14 +8431,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "safar",
       "hasna"
     ],
-    "intensity": 68,
+    "intensity": 78,
     "moodProfile": {
-      "aashiqui": 68,
-      "safar": 62,
-      "hasna": 64
+      "aashiqui": 78,
+      "hasna": 68
     },
     "synopsis": "Two ambitious Delhi twenty-somethings launch a wedding planning business—with a strict \"no falling in love\" rule.",
     "tags": [
@@ -8707,8 +8450,8 @@
     "id": "peepli-live-2010",
     "title": "Peepli Live",
     "year": 2010,
-    "runtime": "1h 35m",
-    "runtimeMinutes": 95,
+    "runtime": "1h 44m",
+    "runtimeMinutes": 104,
     "imdbRating": 7.4,
     "director": "Anusha Rizvi",
     "cast": [
@@ -8718,13 +8461,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "safar"
+      "dimag",
+      "hasna"
     ],
-    "intensity": 66,
+    "intensity": 72,
     "moodProfile": {
-      "hasna": 66,
-      "safar": 48
+      "dimag": 58,
+      "hasna": 72
     },
     "synopsis": "A debt-ridden farmer's offhand threat of suicide turns his village into a circus for greedy media and politicians.",
     "tags": [
@@ -8738,8 +8481,8 @@
     "id": "once-upon-a-time-in-mumbaai-2010",
     "title": "Once Upon a Time in Mumbaai",
     "year": 2010,
-    "runtime": "2h 14m",
-    "runtimeMinutes": 134,
+    "runtime": "2h 15m",
+    "runtimeMinutes": 135,
     "imdbRating": 7.4,
     "director": "Milan Luthria",
     "cast": [
@@ -8750,13 +8493,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 82,
     "moodProfile": {
-      "josh": 82,
-      "dimag": 74
+      "dimag": 70,
+      "josh": 82
     },
     "synopsis": "An idealistic 1970s smuggler's empire is challenged by his ruthless, ambitious protégé.",
     "tags": [
@@ -8770,8 +8513,8 @@
     "id": "tere-bin-laden-2010",
     "title": "Tere Bin Laden",
     "year": 2010,
-    "runtime": "1h 35m",
-    "runtimeMinutes": 95,
+    "runtime": "1h 38m",
+    "runtimeMinutes": 98,
     "imdbRating": 7.2,
     "director": "Abhishek Sharma",
     "cast": [
@@ -8783,9 +8526,9 @@
     "moods": [
       "hasna"
     ],
-    "intensity": 82,
+    "intensity": 84,
     "moodProfile": {
-      "hasna": 82
+      "hasna": 84
     },
     "synopsis": "A desperate Pakistani reporter fakes a Osama bin Laden video with a poultry farmer to get a US visa.",
     "tags": [
@@ -8799,8 +8542,8 @@
     "id": "phas-gaye-re-obama-2010",
     "title": "Phas Gaye Re Obama",
     "year": 2010,
-    "runtime": "1h 45m",
-    "runtimeMinutes": 105,
+    "runtime": "1h 48m",
+    "runtimeMinutes": 108,
     "imdbRating": 7.5,
     "director": "Subhash Kapoor",
     "cast": [
@@ -8813,9 +8556,9 @@
     "moods": [
       "hasna"
     ],
-    "intensity": 74,
+    "intensity": 78,
     "moodProfile": {
-      "hasna": 74
+      "hasna": 78
     },
     "synopsis": "A bankrupt NRI is kidnapped by recession-hit UP gangsters who soon realize he has no money left.",
     "tags": [
@@ -8840,15 +8583,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag",
-      "aansu"
+      "aansu",
+      "josh"
     ],
     "intensity": 78,
     "moodProfile": {
-      "josh": 78,
-      "dimag": 70,
-      "aansu": 72
+      "aansu": 70,
+      "josh": 78
     },
     "synopsis": "A grieving sister and a fierce journalist fight for years to convict a politician's son.",
     "tags": [
@@ -8880,7 +8621,7 @@
     "intensity": 84,
     "moodProfile": {
       "dimag": 84,
-      "josh": 74
+      "josh": 68
     },
     "synopsis": "Five affluent Mumbai friends cover up a drunken hit-and-run, spiraling into blackmail and paranoia.",
     "tags": [
@@ -8894,10 +8635,10 @@
     "id": "chillar-party-2011",
     "title": "Chillar Party",
     "year": 2011,
-    "runtime": "2h 15m",
-    "runtimeMinutes": 135,
-    "imdbRating": 7.4,
-    "director": "Nitesh Tiwari",
+    "runtime": "2h 7m",
+    "runtimeMinutes": 127,
+    "imdbRating": 7.5,
+    "director": "Nitesh Tiwari, Vikas Bahl",
     "cast": [
       "Irfan Khan",
       "Sanath Menon",
@@ -8905,15 +8646,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
       "hasna",
-      "safar"
+      "sukoon"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "sukoon": 76,
-      "hasna": 68,
-      "safar": 54
+      "hasna": 72,
+      "sukoon": 78
     },
     "synopsis": "A gang of Mumbai housing-society kids rallies to save a stray dog from a scheming politician.",
     "tags": [
@@ -8927,9 +8666,9 @@
     "id": "the-dirty-picture-2011",
     "title": "The Dirty Picture",
     "year": 2011,
-    "runtime": "2h 25m",
-    "runtimeMinutes": 145,
-    "imdbRating": 6.7,
+    "runtime": "2h 24m",
+    "runtimeMinutes": 144,
+    "imdbRating": 6.5,
     "director": "Milan Luthria",
     "cast": [
       "Vidya Balan",
@@ -8938,13 +8677,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aansu"
+      "aansu",
+      "josh"
     ],
     "intensity": 76,
     "moodProfile": {
-      "josh": 76,
-      "aansu": 70
+      "aansu": 70,
+      "josh": 76
     },
     "synopsis": "The meteoric rise and tragic fall of 1980s South Indian siren Silk Smitha.",
     "tags": [
@@ -8958,8 +8697,8 @@
     "id": "ship-of-theseus-2012",
     "title": "Ship of Theseus",
     "year": 2012,
-    "runtime": "2h 20m",
-    "runtimeMinutes": 140,
+    "runtime": "2h 23m",
+    "runtimeMinutes": 143,
     "imdbRating": 8,
     "director": "Anand Gandhi",
     "cast": [
@@ -8967,15 +8706,15 @@
       "Neeraj Kabi",
       "Sohum Shah"
     ],
-    "primaryMood": "sukoon",
+    "primaryMood": "dimag",
     "moods": [
-      "sukoon",
-      "safar"
+      "dimag",
+      "sukoon"
     ],
-    "intensity": 34,
+    "intensity": 86,
     "moodProfile": {
-      "sukoon": 34,
-      "safar": 38
+      "dimag": 86,
+      "sukoon": 72
     },
     "synopsis": "A blind photographer, an ailing monk, and a stockbroker explore identity, ethics, and transformation.",
     "tags": [
@@ -8991,7 +8730,7 @@
     "year": 2012,
     "runtime": "2h 20m",
     "runtimeMinutes": 140,
-    "imdbRating": 6.5,
+    "imdbRating": 6.4,
     "director": "Rajesh Mapuskar",
     "cast": [
       "Sharman Joshi",
@@ -9000,15 +8739,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "safar",
-      "hasna"
+      "hasna",
+      "sukoon"
     ],
-    "intensity": 72,
+    "intensity": 76,
     "moodProfile": {
-      "sukoon": 72,
-      "safar": 58,
-      "hasna": 54
+      "hasna": 60,
+      "sukoon": 76
     },
     "synopsis": "A devoted father borrows Sachin Tendulkar's Ferrari without permission to send his son to Lord's.",
     "tags": [
@@ -9034,13 +8771,11 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "safar"
+      "hasna"
     ],
-    "intensity": 82,
+    "intensity": 84,
     "moodProfile": {
-      "hasna": 82,
-      "safar": 56
+      "hasna": 84
     },
     "synopsis": "Four Delhi slackers rely on a friend's prophetic dreams to get rich quick, crossing a ruthless gangster.",
     "tags": [
@@ -9066,13 +8801,11 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "safar"
+      "hasna"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "hasna": 80,
-      "safar": 66
+      "hasna": 82
     },
     "synopsis": "Three slacker friends attend an exclusive rave on a Goan island only to wake up to a zombie outbreak.",
     "tags": [
@@ -9097,13 +8830,13 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 86,
+    "intensity": 88,
     "moodProfile": {
-      "aashiqui": 86,
-      "aansu": 80
+      "aansu": 82,
+      "aashiqui": 88
     },
     "synopsis": "A fading singing superstar mentors a talented bar singer, even as his own addiction threatens their love.",
     "tags": [
@@ -9130,14 +8863,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "sukoon",
       "hasna"
     ],
-    "intensity": 64,
+    "intensity": 76,
     "moodProfile": {
-      "aashiqui": 64,
-      "sukoon": 68,
-      "hasna": 54
+      "aashiqui": 76,
+      "hasna": 64
     },
     "synopsis": "A Punjabi boy and a Tamil girl who meet at IIM Ahmedabad must win over their clashing families.",
     "tags": [
@@ -9163,14 +8894,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "hasna",
-      "sukoon"
+      "hasna"
     ],
-    "intensity": 62,
+    "intensity": 72,
     "moodProfile": {
-      "aashiqui": 62,
-      "hasna": 60,
-      "sukoon": 64
+      "aashiqui": 72,
+      "hasna": 65
     },
     "synopsis": "A struggling entrepreneur bonds with his fiancée's eccentric, brilliant sister during wedding week.",
     "tags": [
@@ -9215,7 +8944,7 @@
     "year": 2014,
     "runtime": "1h 42m",
     "runtimeMinutes": 102,
-    "imdbRating": 5.8,
+    "imdbRating": 5.7,
     "director": "Homi Adajania",
     "cast": [
       "Deepika Padukone",
@@ -9225,15 +8954,13 @@
     ],
     "primaryMood": "safar",
     "moods": [
-      "safar",
       "hasna",
-      "sukoon"
+      "safar"
     ],
-    "intensity": 42,
+    "intensity": 68,
     "moodProfile": {
-      "safar": 42,
-      "hasna": 46,
-      "sukoon": 44
+      "hasna": 62,
+      "safar": 68
     },
     "synopsis": "Five eccentric Goans set out on a rambling road trip to find a postman's long-lost love.",
     "tags": [
@@ -9249,7 +8976,7 @@
     "year": 2014,
     "runtime": "1h 53m",
     "runtimeMinutes": 113,
-    "imdbRating": 7.3,
+    "imdbRating": 7.2,
     "director": "Pradeep Sarkar",
     "cast": [
       "Rani Mukerji",
@@ -9258,13 +8985,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 84,
     "moodProfile": {
-      "josh": 84,
-      "dimag": 78
+      "dimag": 76,
+      "josh": 84
     },
     "synopsis": "A fierce Mumbai Crime Branch officer hunts down a cunning child-trafficking kingpin.",
     "tags": [
@@ -9289,13 +9016,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "sukoon"
+      "aansu",
+      "josh"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "josh": 80,
-      "sukoon": 64
+      "aansu": 52,
+      "josh": 82
     },
     "synopsis": "Manipuri boxer Mary Kom fights poverty, motherhood pressures, and skepticism to win world championships.",
     "tags": [
@@ -9320,13 +9047,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "hasna"
+      "hasna",
+      "sukoon"
     ],
-    "intensity": 70,
+    "intensity": 74,
     "moodProfile": {
-      "sukoon": 70,
-      "hasna": 64
+      "hasna": 66,
+      "sukoon": 74
     },
     "synopsis": "An aspiring Bollywood assistant director kidnapped by militants bonds with his Pakistani captor over cinema.",
     "tags": [
@@ -9354,10 +9081,10 @@
       "dimag",
       "josh"
     ],
-    "intensity": 88,
+    "intensity": 86,
     "moodProfile": {
-      "dimag": 88,
-      "josh": 84
+      "dimag": 86,
+      "josh": 78
     },
     "synopsis": "A couple's highway getaway turns into a relentless night of survival after witnessing an honor killing.",
     "tags": [
@@ -9382,13 +9109,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "aansu",
+      "dimag"
     ],
     "intensity": 86,
     "moodProfile": {
-      "dimag": 86,
-      "aansu": 72
+      "aansu": 72,
+      "dimag": 86
     },
     "synopsis": "A grieving father waits fifteen years to exact cold, methodical vengeance on the bank robber who ruined his life.",
     "tags": [
@@ -9415,9 +9142,9 @@
     "moods": [
       "dimag"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "dimag": 80
+      "dimag": 82
     },
     "synopsis": "In 1943 wartime Calcutta, a young sleuth investigates a missing chemist and uncovers a sprawling conspiracy.",
     "tags": [
@@ -9442,13 +9169,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "aansu",
+      "dimag"
     ],
-    "intensity": 84,
+    "intensity": 86,
     "moodProfile": {
-      "dimag": 84,
-      "aansu": 68
+      "aansu": 66,
+      "dimag": 86
     },
     "synopsis": "Three conflicting perspectives dissect a sensational double-murder investigation inside a Noida home.",
     "tags": [
@@ -9473,13 +9200,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "aansu",
+      "dimag"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "dimag": 76,
-      "aansu": 70
+      "aansu": 68,
+      "dimag": 78
     },
     "synopsis": "The youngest son of a violent Delhi car-jacking family plots his escape through a reluctant arranged marriage.",
     "tags": [
@@ -9495,7 +9222,7 @@
     "year": 2015,
     "runtime": "2h 50m",
     "runtimeMinutes": 170,
-    "imdbRating": 7,
+    "imdbRating": 7.1,
     "director": "Zoya Akhtar",
     "cast": [
       "Anil Kapoor",
@@ -9505,15 +9232,13 @@
     ],
     "primaryMood": "safar",
     "moods": [
-      "safar",
       "hasna",
-      "sukoon"
+      "safar"
     ],
-    "intensity": 62,
+    "intensity": 68,
     "moodProfile": {
-      "safar": 62,
-      "hasna": 60,
-      "sukoon": 58
+      "hasna": 64,
+      "safar": 68
     },
     "synopsis": "A dysfunctional Delhi business family invites friends on a Mediterranean cruise, where secrets spill overboard.",
     "tags": [
@@ -9538,15 +9263,13 @@
     ],
     "primaryMood": "safar",
     "moods": [
-      "safar",
-      "sukoon",
-      "aansu"
+      "aansu",
+      "safar"
     ],
-    "intensity": 58,
+    "intensity": 72,
     "moodProfile": {
-      "safar": 58,
-      "sukoon": 66,
-      "aansu": 64
+      "aansu": 66,
+      "safar": 72
     },
     "synopsis": "A rebellious Delhi college student with cerebral palsy moves to New York, discovering love and independence.",
     "tags": [
@@ -9562,7 +9285,7 @@
     "year": 2015,
     "runtime": "2h 0m",
     "runtimeMinutes": 120,
-    "imdbRating": 8,
+    "imdbRating": 7.9,
     "director": "Ketan Mehta",
     "cast": [
       "Nawazuddin Siddiqui",
@@ -9571,13 +9294,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aansu"
+      "aansu",
+      "josh"
     ],
-    "intensity": 82,
+    "intensity": 84,
     "moodProfile": {
-      "josh": 82,
-      "aansu": 70
+      "aansu": 70,
+      "josh": 84
     },
     "synopsis": "After his wife dies because a mountain blocked the nearest hospital, Dashrath Manjhi carves a road alone for 22 years.",
     "tags": [
@@ -9602,13 +9325,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
-    "intensity": 84,
+    "intensity": 86,
     "moodProfile": {
-      "josh": 84,
-      "dimag": 72
+      "dimag": 70,
+      "josh": 86
     },
     "synopsis": "A cynical Indian businessman in Kuwait risks everything to evacuate 170,000 stranded compatriots during the 1990 invasion.",
     "tags": [
@@ -9663,13 +9386,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "aansu"
+      "aansu",
+      "sukoon"
     ],
     "intensity": 78,
     "moodProfile": {
-      "sukoon": 78,
-      "aansu": 64
+      "aansu": 64,
+      "sukoon": 78
     },
     "synopsis": "A domestic worker enrolls in her rebellious daughter's tenth-grade math class to inspire her to dream bigger.",
     "tags": [
@@ -9697,10 +9420,10 @@
       "safar",
       "sukoon"
     ],
-    "intensity": 66,
+    "intensity": 82,
     "moodProfile": {
-      "safar": 66,
-      "sukoon": 78
+      "safar": 82,
+      "sukoon": 76
     },
     "synopsis": "A 10-year-old girl leads her blind younger brother across Rajasthan to meet Shah Rukh Khan before his ninth birthday.",
     "tags": [
@@ -9725,15 +9448,15 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
+      "aansu",
       "aashiqui",
-      "aansu"
+      "josh"
     ],
     "intensity": 84,
     "moodProfile": {
-      "josh": 84,
+      "aansu": 70,
       "aashiqui": 64,
-      "aansu": 70
+      "josh": 84
     },
     "synopsis": "A washed-up wrestling champion steps back into the MMA ring at forty to win back his self-respect.",
     "tags": [
@@ -9789,13 +9512,13 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
     "intensity": 86,
     "moodProfile": {
-      "aashiqui": 86,
-      "aansu": 84
+      "aansu": 84,
+      "aashiqui": 86
     },
     "synopsis": "A quiet librarian cast out by her father finds fierce, unconditional love with her brooding ex-convict neighbor.",
     "tags": [
@@ -9822,14 +9545,12 @@
     "primaryMood": "hasna",
     "moods": [
       "hasna",
-      "josh",
-      "dimag"
+      "josh"
     ],
-    "intensity": 64,
+    "intensity": 72,
     "moodProfile": {
-      "hasna": 64,
-      "josh": 72,
-      "dimag": 62
+      "hasna": 72,
+      "josh": 68
     },
     "synopsis": "A bumbling Lucknow lawyer rediscovers his conscience when a fake-encounter case lands on his desk.",
     "tags": [
@@ -9854,13 +9575,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "hasna"
+      "hasna",
+      "sukoon"
     ],
     "intensity": 74,
     "moodProfile": {
-      "sukoon": 74,
-      "hasna": 62
+      "hasna": 62,
+      "sukoon": 74
     },
     "synopsis": "An irrepressibly cheerful Mumbai housewife lands a job as a late-night radio jockey.",
     "tags": [
@@ -9885,15 +9606,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
       "aashiqui",
-      "sukoon"
+      "hasna"
     ],
-    "intensity": 72,
+    "intensity": 76,
     "moodProfile": {
-      "hasna": 72,
-      "aashiqui": 56,
-      "sukoon": 64
+      "aashiqui": 58,
+      "hasna": 76
     },
     "synopsis": "A Delhi couple's wedding plans spiral into hilarious awkwardness when he develops performance anxiety.",
     "tags": [
@@ -9907,8 +9626,8 @@
     "id": "death-in-the-gunj-2017",
     "title": "A Death in the Gunj",
     "year": 2017,
-    "runtime": "1h 46m",
-    "runtimeMinutes": 106,
+    "runtime": "1h 47m",
+    "runtimeMinutes": 107,
     "imdbRating": 7.4,
     "director": "Konkona Sen Sharma",
     "cast": [
@@ -9949,17 +9668,15 @@
       "Aahana Kumra",
       "Plabita Borthakur"
     ],
-    "primaryMood": "sukoon",
+    "primaryMood": "dimag",
     "moods": [
-      "sukoon",
-      "hasna",
-      "aansu"
+      "dimag",
+      "hasna"
     ],
-    "intensity": 54,
+    "intensity": 64,
     "moodProfile": {
-      "sukoon": 54,
-      "hasna": 52,
-      "aansu": 58
+      "dimag": 64,
+      "hasna": 56
     },
     "synopsis": "Four women in small-town Bhopal chase secret desires behind closed doors in a rebellious, witty portrait.",
     "tags": [
@@ -9984,15 +9701,15 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
+      "aansu",
       "dimag",
-      "aansu"
+      "josh"
     ],
     "intensity": 82,
     "moodProfile": {
-      "josh": 82,
+      "aansu": 72,
       "dimag": 76,
-      "aansu": 72
+      "josh": 82
     },
     "synopsis": "A blind voice-over artist uses sound and precision to outsmart the powerful brothers who destroyed his life.",
     "tags": [
@@ -10046,13 +9763,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aashiqui"
+      "aashiqui",
+      "josh"
     ],
     "intensity": 84,
     "moodProfile": {
-      "josh": 84,
-      "aashiqui": 64
+      "aashiqui": 64,
+      "josh": 84
     },
     "synopsis": "Sultan Alauddin Khilji's obsessive siege of Chittor collides with Queen Padmavati's fierce honor.",
     "tags": [
@@ -10077,13 +9794,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "josh"
+      "josh",
+      "sukoon"
     ],
     "intensity": 74,
     "moodProfile": {
-      "sukoon": 74,
-      "josh": 72
+      "josh": 72,
+      "sukoon": 74
     },
     "synopsis": "Inspired by Arunachalam Muruganantham, a small-town welder risks social ridicule to invent low-cost sanitary pads.",
     "tags": [
@@ -10111,10 +9828,10 @@
       "dimag",
       "josh"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "dimag": 76,
-      "josh": 78
+      "dimag": 78,
+      "josh": 74
     },
     "synopsis": "An incorruptible income-tax officer conducts a tense 1981 raid on Lucknow's most powerful politician.",
     "tags": [
@@ -10139,13 +9856,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "josh": 80,
-      "dimag": 74
+      "dimag": 74,
+      "josh": 82
     },
     "synopsis": "Indian scientists and soldiers outsmart CIA satellites in 1998 to conduct secret nuclear tests in Pokhran.",
     "tags": [
@@ -10170,13 +9887,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 82,
     "moodProfile": {
-      "josh": 82,
-      "dimag": 72
+      "dimag": 72,
+      "josh": 82
     },
     "synopsis": "A grieving young Mumbai man dons a paper-bag mask to avenge his friend and fight the city's water mafia.",
     "tags": [
@@ -10202,14 +9919,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "hasna",
-      "josh"
+      "hasna"
     ],
-    "intensity": 72,
+    "intensity": 76,
     "moodProfile": {
-      "aansu": 72,
-      "hasna": 62,
-      "josh": 68
+      "aansu": 76,
+      "hasna": 64
     },
     "synopsis": "The turbulent life of actor Sanjay Dutt—his addictions, friendships, and redemption.",
     "tags": [
@@ -10225,7 +9940,7 @@
     "year": 2018,
     "runtime": "2h 36m",
     "runtimeMinutes": 156,
-    "imdbRating": 6.9,
+    "imdbRating": 6.8,
     "director": "Anurag Kashyap",
     "cast": [
       "Taapsee Pannu",
@@ -10234,13 +9949,13 @@
     ],
     "primaryMood": "aashiqui",
     "moods": [
-      "aashiqui",
-      "aansu"
+      "aansu",
+      "aashiqui"
     ],
-    "intensity": 76,
+    "intensity": 80,
     "moodProfile": {
-      "aashiqui": 76,
-      "aansu": 64
+      "aansu": 66,
+      "aashiqui": 80
     },
     "synopsis": "In Amritsar, a fiery young woman is caught between a commitment-phobic DJ and a patient NRI banker.",
     "tags": [
@@ -10256,7 +9971,7 @@
     "year": 2018,
     "runtime": "2h 20m",
     "runtimeMinutes": 140,
-    "imdbRating": 7.3,
+    "imdbRating": 7.2,
     "director": "Anubhav Sinha",
     "cast": [
       "Rishi Kapoor",
@@ -10297,13 +10012,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "hasna"
+      "hasna",
+      "josh"
     ],
     "intensity": 82,
     "moodProfile": {
-      "josh": 82,
-      "hasna": 74
+      "hasna": 76,
+      "josh": 82
     },
     "synopsis": "A martial-arts-obsessed boy born without the ability to feel pain takes on a gang of karate thugs.",
     "tags": [
@@ -10329,13 +10044,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "sukoon"
+      "aansu",
+      "hasna"
     ],
-    "intensity": 76,
+    "intensity": 78,
     "moodProfile": {
-      "hasna": 76,
-      "sukoon": 58
+      "aansu": 54,
+      "hasna": 78
     },
     "synopsis": "Two warring sisters in rural Rajasthan can't stand each other—until marriage separates them.",
     "tags": [
@@ -10360,13 +10075,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aansu"
+      "aansu",
+      "josh"
     ],
     "intensity": 92,
     "moodProfile": {
-      "josh": 92,
-      "aansu": 76
+      "aansu": 76,
+      "josh": 92
     },
     "synopsis": "Twenty-one Sikh soldiers of the 36th Sikhs defend Saragarhi fort against 10,000 invaders in 1897.",
     "tags": [
@@ -10393,9 +10108,9 @@
     "moods": [
       "hasna"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "hasna": 80
+      "hasna": 82
     },
     "synopsis": "An unemployed Mathura man with a gifted female voice lands a call-center job as \"Pooja\", attracting absurd suitors.",
     "tags": [
@@ -10423,10 +10138,10 @@
       "hasna",
       "sukoon"
     ],
-    "intensity": 70,
+    "intensity": 76,
     "moodProfile": {
-      "hasna": 70,
-      "sukoon": 68
+      "hasna": 76,
+      "sukoon": 54
     },
     "synopsis": "A prematurely balding Kanpur man tries every absurd remedy before learning to accept himself.",
     "tags": [
@@ -10453,14 +10168,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "aashiqui",
-      "sukoon"
+      "aashiqui"
     ],
-    "intensity": 82,
+    "intensity": 86,
     "moodProfile": {
-      "aansu": 82,
-      "aashiqui": 64,
-      "sukoon": 58
+      "aansu": 86,
+      "aashiqui": 66
     },
     "synopsis": "Narrated by their late teenage daughter, a couple's 25-year marriage endures unimaginable medical odds.",
     "tags": [
@@ -10476,21 +10189,21 @@
     "year": 2018,
     "runtime": "1h 37m",
     "runtimeMinutes": 97,
-    "imdbRating": 7.2,
+    "imdbRating": 7.1,
     "director": "Ivan Ayr",
     "cast": [
       "Geetika Vidya Ohlyan",
       "Saloni Batra"
     ],
-    "primaryMood": "dimag",
+    "primaryMood": "aansu",
     "moods": [
-      "dimag",
-      "aansu"
+      "aansu",
+      "dimag"
     ],
-    "intensity": 56,
+    "intensity": 66,
     "moodProfile": {
-      "dimag": 56,
-      "aansu": 58
+      "aansu": 66,
+      "dimag": 32
     },
     "synopsis": "A hot-headed Delhi policewoman and her calm superintendent navigate street crime and quiet misogyny.",
     "tags": [
@@ -10506,7 +10219,7 @@
     "year": 2019,
     "runtime": "1h 55m",
     "runtimeMinutes": 115,
-    "imdbRating": 7.5,
+    "imdbRating": 7.4,
     "director": "Seema Pahwa",
     "cast": [
       "Naseeruddin Shah",
@@ -10514,17 +10227,15 @@
       "Vikrant Massey",
       "Supriya Pathak"
     ],
-    "primaryMood": "sukoon",
+    "primaryMood": "aansu",
     "moods": [
-      "sukoon",
       "aansu",
       "hasna"
     ],
-    "intensity": 54,
+    "intensity": 72,
     "moodProfile": {
-      "sukoon": 54,
-      "aansu": 64,
-      "hasna": 48
+      "aansu": 72,
+      "hasna": 56
     },
     "synopsis": "An extended family gathers for thirteen days of mourning in Lucknow, airing old debts and quiet affection.",
     "tags": [
@@ -10551,9 +10262,9 @@
     "moods": [
       "josh"
     ],
-    "intensity": 88,
+    "intensity": 90,
     "moodProfile": {
-      "josh": 88
+      "josh": 90
     },
     "synopsis": "Maratha commander Tanhaji Malusare scales the sheer cliffs of Kondhana fort to reclaim it from Udaybhan.",
     "tags": [
@@ -10569,7 +10280,7 @@
     "year": 2020,
     "runtime": "2h 12m",
     "runtimeMinutes": 132,
-    "imdbRating": 7.6,
+    "imdbRating": 7.5,
     "director": "Rajesh Krishnan",
     "cast": [
       "Kunal Kemmu",
@@ -10579,13 +10290,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "dimag"
+      "dimag",
+      "hasna"
     ],
     "intensity": 84,
     "moodProfile": {
-      "hasna": 84,
-      "dimag": 60
+      "dimag": 60,
+      "hasna": 84
     },
     "synopsis": "A struggling middle-class man finds an unclaimed red suitcase stuffed with cash—wanted by a don and a minister.",
     "tags": [
@@ -10611,13 +10322,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "aansu",
+      "dimag"
     ],
     "intensity": 78,
     "moodProfile": {
-      "dimag": 78,
-      "aansu": 64
+      "aansu": 64,
+      "dimag": 78
     },
     "synopsis": "In 1880s Bengal, a child bride grows into a mysterious, feared matriarch amid unexplained deaths.",
     "tags": [
@@ -10630,10 +10341,10 @@
   {
     "id": "sir-2020",
     "title": "Sir",
-    "year": 2020,
+    "year": 2018,
     "runtime": "1h 39m",
     "runtimeMinutes": 99,
-    "imdbRating": 7.6,
+    "imdbRating": 7.7,
     "director": "Rohena Gera",
     "cast": [
       "Tillotama Shome",
@@ -10644,10 +10355,10 @@
       "aashiqui",
       "sukoon"
     ],
-    "intensity": 38,
+    "intensity": 30,
     "moodProfile": {
-      "aashiqui": 38,
-      "sukoon": 44
+      "aashiqui": 30,
+      "sukoon": 72
     },
     "synopsis": "A widowed domestic worker in Mumbai and her heartbroken employer share a tender, unspoken bond across class.",
     "tags": [
@@ -10661,9 +10372,9 @@
     "id": "sandeep-aur-pinky-faraar-2021",
     "title": "Sandeep Aur Pinky Faraar",
     "year": 2021,
-    "runtime": "2h 5m",
-    "runtimeMinutes": 125,
-    "imdbRating": 6.4,
+    "runtime": "2h 6m",
+    "runtimeMinutes": 126,
+    "imdbRating": 6.3,
     "director": "Dibakar Banerjee",
     "cast": [
       "Arjun Kapoor",
@@ -10673,13 +10384,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "safar"
+      "dimag"
     ],
-    "intensity": 72,
+    "intensity": 80,
     "moodProfile": {
-      "dimag": 72,
-      "safar": 54
+      "dimag": 80
     },
     "synopsis": "A suspended Haryana cop and a corporate banker on the run hide in a quiet border town in Uttarakhand.",
     "tags": [
@@ -10705,13 +10414,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "hasna"
+      "hasna",
+      "sukoon"
     ],
-    "intensity": 64,
+    "intensity": 66,
     "moodProfile": {
-      "sukoon": 64,
-      "hasna": 52
+      "hasna": 54,
+      "sukoon": 66
     },
     "synopsis": "A young widow unable to cry for her late husband discovers a surprising secret about him—and herself.",
     "tags": [
@@ -10727,7 +10436,7 @@
     "year": 2021,
     "runtime": "2h 10m",
     "runtimeMinutes": 130,
-    "imdbRating": 6.9,
+    "imdbRating": 6.8,
     "director": "Amit V. Masurkar",
     "cast": [
       "Vidya Balan",
@@ -10739,10 +10448,10 @@
       "dimag",
       "sukoon"
     ],
-    "intensity": 52,
+    "intensity": 62,
     "moodProfile": {
-      "dimag": 52,
-      "sukoon": 44
+      "dimag": 62,
+      "sukoon": 48
     },
     "synopsis": "An understated forest officer navigates local politics and bureaucracy to safely capture a wandering tigress.",
     "tags": [
@@ -10756,8 +10465,8 @@
     "id": "83-2021",
     "title": "83",
     "year": 2021,
-    "runtime": "2h 42m",
-    "runtimeMinutes": 162,
+    "runtime": "2h 40m",
+    "runtimeMinutes": 160,
     "imdbRating": 7.5,
     "director": "Kabir Khan",
     "cast": [
@@ -10767,13 +10476,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "sukoon"
+      "aansu",
+      "josh"
     ],
-    "intensity": 84,
+    "intensity": 88,
     "moodProfile": {
-      "josh": 84,
-      "sukoon": 74
+      "aansu": 60,
+      "josh": 88
     },
     "synopsis": "Captain Kapil Dev leads India's underdog cricket squad to a historic 1983 World Cup victory at Lord's.",
     "tags": [
@@ -10799,13 +10508,13 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "hasna"
+      "hasna",
+      "sukoon"
     ],
     "intensity": 72,
     "moodProfile": {
-      "sukoon": 72,
-      "hasna": 64
+      "hasna": 64,
+      "sukoon": 72
     },
     "synopsis": "A gay policeman and a lesbian teacher enter a lavender marriage to appease their families in Dehradun.",
     "tags": [
@@ -10819,8 +10528,8 @@
     "id": "gangubai-kathiawadi-2022",
     "title": "Gangubai Kathiawadi",
     "year": 2022,
-    "runtime": "2h 32m",
-    "runtimeMinutes": 152,
+    "runtime": "2h 34m",
+    "runtimeMinutes": 154,
     "imdbRating": 7.8,
     "director": "Sanjay Leela Bhansali",
     "cast": [
@@ -10831,13 +10540,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aansu"
+      "aansu",
+      "josh"
     ],
     "intensity": 84,
     "moodProfile": {
-      "josh": 84,
-      "aansu": 72
+      "aansu": 72,
+      "josh": 84
     },
     "synopsis": "Betrayed into Kamathipura, a young woman rises to become the fierce, beloved matriarch of Mumbai's red-light district.",
     "tags": [
@@ -10851,8 +10560,8 @@
     "id": "jhund-2022",
     "title": "Jhund",
     "year": 2022,
-    "runtime": "2h 58m",
-    "runtimeMinutes": 178,
+    "runtime": "2h 56m",
+    "runtimeMinutes": 176,
     "imdbRating": 7.4,
     "director": "Nagraj Manjule",
     "cast": [
@@ -10862,15 +10571,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "sukoon",
-      "safar"
+      "aansu",
+      "josh"
     ],
-    "intensity": 78,
+    "intensity": 82,
     "moodProfile": {
-      "josh": 78,
-      "sukoon": 72,
-      "safar": 58
+      "aansu": 62,
+      "josh": 82
     },
     "synopsis": "A retired Nagpur sports teacher channels slum teenagers into a national-level slum-soccer team.",
     "tags": [
@@ -10886,7 +10593,7 @@
     "year": 2022,
     "runtime": "2h 6m",
     "runtimeMinutes": 126,
-    "imdbRating": 6.7,
+    "imdbRating": 6.6,
     "director": "Suresh Triveni",
     "cast": [
       "Vidya Balan",
@@ -10895,13 +10602,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "aansu",
+      "dimag"
     ],
     "intensity": 72,
     "moodProfile": {
-      "dimag": 72,
-      "aansu": 64
+      "aansu": 64,
+      "dimag": 72
     },
     "synopsis": "A celebrated journalist and her own cook collide over guilt and class after a late-night hit-and-run.",
     "tags": [
@@ -10957,15 +10664,15 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
+      "dimag",
       "hasna",
-      "dimag"
+      "josh"
     ],
     "intensity": 80,
     "moodProfile": {
-      "josh": 80,
+      "dimag": 70,
       "hasna": 74,
-      "dimag": 70
+      "josh": 80
     },
     "synopsis": "A Bollywood action star accidentally kills a Haryanvi councillor's brother and is chased to London by his vengeful sibling.",
     "tags": [
@@ -10981,7 +10688,7 @@
     "year": 2023,
     "runtime": "1h 55m",
     "runtimeMinutes": 115,
-    "imdbRating": 6.9,
+    "imdbRating": 6.7,
     "director": "Yashowardhan Mishra",
     "cast": [
       "Sanya Malhotra",
@@ -10992,14 +10699,12 @@
     "primaryMood": "hasna",
     "moods": [
       "hasna",
-      "sukoon",
-      "dimag"
+      "sukoon"
     ],
-    "intensity": 68,
+    "intensity": 72,
     "moodProfile": {
-      "hasna": 68,
-      "sukoon": 64,
-      "dimag": 56
+      "hasna": 72,
+      "sukoon": 62
     },
     "synopsis": "A sincere small-town inspector is forced to investigate the theft of two prized jackfruits from a politician's garden.",
     "tags": [
@@ -11024,13 +10729,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 84,
     "moodProfile": {
-      "josh": 84,
-      "dimag": 76
+      "dimag": 76,
+      "josh": 84
     },
     "synopsis": "An ordinary Jodhpur sessions-court lawyer battles relentless threats to convict a powerful godman.",
     "tags": [
@@ -11057,14 +10762,12 @@
     "primaryMood": "aashiqui",
     "moods": [
       "aashiqui",
-      "hasna",
-      "sukoon"
+      "hasna"
     ],
-    "intensity": 72,
+    "intensity": 76,
     "moodProfile": {
-      "aashiqui": 72,
-      "hasna": 68,
-      "sukoon": 66
+      "aashiqui": 76,
+      "hasna": 68
     },
     "synopsis": "A flamboyant Punjabi boy and an intellectual Bengali journalist swap families for three months before marriage.",
     "tags": [
@@ -11078,9 +10781,9 @@
     "id": "zwigato-2023",
     "title": "Zwigato",
     "year": 2023,
-    "runtime": "1h 44m",
-    "runtimeMinutes": 104,
-    "imdbRating": 7.2,
+    "runtime": "1h 46m",
+    "runtimeMinutes": 106,
+    "imdbRating": 6.6,
     "director": "Nandita Das",
     "cast": [
       "Kapil Sharma",
@@ -11091,9 +10794,9 @@
       "aansu",
       "sukoon"
     ],
-    "intensity": 64,
+    "intensity": 66,
     "moodProfile": {
-      "aansu": 64,
+      "aansu": 66,
       "sukoon": 42
     },
     "synopsis": "A former factory floor-manager in Bhubaneswar becomes a food-delivery rider chasing ratings and dignity.",
@@ -11108,9 +10811,9 @@
     "id": "joram-2023",
     "title": "Joram",
     "year": 2023,
-    "runtime": "2h 0m",
-    "runtimeMinutes": 120,
-    "imdbRating": 6.6,
+    "runtime": "1h 54m",
+    "runtimeMinutes": 114,
+    "imdbRating": 6.5,
     "director": "Devashish Makhija",
     "cast": [
       "Manoj Bajpayee",
@@ -11119,13 +10822,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "aansu",
+      "dimag"
     ],
     "intensity": 78,
     "moodProfile": {
-      "dimag": 78,
-      "aansu": 74
+      "aansu": 74,
+      "dimag": 78
     },
     "synopsis": "A displaced Jharkhand father flees across the country with his infant daughter to escape a vengeful politician.",
     "tags": [
@@ -11179,13 +10882,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aashiqui"
+      "aashiqui",
+      "dimag"
     ],
     "intensity": 74,
     "moodProfile": {
-      "dimag": 74,
-      "aashiqui": 46
+      "aashiqui": 46,
+      "dimag": 74
     },
     "synopsis": "Two strangers meet on Christmas Eve in Bombay, leading to a quiet, twisty night of secrets and murder.",
     "tags": [
@@ -11199,8 +10902,8 @@
     "id": "article-370-2024",
     "title": "Article 370",
     "year": 2024,
-    "runtime": "2h 40m",
-    "runtimeMinutes": 160,
+    "runtime": "2h 38m",
+    "runtimeMinutes": 158,
     "imdbRating": 7.8,
     "director": "Aditya Suhas Jambhale",
     "cast": [
@@ -11210,13 +10913,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "dimag"
+      "dimag",
+      "josh"
     ],
     "intensity": 80,
     "moodProfile": {
-      "josh": 80,
-      "dimag": 78
+      "dimag": 78,
+      "josh": 80
     },
     "synopsis": "An intelligence agent and a PMO bureaucrat coordinate a covert constitutional and security mission in Kashmir.",
     "tags": [
@@ -11241,15 +10944,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "sukoon",
-      "aansu"
+      "aansu",
+      "josh"
     ],
-    "intensity": 80,
+    "intensity": 82,
     "moodProfile": {
-      "josh": 80,
-      "sukoon": 68,
-      "aansu": 64
+      "aansu": 66,
+      "josh": 82
     },
     "synopsis": "Survived nine bullets in the 1965 war, Murlikant Petkar refuses to quit until he wins Paralympic gold.",
     "tags": [
@@ -11265,7 +10966,7 @@
     "year": 2024,
     "runtime": "2h 3m",
     "runtimeMinutes": 123,
-    "imdbRating": 6.4,
+    "imdbRating": 6.3,
     "director": "Aditya Sarpotdar",
     "cast": [
       "Sharvari",
@@ -11274,13 +10975,13 @@
     ],
     "primaryMood": "hasna",
     "moods": [
-      "hasna",
-      "dimag"
+      "dimag",
+      "hasna"
     ],
     "intensity": 72,
     "moodProfile": {
-      "hasna": 72,
-      "dimag": 64
+      "dimag": 40,
+      "hasna": 72
     },
     "synopsis": "A young Pune barber accidentally awakens a mischievous Konkan spirit determined to get married.",
     "tags": [
@@ -11326,8 +11027,8 @@
     "id": "sector-36-2024",
     "title": "Sector 36",
     "year": 2024,
-    "runtime": "2h 3m",
-    "runtimeMinutes": 123,
+    "runtime": "2h 4m",
+    "runtimeMinutes": 124,
     "imdbRating": 7.1,
     "director": "Aditya Nimbalkar",
     "cast": [
@@ -11366,15 +11067,14 @@
     ],
     "primaryMood": "sukoon",
     "moods": [
-      "sukoon",
-      "safar",
-      "aansu"
+      "aansu",
+      "sukoon"
     ],
     "intensity": 28,
     "moodProfile": {
+      "aansu": 58,
       "sukoon": 28,
-      "safar": 36,
-      "aansu": 44
+      "safar": 30
     },
     "synopsis": "Two Malayali nurses in Mumbai share quiet dreams and an unhurried coastal trip to Ratnagiri.",
     "tags": [
@@ -11390,7 +11090,7 @@
     "year": 2025,
     "runtime": "2h 41m",
     "runtimeMinutes": 161,
-    "imdbRating": 7.4,
+    "imdbRating": 7.3,
     "director": "Laxman Utekar",
     "cast": [
       "Vicky Kaushal",
@@ -11399,13 +11099,13 @@
     ],
     "primaryMood": "josh",
     "moods": [
-      "josh",
-      "aansu"
+      "aansu",
+      "josh"
     ],
     "intensity": 92,
     "moodProfile": {
-      "josh": 92,
-      "aansu": 80
+      "aansu": 80,
+      "josh": 92
     },
     "synopsis": "Chhatrapati Sambhaji Maharaj leads an unrelenting nine-year resistance against the Mughal Empire.",
     "tags": [

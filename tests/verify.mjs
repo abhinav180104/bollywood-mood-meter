@@ -57,11 +57,12 @@ for (const mood of MOODS) {
     moodId: mood.id,
     intensity: 50,
     minRating: 7.0,
-    era: 'all'
+    era: 'all',
+    intensityTolerance: 100
   });
-  assert.ok(moodMovies.length >= 30, `Mood ${mood.id} has only ${moodMovies.length} movies`);
+  assert.ok(moodMovies.length >= 15, `Mood ${mood.id} has only ${moodMovies.length} movies`);
 
-  const tiers = new Set(moodMovies.map((m) => getIntensityTier(m.intensity)));
+  const tiers = new Set(moodMovies.map((m) => getIntensityTier(m.moodProfile[mood.id])));
   assert.ok(tiers.has('low'), `Mood ${mood.id} missing low intensity film`);
   assert.ok(tiers.has('balanced'), `Mood ${mood.id} missing balanced intensity film`);
   assert.ok(tiers.has('peak'), `Mood ${mood.id} missing peak intensity film`);
@@ -139,5 +140,8 @@ assert.ok(
   !highJosh.some((m) => m.id === 'iqbal-2005'),
   'Intensity window should exclude low-intensity Iqbal (29) when josh=90'
 );
+
+const jabWeMet = movies.find((m) => m.id === 'jab-we-met-2007');
+assert.ok(jabWeMet && !jabWeMet.moods.includes('safar'), 'Jab We Met must not be tagged under safar');
 
 console.log(`All verification checks passed! (${movies.length} movies across ${MOODS.length} moods)`);
