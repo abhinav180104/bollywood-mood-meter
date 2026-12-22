@@ -23,7 +23,16 @@ export function renderIntensitySlider(
   container,
   { moods, moodIntensities, onChange, onEqualize }
 ) {
-  if (moods.length <= 1) {
+  if (moods.length === 0) {
+    container.innerHTML = `
+      <div class="mixer-empty">
+        Select 1 to 3 moods to tune your intensity mix.
+      </div>
+    `;
+    return;
+  }
+
+  if (moods.length === 1) {
     const mood = moods[0];
     const intensity = moodIntensities[mood.id] ?? 50;
     const tier = getIntensityTier(intensity);

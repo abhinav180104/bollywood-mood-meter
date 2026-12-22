@@ -10,8 +10,8 @@ const MAX_MOODS = 3;
 
 const state = {
   movies: [],
-  selectedMoodIds: ['sukoon'],
-  moodIntensities: { sukoon: 50 },
+  selectedMoodIds: [],
+  moodIntensities: {},
   minRating: 7.0,
   era: 'all',
   seenIds: new Set(),
@@ -42,12 +42,23 @@ function getActiveIntensityMap() {
 
 function applyAmbientTheme() {
   const moods = getSelectedMoods();
+  const root = document.documentElement;
+
+  if (moods.length === 0) {
+    root.style.setProperty('--mood-rgb', '212, 162, 76');
+    root.style.setProperty('--mood-secondary-rgb', '212, 162, 76');
+    root.style.setProperty('--mood-color', '#d4a24c');
+    root.style.setProperty('--mood-secondary', '#d4a24c');
+    root.style.setProperty('--intensity-pct', '50%');
+    root.style.setProperty('--intensity-glow', '0.08');
+    return;
+  }
+
   const primary = moods[0];
   const secondary = moods[1] || moods[0];
   const activeValues = state.selectedMoodIds.map((id) => state.moodIntensities[id] ?? 50);
   const avgIntensity = activeValues.reduce((a, b) => a + b, 0) / activeValues.length;
 
-  const root = document.documentElement;
   root.style.setProperty('--mood-rgb', primary.glowRgb);
   root.style.setProperty('--mood-secondary-rgb', secondary.glowRgb);
   root.style.setProperty('--mood-color', primary.color);
@@ -67,8 +78,8 @@ function getRankedMatches() {
 
 function renderMoodMeta() {
   const count = state.selectedMoodIds.length;
-  if (count <= 1) {
-    moodMetaEl.innerHTML = `<span class="meta-count">1 / ${MAX_MOODS} SELECTED &middot; PICK UP TO ${MAX_MOODS}</span>`;
+  if (count === 0) {
+    moodMetaEl.innerHTML = `<span class="meta-count">0 / ${MAX_MOODS} SELECTED &middot; PICK 1&ndash;${MAX_MOODS} VIBES</span>`;
     return;
   }
   moodMetaEl.innerHTML = `
@@ -76,10 +87,11 @@ function renderMoodMeta() {
     <button type="button" id="reset-moods-btn" class="meta-reset-btn">Reset</button>
   `;
   moodMetaEl.querySelector('#reset-moods-btn').addEventListener('click', () => {
-    state.selectedMoodIds = [state.selectedMoodIds[0]];
+    state.selectedMoodIds = [];
     state.seenIds.clear();
+    state.hasRecommended = false;
+    recSectionEl.classList.add('hidden');
     renderAllControls();
-    if (state.hasRecommended) recommendMovie(false);
   });
 }
 
@@ -110,6 +122,7 @@ function renderFilters() {
 }
 
 function recommendMovie(shouldScroll = true) {
+  if (state.selectedMoodIds.length === 0) return;
   state.hasRecommended = true;
   const rankedMovies = getRankedMatches();
   const pick = pickNextMovie({ rankedMovies, seenIds: state.seenIds });
@@ -158,7 +171,6 @@ function recommendMovie(shouldScroll = true) {
 function toggleMood(moodId) {
   const exists = state.selectedMoodIds.includes(moodId);
   if (exists) {
-    if (state.selectedMoodIds.length === 1) return;
     state.selectedMoodIds = state.selectedMoodIds.filter((id) => id !== moodId);
   } else {
     if (state.selectedMoodIds.length >= MAX_MOODS) return;
@@ -168,8 +180,12 @@ function toggleMood(moodId) {
     state.selectedMoodIds = [...state.selectedMoodIds, moodId];
   }
   state.seenIds.clear();
+  if (state.selectedMoodIds.length === 0) {
+    state.hasRecommended = false;
+    recSectionEl.classList.add('hidden');
+  }
   renderAllControls();
-  if (state.hasRecommended) {
+  if (state.hasRecommended && state.selectedMoodIds.length > 0) {
     recommendMovie(false);
   }
 }

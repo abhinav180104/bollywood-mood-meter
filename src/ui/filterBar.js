@@ -25,8 +25,10 @@ export function renderFilterBar(
     onRecommend
   }
 ) {
-  const matchSummary =
-    selectedMoodCount > 1 && exactBlendCount > 0
+  const isDisabled = selectedMoodCount === 0;
+  const matchSummary = isDisabled
+    ? 'Select at least 1 vibe to match films'
+    : selectedMoodCount > 1 && exactBlendCount > 0
       ? `<span class="match-count">${exactBlendCount}</span> exact blend &middot; ${matchCount} total`
       : `<span class="match-count">${matchCount}</span> ${matchCount === 1 ? 'film' : 'films'} matching criteria`;
 
@@ -65,7 +67,7 @@ export function renderFilterBar(
       <div class="match-line" aria-live="polite">
         ${matchSummary}
       </div>
-      <button type="button" id="recommend-btn" class="primary-cta">
+      <button type="button" id="recommend-btn" class="primary-cta"${isDisabled ? ' disabled' : ''}>
         Recommend a Movie
       </button>
     </div>
