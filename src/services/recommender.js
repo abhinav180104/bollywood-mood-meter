@@ -19,13 +19,13 @@ export function getIntensityTierLabel(value) {
 
 export function computeMatchScore(movie, activeMoods, avgIntensityDiff, overlapCount) {
   const totalSelected = activeMoods.length || 1;
-  const overlapRatio = overlapCount / totalSelected;
-  const primaryBonus = activeMoods.includes(movie.primaryMood) ? 4 : 0;
-  const ratingBonus = Math.max(0, (movie.imdbRating - 7.0) * 2.5);
+  const isExact = overlapCount === totalSelected;
+  const primaryBonus = activeMoods.includes(movie.primaryMood) ? 3 : 0;
+  const ratingBonus = Math.max(0, (movie.imdbRating - 7.0) * 2);
 
-  const base = overlapRatio === 1 ? 94 : 78 + overlapRatio * 8;
-  const raw = Math.round(base - avgIntensityDiff * 0.25 + primaryBonus + ratingBonus);
-  return Math.max(70, Math.min(99, raw));
+  const raw = Math.round(98 - avgIntensityDiff * 0.85 + primaryBonus + ratingBonus);
+  const clamped = Math.max(55, Math.min(99, raw));
+  return isExact ? clamped : Math.min(82, clamped);
 }
 
 export function filterAndRankMovies({
@@ -35,7 +35,9 @@ export function filterAndRankMovies({
   moodIntensities,
   intensity = 50,
   minRating = 7.0,
-  era = 'all'
+  era = 'all',
+  intensityTolerance = 35,
+  allowPartial = false
 }) {
   const hasMap = moodIntensities && Object.keys(moodIntensities).length > 0;
   const activeMoods = hasMap
@@ -46,7 +48,9 @@ export function filterAndRankMovies({
         ? [moodId]
         : [];
 
-  const ranked = [];
+  if (activeMoods.length === 0) return [];
+
+  const candidates = [];
 
   for (const movie of movies) {
     if (movie.imdbRating < minRating) continue;
@@ -57,33 +61,43 @@ export function filterAndRankMovies({
     );
     if (matchedMoods.length === 0) continue;
 
-    const totalDiff = matchedMoods.reduce((sum, id) => {
+    const isExactBlend = matchedMoods.length === activeMoods.length;
+    if (!allowPartial && !isExactBlend) continue;
+
+    let maxDiff = 0;
+    let totalDiff = 0;
+    for (const id of matchedMoods) {
       const movieVal = movie.moodProfile?.[id] ?? movie.intensity;
       const targetVal = moodIntensities?.[id] ?? intensity;
-      return sum + Math.abs(movieVal - targetVal);
-    }, 0);
+      const diff = Math.abs(movieVal - targetVal);
+      if (diff > maxDiff) maxDiff = diff;
+      totalDiff += diff;
+    }
+
     const avgIntensityDiff = totalDiff / matchedMoods.length;
     const overlapCount = matchedMoods.length;
 
-    ranked.push({
+    candidates.push({
       ...movie,
       matchedMoods,
       overlapCount,
-      isExactBlend: overlapCount === activeMoods.length,
+      isExactBlend,
+      maxDiff,
       avgIntensityDiff,
       matchScore: computeMatchScore(movie, activeMoods, avgIntensityDiff, overlapCount)
     });
   }
 
-  return ranked.sort((a, b) => {
+  const withinWindow = candidates.filter((m) => m.maxDiff <= intensityTolerance);
+  const finalPool = withinWindow.length > 0 ? withinWindow : candidates;
+
+  return finalPool.sort((a, b) => {
     if (a.overlapCount !== b.overlapCount) {
       return b.overlapCount - a.overlapCount;
     }
-
     if (a.avgIntensityDiff !== b.avgIntensityDiff) {
       return a.avgIntensityDiff - b.avgIntensityDiff;
     }
-
     const primaryA = activeMoods.includes(a.primaryMood) ? 1 : 0;
     const primaryB = activeMoods.includes(b.primaryMood) ? 1 : 0;
     if (primaryA !== primaryB) return primaryB - primaryA;

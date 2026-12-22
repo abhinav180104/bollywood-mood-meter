@@ -28,9 +28,9 @@ export function renderFilterBar(
   const isDisabled = selectedMoodCount === 0;
   const matchSummary = isDisabled
     ? 'Select at least 1 vibe to match films'
-    : selectedMoodCount > 1 && exactBlendCount > 0
-      ? `<span class="match-count">${exactBlendCount}</span> exact blend &middot; ${matchCount} total`
-      : `<span class="match-count">${matchCount}</span> ${matchCount === 1 ? 'film' : 'films'} matching criteria`;
+    : matchCount === 0
+      ? '0 exact matches for this mix'
+      : `<span class="match-count">${matchCount}</span> ${matchCount === 1 ? 'film' : 'films'} matching your mix`;
 
   container.innerHTML = `
     <div class="filter-stack">

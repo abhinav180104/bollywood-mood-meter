@@ -14,6 +14,7 @@ const state = {
   moodIntensities: {},
   minRating: 7.0,
   era: 'all',
+  allowPartial: false,
   seenIds: new Set(),
   hasRecommended: false,
   currentPick: null
@@ -72,7 +73,8 @@ function getRankedMatches() {
     movies: state.movies,
     moodIntensities: getActiveIntensityMap(),
     minRating: state.minRating,
-    era: state.era
+    era: state.era,
+    allowPartial: state.allowPartial
   });
 }
 
@@ -107,12 +109,14 @@ function renderFilters() {
     selectedMoodCount: state.selectedMoodIds.length,
     onRatingChange: (rating) => {
       state.minRating = rating;
+      state.allowPartial = false;
       state.seenIds.clear();
       renderFilters();
       if (state.hasRecommended) recommendMovie(false);
     },
     onEraChange: (era) => {
       state.era = era;
+      state.allowPartial = false;
       state.seenIds.clear();
       renderFilters();
       if (state.hasRecommended) recommendMovie(false);
@@ -157,6 +161,13 @@ function recommendMovie(shouldScroll = true) {
     },
     onLowerRating: () => {
       state.minRating = 7.0;
+      state.allowPartial = false;
+      state.seenIds.clear();
+      renderFilters();
+      recommendMovie(false);
+    },
+    onAllowPartial: () => {
+      state.allowPartial = true;
       state.seenIds.clear();
       renderFilters();
       recommendMovie(false);
@@ -179,6 +190,7 @@ function toggleMood(moodId) {
     }
     state.selectedMoodIds = [...state.selectedMoodIds, moodId];
   }
+  state.allowPartial = false;
   state.seenIds.clear();
   if (state.selectedMoodIds.length === 0) {
     state.hasRecommended = false;
@@ -206,6 +218,7 @@ function renderAllControls() {
     moodIntensities: getActiveIntensityMap(),
     onChange: (moodId, val) => {
       state.moodIntensities[moodId] = val;
+      state.allowPartial = false;
       state.seenIds.clear();
       applyAmbientTheme();
       renderFilters();

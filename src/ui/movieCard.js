@@ -2,7 +2,18 @@ import { getMoodById } from '../config/moods.js';
 
 export function renderMovieCard(
   container,
-  { movie, selectedMoods, index, total, cycled, onNext, onResetMood, onClearEra, onLowerRating }
+  {
+    movie,
+    selectedMoods,
+    index,
+    total,
+    cycled,
+    onNext,
+    onResetMood,
+    onClearEra,
+    onLowerRating,
+    onAllowPartial
+  }
 ) {
   const primarySelected = selectedMoods[0];
 
@@ -16,12 +27,17 @@ export function renderMovieCard(
           Broaden the release era or lower the IMDb threshold to see ${moodNames} recommendations.
         </p>
         <div class="dossier-actions">
-          <button type="button" class="primary-cta primary-cta--inline" id="empty-all-eras">Show All Eras</button>
+          ${selectedMoods.length > 1 ? `<button type="button" class="primary-cta primary-cta--inline" id="empty-allow-partial">Show Closest Partial Matches</button>` : ''}
+          <button type="button" class="quiet-btn" id="empty-all-eras">Show All Eras</button>
           <button type="button" class="quiet-btn" id="empty-lower-rating">Set IMDb 7.0+</button>
         </div>
       </div>
     `;
 
+    const partialBtn = container.querySelector('#empty-allow-partial');
+    if (partialBtn && onAllowPartial) {
+      partialBtn.addEventListener('click', onAllowPartial);
+    }
     container.querySelector('#empty-all-eras').addEventListener('click', onClearEra);
     container.querySelector('#empty-lower-rating').addEventListener('click', onLowerRating);
     return;

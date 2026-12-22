@@ -937,8 +937,7 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "dimag"
     ],
     "intensity": 82,
     "synopsis": "A cable operator uses his encyclopedic love of cinema to construct an airtight alibi when his family is cornered by a ruthless cop. Edge-of-your-seat cat-and-mouse brilliance.",
@@ -949,8 +948,7 @@
       "Family"
     ],
     "moodProfile": {
-      "dimag": 82,
-      "aansu": 92
+      "dimag": 82
     }
   },
   {
@@ -998,8 +996,7 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "dimag"
     ],
     "intensity": 30,
     "synopsis": "A grieving Mumbai inspector investigates a film star's mysterious car crash, drawn into the city's nocturnal underbelly. Moody, melancholic, and simmering—ideal for a low-intensity noir night.",
@@ -1010,8 +1007,7 @@
       "Atmospheric"
     ],
     "moodProfile": {
-      "dimag": 30,
-      "aansu": 40
+      "dimag": 30
     }
   },
   {
@@ -1153,8 +1149,7 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "josh",
-      "safar"
+      "josh"
     ],
     "intensity": 88,
     "synopsis": "Carefree Delhi friends portraying Indian freedom fighters in a documentary are jolted into real-world rebellion by tragedy. A shattering, unforgettable emotional storm.",
@@ -1166,8 +1161,7 @@
     ],
     "moodProfile": {
       "aansu": 88,
-      "josh": 80,
-      "safar": 52
+      "josh": 80
     }
   },
   {
@@ -2321,13 +2315,11 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "aansu",
       "purane-din"
     ],
     "intensity": 84,
     "moodProfile": {
       "dimag": 84,
-      "aansu": 74,
       "purane-din": 72
     },
     "synopsis": "A young man returns from abroad only to find his elder brother entrenched in Mumbai's ruthless underworld.",
@@ -2387,14 +2379,12 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "purane-din",
-      "aansu"
+      "purane-din"
     ],
     "intensity": 90,
     "moodProfile": {
       "josh": 90,
-      "purane-din": 84,
-      "aansu": 70
+      "purane-din": 84
     },
     "synopsis": "Vijay Dinanath Chauhan vows to avenge his father's murder and reclaim his village from a ruthless crime lord.",
     "tags": [
@@ -2420,14 +2410,12 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "purane-din",
-      "safar"
+      "purane-din"
     ],
     "intensity": 78,
     "moodProfile": {
       "josh": 78,
-      "purane-din": 80,
-      "safar": 62
+      "purane-din": 80
     },
     "synopsis": "A carefree youngster steps up to train for Dehradun's prestigious inter-college cycle race after his brother is injured.",
     "tags": [
@@ -2487,13 +2475,11 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "aansu",
       "purane-din"
     ],
     "intensity": 88,
     "moodProfile": {
       "josh": 88,
-      "aansu": 76,
       "purane-din": 72
     },
     "synopsis": "A courageous daughter-in-law battles her own wealthy family in court to get justice for an assaulted housemaid.",
@@ -2719,13 +2705,11 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "aansu",
       "purane-din"
     ],
     "intensity": 88,
     "moodProfile": {
       "dimag": 88,
-      "aansu": 74,
       "purane-din": 76
     },
     "synopsis": "A newcomer to Mumbai drifts into the city's underworld alongside the unforgettable Bhiku Mhatre.",
@@ -2785,13 +2769,11 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "aansu",
       "purane-din"
     ],
     "intensity": 82,
     "moodProfile": {
       "dimag": 82,
-      "aansu": 78,
       "purane-din": 74
     },
     "synopsis": "An unemployed Mumbai youth accidentally kills a gangster and spirals into becoming the city's feared don.",
@@ -3013,13 +2995,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "dimag"
     ],
     "intensity": 86,
     "moodProfile": {
-      "dimag": 86,
-      "aansu": 70
+      "dimag": 86
     },
     "synopsis": "Shakespeare's Macbeth reimagined inside Mumbai's underworld, driven by ambition, guilt, and forbidden desire.",
     "tags": [
@@ -3143,13 +3123,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "dimag"
     ],
     "intensity": 88,
     "moodProfile": {
-      "dimag": 88,
-      "aansu": 74
+      "dimag": 88
     },
     "synopsis": "Othello transplanted to the badlands of Uttar Pradesh, where Langda Tyagi's jealousy poisons everything.",
     "tags": [
@@ -3428,14 +3406,12 @@
     "primaryMood": "hasna",
     "moods": [
       "hasna",
-      "dimag",
-      "safar"
+      "dimag"
     ],
     "intensity": 64,
     "moodProfile": {
       "hasna": 64,
-      "dimag": 54,
-      "safar": 48
+      "dimag": 54
     },
     "synopsis": "A charismatic Delhi burglar steals from the rich with effortless charm, chasing status in a class-obsessed city.",
     "tags": [
@@ -3719,14 +3695,12 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "dimag",
-      "aansu"
+      "dimag"
     ],
     "intensity": 92,
     "moodProfile": {
       "josh": 92,
-      "dimag": 84,
-      "aansu": 66
+      "dimag": 84
     },
     "synopsis": "Faizal Khan steps out of the shadows to avenge his family's bloodline in an explosive, operatic crime saga.",
     "tags": [
@@ -4143,14 +4117,12 @@
     "primaryMood": "sukoon",
     "moods": [
       "sukoon",
-      "hasna",
-      "aansu"
+      "hasna"
     ],
     "intensity": 72,
     "moodProfile": {
       "sukoon": 72,
-      "hasna": 54,
-      "aansu": 48
+      "hasna": 54
     },
     "synopsis": "A 55-year-old Delhi man vows to believe only what he sees with his own eyes, upending his household.",
     "tags": [
@@ -4437,14 +4409,12 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "dimag",
-      "aansu"
+      "dimag"
     ],
     "intensity": 80,
     "moodProfile": {
       "josh": 80,
-      "dimag": 74,
-      "aansu": 68
+      "dimag": 74
     },
     "synopsis": "Three young women fight a gripping courtroom battle against influential men after an assault in Delhi.",
     "tags": [
@@ -4504,13 +4474,11 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "aansu",
       "josh"
     ],
     "intensity": 84,
     "moodProfile": {
       "dimag": 84,
-      "aansu": 76,
       "josh": 74
     },
     "synopsis": "Four intersecting lives confront Punjab's devastating drug crisis in a raw, uncompromising drama.",
@@ -4538,14 +4506,12 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "sukoon",
-      "safar"
+      "sukoon"
     ],
     "intensity": 78,
     "moodProfile": {
       "josh": 78,
-      "sukoon": 68,
-      "safar": 60
+      "sukoon": 68
     },
     "synopsis": "From a ticket collector in Kharagpur to India's World Cup-winning captain, the inspiring rise of Mahendra Singh Dhoni.",
     "tags": [
@@ -4734,14 +4700,12 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "aashiqui",
-      "aansu"
+      "aashiqui"
     ],
     "intensity": 86,
     "moodProfile": {
       "josh": 86,
-      "aashiqui": 54,
-      "aansu": 68
+      "aashiqui": 54
     },
     "synopsis": "A lower-caste boxer in Uttar Pradesh battles corrupt sports politics to win both the ring and his love.",
     "tags": [
@@ -4767,13 +4731,11 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "aansu",
       "josh"
     ],
     "intensity": 82,
     "moodProfile": {
       "dimag": 82,
-      "aansu": 74,
       "josh": 70
     },
     "synopsis": "An ordinary Kashmiri girl is trained as an Indian spy and married into a Pakistani military family in 1971.",
@@ -4833,13 +4795,11 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "safar",
       "sukoon"
     ],
     "intensity": 82,
     "moodProfile": {
       "josh": 82,
-      "safar": 68,
       "sukoon": 58
     },
     "synopsis": "Inspired by Mumbai street rappers, a Dharavi college student finds his voice and refuses to stay in his lane.",
@@ -4866,14 +4826,12 @@
     "primaryMood": "sukoon",
     "moods": [
       "sukoon",
-      "hasna",
-      "aansu"
+      "hasna"
     ],
     "intensity": 78,
     "moodProfile": {
       "sukoon": 78,
-      "hasna": 72,
-      "aansu": 68
+      "hasna": 72
     },
     "synopsis": "A group of middle-aged college friends reunites at a hospital to remind a teenager that losing isn't the end.",
     "tags": [
@@ -4900,14 +4858,12 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "josh",
-      "aansu"
+      "josh"
     ],
     "intensity": 80,
     "moodProfile": {
       "dimag": 80,
-      "josh": 72,
-      "aansu": 66
+      "josh": 72
     },
     "synopsis": "A city-bred IPS officer confronts brutal caste hierarchies while investigating the disappearance of three girls in rural UP.",
     "tags": [
@@ -4933,14 +4889,12 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "sukoon",
-      "aansu"
+      "sukoon"
     ],
     "intensity": 76,
     "moodProfile": {
       "josh": 76,
-      "sukoon": 74,
-      "aansu": 62
+      "sukoon": 74
     },
     "synopsis": "Mathematician Anand Kumar gives up lucrative coaching to train 30 underprivileged students for the IIT entrance.",
     "tags": [
@@ -4999,13 +4953,11 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "aansu",
       "josh"
     ],
     "intensity": 76,
     "moodProfile": {
       "dimag": 76,
-      "aansu": 74,
       "josh": 68
     },
     "synopsis": "A band of haunted Chambal dacoits seeks redemption while protecting a young girl on the run in 1975.",
@@ -5097,13 +5049,11 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag",
-      "aansu"
+      "dimag"
     ],
     "intensity": 74,
     "moodProfile": {
-      "dimag": 74,
-      "aansu": 48
+      "dimag": 74
     },
     "synopsis": "A stubborn small-town inspector investigates a wealthy patriarch's wedding-night murder amid a web of family secrets.",
     "tags": [
@@ -5449,14 +5399,12 @@
     "primaryMood": "aansu",
     "moods": [
       "aansu",
-      "josh",
-      "safar"
+      "josh"
     ],
     "intensity": 74,
     "moodProfile": {
       "aansu": 74,
-      "josh": 70,
-      "safar": 56
+      "josh": 70
     },
     "synopsis": "The rise and tragic silencing of Punjab's highest-selling folk singer, told with electrifying live music.",
     "tags": [

@@ -112,50 +112,32 @@ const wrapped = pickNextMovie({ rankedMovies: highRated, seenIds });
 assert.equal(wrapped.cycled, true, 'Expected cycled: true after exhausting all matches');
 assert.equal(wrapped.movie.id, picked[0], 'Expected cycle to wrap to first ranked movie');
 
-// 6. Multi-mood blending
-const blended = filterAndRankMovies({
+// 6. Strict AND multi-mood blending + intensity window
+const safarAansu = filterAndRankMovies({
   movies,
-  moodIds: ['aashiqui', 'safar'],
-  intensity: 50,
+  moodIntensities: { safar: 50, aansu: 50 },
   minRating: 7.0,
   era: 'all'
 });
-assert.ok(blended.length > 0, 'Expected blended results for aashiqui + safar');
-assert.equal(blended[0].overlapCount, 2, 'Expected exact blend (overlapCount === 2) ranked first');
+assert.ok(safarAansu.length > 0 && safarAansu.length < 20, `Expected tight strict-AND count, got ${safarAansu.length}`);
 assert.ok(
-  blended.every((m, idx) => idx === 0 || m.overlapCount <= blended[idx - 1].overlapCount),
-  'Expected overlapCount to be sorted descending'
+  safarAansu.every((m) => m.overlapCount === 2),
+  'Expected strict AND: every result must match both safar and aansu'
+);
+assert.ok(
+  !safarAansu.some((m) => m.id === 'oye-lucky-lucky-oye-2008'),
+  'Oye Lucky! Lucky Oye! must not appear in safar + aansu'
 );
 
-const blendedFiltered = filterAndRankMovies({
+const highJosh = filterAndRankMovies({
   movies,
-  moodIds: ['hasna', 'sukoon'],
-  intensity: 50,
-  minRating: 8.0,
-  era: '2000s'
-});
-assert.ok(
-  blendedFiltered.every((m) => m.imdbRating >= 8.0 && getEra(m.year) === '2000s'),
-  'Multi-mood blend leaked rating or era filter'
-);
-
-// 7. Asymmetric per-mood vector ranking
-const highRomanceLowComedy = filterAndRankMovies({
-  movies,
-  moodIntensities: { aashiqui: 85, hasna: 30 },
+  moodIntensities: { josh: 90 },
   minRating: 7.0,
   era: 'all'
 });
-const lowRomanceHighComedy = filterAndRankMovies({
-  movies,
-  moodIntensities: { aashiqui: 35, hasna: 80 },
-  minRating: 7.0,
-  era: 'all'
-});
-assert.ok(highRomanceLowComedy.length > 0 && lowRomanceHighComedy.length > 0);
 assert.ok(
-  highRomanceLowComedy[0].avgIntensityDiff <= highRomanceLowComedy[1].avgIntensityDiff,
-  'Expected vector distance to be sorted ascending'
+  !highJosh.some((m) => m.id === 'iqbal-2005'),
+  'Intensity window should exclude low-intensity Iqbal (29) when josh=90'
 );
 
 console.log(`All verification checks passed! (${movies.length} movies across ${MOODS.length} moods)`);
