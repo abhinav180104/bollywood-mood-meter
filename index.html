@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bollywood Mood Meter — Curated Hindi Cinema</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./src/styles/main.css" />
+</head>
+<body>
+  <div class="mood-wash" aria-hidden="true"></div>
+
+  <div class="page-wrap">
+    <header class="masthead">
+      <div class="masthead__left">
+        <p class="masthead__kicker">HINDI CINEMA INDEX</p>
+        <h1 class="masthead__title">Bollywood Mood Meter</h1>
+      </div>
+      <div class="masthead__right">
+        <span id="catalogue-stamp" class="catalogue-stamp">171 FILMS &middot; 1957&ndash;2024</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="workspace">
+        <!-- Left Column: Vibe Selection -->
+        <section class="mood-column" id="step-mood" aria-labelledby="step-mood-title">
+          <div class="section-head section-head--split">
+            <div class="section-head__left">
+              <span class="section-num">01</span>
+              <h2 id="step-mood-title" class="section-label">Select a Vibe</h2>
+            </div>
+            <div id="mood-selection-meta" class="section-meta"></div>
+          </div>
+          <div id="mood-grid" class="mood-grid" role="group" aria-label="Select one or more movie moods"></div>
+        </section>
+
+        <!-- Right Column: Sticky Screening Console -->
+        <aside class="console-column" id="controls-panel" aria-label="Screening controls">
+          <div class="console-box">
+            <section class="console-section" aria-labelledby="step-intensity-title">
+              <div class="section-head">
+                <span class="section-num">02</span>
+                <h2 id="step-intensity-title" class="section-label">Mood Mixer</h2>
+              </div>
+              <div id="intensity-slider-root"></div>
+            </section>
+
+            <div class="console-divider"></div>
+
+            <section class="console-section" aria-labelledby="step-filters-title">
+              <div class="section-head">
+                <span class="section-num">03</span>
+                <h2 id="step-filters-title" class="section-label">Quality &amp; Era</h2>
+              </div>
+              <div id="filter-bar-root"></div>
+            </section>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Recommendation Feature Sheet -->
+      <section id="recommendation-section" class="recommendation-section hidden" aria-live="polite">
+        <div id="movie-card-root"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Bollywood Mood Meter</span>
+      <span>Curated Hindi Cinema &bull; IMDb 7.0+</span>
+    </footer>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

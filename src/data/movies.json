@@ -1,0 +1,5534 @@
+[
+  {
+    "id": "lunchbox-2013",
+    "title": "The Lunchbox",
+    "year": 2013,
+    "runtime": "1h 44m",
+    "runtimeMinutes": 104,
+    "imdbRating": 7.8,
+    "director": "Ritesh Batra",
+    "cast": [
+      "Irrfan Khan",
+      "Nimrat Kaur",
+      "Nawazuddin Siddiqui"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aashiqui"
+    ],
+    "intensity": 18,
+    "synopsis": "A mistaken dabba delivery sparks a quiet, handwritten friendship between two lonely Mumbai souls. Its unhurried rhythm, warm food imagery, and gentle ache make it pure low-intensity sukoon.",
+    "tags": [
+      "Slow Burn",
+      "Poetic",
+      "Mumbai",
+      "Comfort Watch"
+    ],
+    "moodProfile": {
+      "sukoon": 18,
+      "aashiqui": 28
+    }
+  },
+  {
+    "id": "piku-2015",
+    "title": "Piku",
+    "year": 2015,
+    "runtime": "2h 3m",
+    "runtimeMinutes": 123,
+    "imdbRating": 7.6,
+    "director": "Shoojit Sircar",
+    "cast": [
+      "Deepika Padukone",
+      "Amitabh Bachchan",
+      "Irrfan Khan"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "hasna",
+      "safar"
+    ],
+    "intensity": 44,
+    "synopsis": "An irritable father, his fiercely independent daughter, and a philosophical cab owner take a road trip to Kolkata. Effortlessly funny and deeply affectionate, it hits the sweet spot of balanced feel-good cinema.",
+    "tags": [
+      "Family Warmth",
+      "Witty",
+      "Road Trip",
+      "Great Soundtrack"
+    ],
+    "moodProfile": {
+      "sukoon": 44,
+      "hasna": 58,
+      "safar": 40
+    }
+  },
+  {
+    "id": "english-vinglish-2012",
+    "title": "English Vinglish",
+    "year": 2012,
+    "runtime": "2h 14m",
+    "runtimeMinutes": 134,
+    "imdbRating": 7.8,
+    "director": "Gauri Shinde",
+    "cast": [
+      "Sridevi",
+      "Adil Hussain",
+      "Mehdi Nebbou"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aansu"
+    ],
+    "intensity": 52,
+    "synopsis": "A quiet homemaker enrolls in an English-speaking class in New York to reclaim her confidence. Sridevi's luminous performance delivers a balanced, heartwarming triumph that leaves you smiling.",
+    "tags": [
+      "Self-Respect",
+      "Heartwarming",
+      "Inspiring",
+      "Iconic Comeback"
+    ],
+    "moodProfile": {
+      "sukoon": 52,
+      "aansu": 62
+    }
+  },
+  {
+    "id": "qarib-qarib-singlle-2017",
+    "title": "Qarib Qarib Singlle",
+    "year": 2017,
+    "runtime": "2h 5m",
+    "runtimeMinutes": 125,
+    "imdbRating": 7.1,
+    "director": "Tanuja Chandra",
+    "cast": [
+      "Irrfan Khan",
+      "Parvathy Thiruvothu",
+      "Neha Dhupia"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aashiqui",
+      "safar"
+    ],
+    "intensity": 28,
+    "synopsis": "Two mismatched thirty-somethings meet on a dating app and embark on a quirky train journey to visit his exes. Breezy, mature, and wonderfully low-key, it wraps you in easygoing comfort.",
+    "tags": [
+      "Mature Romance",
+      "Breezy",
+      "Train Journey",
+      "Irrfan Magic"
+    ],
+    "moodProfile": {
+      "sukoon": 28,
+      "aashiqui": 38,
+      "safar": 16
+    }
+  },
+  {
+    "id": "bajarangi-bhaijaan-2015",
+    "title": "Bajrangi Bhaijaan",
+    "year": 2015,
+    "runtime": "2h 43m",
+    "runtimeMinutes": 163,
+    "imdbRating": 8.1,
+    "director": "Kabir Khan",
+    "cast": [
+      "Salman Khan",
+      "Harshaali Malhotra",
+      "Nawazuddin Siddiqui"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aansu",
+      "safar"
+    ],
+    "intensity": 76,
+    "synopsis": "A big-hearted devotee crosses borders against all odds to reunite a mute Pakistani girl with her family. Big emotions, soaring music, and a crowd-pleasing finale deliver peak feel-good catharsis.",
+    "tags": [
+      "Crowd Pleaser",
+      "Big Heart",
+      "Cross-Border",
+      "Great Soundtrack"
+    ],
+    "moodProfile": {
+      "sukoon": 76,
+      "aansu": 86,
+      "safar": 64
+    }
+  },
+  {
+    "id": "laapataa-ladies-2023",
+    "title": "Laapataa Ladies",
+    "year": 2023,
+    "runtime": "2h 2m",
+    "runtimeMinutes": 122,
+    "imdbRating": 8.4,
+    "director": "Kiran Rao",
+    "cast": [
+      "Nitanshi Goel",
+      "Pratibha Ranta",
+      "Sparsh Shrivastava",
+      "Ravi Kishan"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "hasna"
+    ],
+    "intensity": 68,
+    "synopsis": "Two young brides accidentally get swapped on a train in rural India, sparking a joyful journey of self-discovery. Bursting with charm, gentle satire, and radiant optimism, it's high-spirit sukoon.",
+    "tags": [
+      "Social Satire",
+      "Charming",
+      "Empowering",
+      "2020s Gem"
+    ],
+    "moodProfile": {
+      "sukoon": 68,
+      "hasna": 78
+    }
+  },
+  {
+    "id": "12th-fail-2023",
+    "title": "12th Fail",
+    "year": 2023,
+    "runtime": "2h 27m",
+    "runtimeMinutes": 147,
+    "imdbRating": 8.8,
+    "director": "Vidhu Vinod Chopra",
+    "cast": [
+      "Vikrant Massey",
+      "Medha Shankr",
+      "Anant V Joshi"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "josh",
+      "aansu"
+    ],
+    "intensity": 84,
+    "synopsis": "Based on a true story of relentless grit, a village boy refuses to give up on his UPSC dream. Its soaring, hard-earned triumph delivers peak emotional warmth and pure inspiration.",
+    "tags": [
+      "True Story",
+      "Underdog",
+      "Inspiring",
+      "Zero to Hero"
+    ],
+    "moodProfile": {
+      "sukoon": 84,
+      "josh": 94,
+      "aansu": 72
+    }
+  },
+  {
+    "id": "masaan-2015",
+    "title": "Masaan",
+    "year": 2015,
+    "runtime": "1h 49m",
+    "runtimeMinutes": 109,
+    "imdbRating": 8.1,
+    "director": "Neeraj Ghaywan",
+    "cast": [
+      "Vicky Kaushal",
+      "Richa Chadha",
+      "Shweta Tripathi",
+      "Sanjay Mishra"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "aansu"
+    ],
+    "intensity": 30,
+    "synopsis": "By the ghats of Varanasi, two parallel lives navigate caste, grief, and fragile first love. Delicate, poetic, and quietly devastating, it captures love at a tender, low-intensity simmer.",
+    "tags": [
+      "Poetic",
+      "Varanasi",
+      "Indie Gem",
+      "Bittersweet"
+    ],
+    "moodProfile": {
+      "aashiqui": 30,
+      "aansu": 40
+    }
+  },
+  {
+    "id": "october-2018",
+    "title": "October",
+    "year": 2018,
+    "runtime": "1h 55m",
+    "runtimeMinutes": 115,
+    "imdbRating": 7.5,
+    "director": "Shoojit Sircar",
+    "cast": [
+      "Varun Dhawan",
+      "Banita Sandhu",
+      "Gitanjali Rao"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "aansu"
+    ],
+    "intensity": 22,
+    "synopsis": "A restless hotel intern finds himself inexplicably devoted to a colleague in a coma. Stripped of melodrama, this whisper-quiet meditation on selfless care is pure, subtle romance.",
+    "tags": [
+      "Slow Burn",
+      "Minimalist",
+      "Haunting",
+      "Atmospheric"
+    ],
+    "moodProfile": {
+      "aashiqui": 22,
+      "aansu": 32
+    }
+  },
+  {
+    "id": "jab-we-met-2007",
+    "title": "Jab We Met",
+    "year": 2007,
+    "runtime": "2h 18m",
+    "runtimeMinutes": 138,
+    "imdbRating": 7.9,
+    "director": "Imtiaz Ali",
+    "cast": [
+      "Shahid Kapoor",
+      "Kareena Kapoor",
+      "Tarun Arora"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "safar",
+      "hasna"
+    ],
+    "intensity": 55,
+    "synopsis": "A heartbroken businessman boards a train and collides with a vivacious, runaway optimist. Effortless chemistry, iconic music, and infectious joy make it the gold standard of balanced romance.",
+    "tags": [
+      "Great Soundtrack",
+      "Opposites Attract",
+      "Iconic",
+      "Feel-Good"
+    ],
+    "moodProfile": {
+      "aashiqui": 55,
+      "safar": 62,
+      "hasna": 70
+    }
+  },
+  {
+    "id": "veer-zaara-2004",
+    "title": "Veer-Zaara",
+    "year": 2004,
+    "runtime": "3h 12m",
+    "runtimeMinutes": 192,
+    "imdbRating": 7.8,
+    "director": "Yash Chopra",
+    "cast": [
+      "Shah Rukh Khan",
+      "Preity Zinta",
+      "Rani Mukerji"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "aansu"
+    ],
+    "intensity": 78,
+    "synopsis": "An Indian Air Force pilot and a Pakistani woman share a love that defies borders and twenty-two years of separation. Lush, timeless, and operatic, it's peak classic Bollywood romance.",
+    "tags": [
+      "Epic Romance",
+      "Great Soundtrack",
+      "Timeless",
+      "Cross-Border"
+    ],
+    "moodProfile": {
+      "aashiqui": 78,
+      "aansu": 88
+    }
+  },
+  {
+    "id": "rockstar-2011",
+    "title": "Rockstar",
+    "year": 2011,
+    "runtime": "2h 39m",
+    "runtimeMinutes": 159,
+    "imdbRating": 7.7,
+    "director": "Imtiaz Ali",
+    "cast": [
+      "Ranbir Kapoor",
+      "Nargis Fakhri",
+      "Kumud Mishra"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "aansu"
+    ],
+    "intensity": 92,
+    "synopsis": "A naive Delhi musician chases heartbreak to find his artistic soul, only to be consumed by aforbidden love. Fueled by A.R. Rahman's blistering score, it's an all-consuming, peak-intensity storm.",
+    "tags": [
+      "Great Soundtrack",
+      "Passionate",
+      "Musical",
+      "Tragic"
+    ],
+    "moodProfile": {
+      "aashiqui": 92,
+      "aansu": 95
+    }
+  },
+  {
+    "id": "laila-majnu-2018",
+    "title": "Laila Majnu",
+    "year": 2018,
+    "runtime": "2h 20m",
+    "runtimeMinutes": 140,
+    "imdbRating": 7.7,
+    "director": "Sajid Ali",
+    "cast": [
+      "Avinash Tiwary",
+      "Triptii Dimri",
+      "Sumit Kaul"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "aansu"
+    ],
+    "intensity": 88,
+    "synopsis": "Set against the valleys of Kashmir, two star-crossed lovers spiral from playful longing into feverish obsession. Its intoxicating second half delivers raw, peak-level romantic intensity.",
+    "tags": [
+      "Cult Classic",
+      "Kashmir",
+      "Great Soundtrack",
+      "Obsessive Love"
+    ],
+    "moodProfile": {
+      "aashiqui": 88,
+      "aansu": 95
+    }
+  },
+  {
+    "id": "barfi-2012",
+    "title": "Barfi!",
+    "year": 2012,
+    "runtime": "2h 31m",
+    "runtimeMinutes": 151,
+    "imdbRating": 8.1,
+    "director": "Anurag Basu",
+    "cast": [
+      "Ranbir Kapoor",
+      "Priyanka Chopra",
+      "Ileana D'Cruz"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "sukoon",
+      "hasna"
+    ],
+    "intensity": 48,
+    "synopsis": "A charming, deaf-mute prankster in 1970s Darjeeling navigates love with two very different women. Playful, Chaplinesque, and tender, it balances whimsy and romance effortlessly.",
+    "tags": [
+      "Whimsical",
+      "Visual Storytelling",
+      "Darjeeling",
+      "Heartwarming"
+    ],
+    "moodProfile": {
+      "aashiqui": 48,
+      "sukoon": 74,
+      "hasna": 42
+    }
+  },
+  {
+    "id": "chak-de-india-2007",
+    "title": "Chak De! India",
+    "year": 2007,
+    "runtime": "2h 33m",
+    "runtimeMinutes": 153,
+    "imdbRating": 8.1,
+    "director": "Shimit Amin",
+    "cast": [
+      "Shah Rukh Khan",
+      "Vidya Malvade",
+      "Sagarika Ghatge"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "sukoon"
+    ],
+    "intensity": 85,
+    "synopsis": "A disgraced hockey star coaches a fractured women's national team to World Cup glory. Every training montage and match builds to goosebump-inducing, peak-intensity sports euphoria.",
+    "tags": [
+      "Sports Drama",
+      "Goosebumps",
+      "Team Spirit",
+      "Iconic"
+    ],
+    "moodProfile": {
+      "josh": 85,
+      "sukoon": 95
+    }
+  },
+  {
+    "id": "bhaag-milkha-bhaag-2013",
+    "title": "Bhaag Milkha Bhaag",
+    "year": 2013,
+    "runtime": "3h 6m",
+    "runtimeMinutes": 186,
+    "imdbRating": 8.2,
+    "director": "Rakeysh Omprakash Mehra",
+    "cast": [
+      "Farhan Akhtar",
+      "Sonam Kapoor",
+      "Pavan Malhotra"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aansu"
+    ],
+    "intensity": 80,
+    "synopsis": "The soaring biopic of 'The Flying Sikh' Milkha Singh, tracing his journey from Partition trauma to Olympic tracks. Relentless grit and thunderous music make it pure high-octane motivation.",
+    "tags": [
+      "Biopic",
+      "Sports",
+      "Inspiring",
+      "Great Soundtrack"
+    ],
+    "moodProfile": {
+      "josh": 80,
+      "aansu": 90
+    }
+  },
+  {
+    "id": "uri-2019",
+    "title": "Uri: The Surgical Strike",
+    "year": 2019,
+    "runtime": "2h 18m",
+    "runtimeMinutes": 138,
+    "imdbRating": 8.2,
+    "director": "Aditya Dhar",
+    "cast": [
+      "Vicky Kaushal",
+      "Paresh Rawal",
+      "Yami Gautam"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "dimag"
+    ],
+    "intensity": 90,
+    "synopsis": "Indian special forces plan and execute a covert cross-border operation in tight, tactical chapters. Razor-sharp pacing and relentless tension keep your adrenaline pinned at maximum.",
+    "tags": [
+      "Military Action",
+      "High Adrenaline",
+      "Tactical",
+      "How's The Josh"
+    ],
+    "moodProfile": {
+      "josh": 90,
+      "dimag": 95
+    }
+  },
+  {
+    "id": "dangal-2016",
+    "title": "Dangal",
+    "year": 2016,
+    "runtime": "2h 41m",
+    "runtimeMinutes": 161,
+    "imdbRating": 8.3,
+    "director": "Nitesh Tiwari",
+    "cast": [
+      "Aamir Khan",
+      "Fatima Sana Shaikh",
+      "Sanya Malhotra"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aansu",
+      "sukoon"
+    ],
+    "intensity": 78,
+    "synopsis": "A stubborn former wrestler trains his daughters in rural Haryana to become world-class champions. Grounded, fiercely exciting, and emotionally earned, it's peak crowd-roaring cinema.",
+    "tags": [
+      "Wrestling",
+      "True Story",
+      "Crowd Pleaser",
+      "Empowering"
+    ],
+    "moodProfile": {
+      "josh": 78,
+      "aansu": 88,
+      "sukoon": 66
+    }
+  },
+  {
+    "id": "lakshya-2004",
+    "title": "Lakshya",
+    "year": 2004,
+    "runtime": "3h 6m",
+    "runtimeMinutes": 186,
+    "imdbRating": 7.8,
+    "director": "Farhan Akhtar",
+    "cast": [
+      "Hrithik Roshan",
+      "Preity Zinta",
+      "Amitabh Bachchan"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "safar"
+    ],
+    "intensity": 54,
+    "synopsis": "An aimless young man joins the Indian Army on a whim and discovers his true calling on the icy peaks of Kargil. Its steady, coming-of-age arc delivers balanced, deeply satisfying inspiration.",
+    "tags": [
+      "Coming of Age",
+      "Army",
+      "Kargil",
+      "Great Soundtrack"
+    ],
+    "moodProfile": {
+      "josh": 54,
+      "safar": 64
+    }
+  },
+  {
+    "id": "guru-2007",
+    "title": "Guru",
+    "year": 2007,
+    "runtime": "2h 46m",
+    "runtimeMinutes": 166,
+    "imdbRating": 7.7,
+    "director": "Mani Ratnam",
+    "cast": [
+      "Abhishek Bachchan",
+      "Aishwarya Rai",
+      "Mithun Chakraborty"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aansu"
+    ],
+    "intensity": 58,
+    "synopsis": "A small-town dreamer bends the rules of 1950s–80s India to build an industrial empire. Sweeping ambition, sharp boardroom drama, and Rahman's music create a balanced, engrossing rise.",
+    "tags": [
+      "Ambition",
+      "Period Drama",
+      "Great Soundtrack",
+      "Powerhouse Acting"
+    ],
+    "moodProfile": {
+      "josh": 58,
+      "aansu": 68
+    }
+  },
+  {
+    "id": "iqbal-2005",
+    "title": "Iqbal",
+    "year": 2005,
+    "runtime": "2h 12m",
+    "runtimeMinutes": 132,
+    "imdbRating": 8.1,
+    "director": "Nagesh Kukunoor",
+    "cast": [
+      "Shreyas Talpade",
+      "Naseeruddin Shah",
+      "Girish Karnad"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "sukoon"
+    ],
+    "intensity": 29,
+    "synopsis": "A deaf-and-mute village boy dreams of bowling for the Indian cricket team, mentored by a washed-up alcoholic coach. Quiet, tender, and deeply rooting-for-the-underdog, it's gentle low-intensity josh.",
+    "tags": [
+      "Cricket",
+      "Underdog",
+      "Quietly Inspiring",
+      "Heartwarming"
+    ],
+    "moodProfile": {
+      "josh": 29,
+      "sukoon": 39
+    }
+  },
+  {
+    "id": "hera-pheri-2000",
+    "title": "Hera Pheri",
+    "year": 2000,
+    "runtime": "2h 36m",
+    "runtimeMinutes": 156,
+    "imdbRating": 8.2,
+    "director": "Priyadarshan",
+    "cast": [
+      "Akshay Kumar",
+      "Suniel Shetty",
+      "Paresh Rawal"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "purane-din"
+    ],
+    "intensity": 86,
+    "synopsis": "Three perpetually broke roommates intercept a wrong-number ransom call and hatch a disastrous get-rich-quick scheme. Iconic dialogue and escalating chaos make it peak, timeless slapstick.",
+    "tags": [
+      "Cult Comedy",
+      "Iconic Dialogues",
+      "Slapstick",
+      "Paresh Rawal"
+    ],
+    "moodProfile": {
+      "hasna": 86,
+      "purane-din": 95
+    }
+  },
+  {
+    "id": "3-idiots-2009",
+    "title": "3 Idiots",
+    "year": 2009,
+    "runtime": "2h 50m",
+    "runtimeMinutes": 170,
+    "imdbRating": 8.4,
+    "director": "Rajkumar Hirani",
+    "cast": [
+      "Aamir Khan",
+      "R. Madhavan",
+      "Sharman Joshi",
+      "Kareena Kapoor"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon",
+      "safar"
+    ],
+    "intensity": 60,
+    "synopsis": "Two friends search for their missing college buddy while reliving their rebellious engineering days. Blending belly laughs with heartfelt life lessons, it's balanced comedy perfection.",
+    "tags": [
+      "College Life",
+      "Friendship",
+      "Feel-Good",
+      "All-Time Favorite"
+    ],
+    "moodProfile": {
+      "hasna": 60,
+      "sukoon": 72,
+      "safar": 54
+    }
+  },
+  {
+    "id": "munna-bhai-mbbs-2003",
+    "title": "Munna Bhai M.B.B.S.",
+    "year": 2003,
+    "runtime": "2h 36m",
+    "runtimeMinutes": 156,
+    "imdbRating": 8.1,
+    "director": "Rajkumar Hirani",
+    "cast": [
+      "Sanjay Dutt",
+      "Arshad Warsi",
+      "Boman Irani"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon"
+    ],
+    "intensity": 55,
+    "synopsis": "A lovable Mumbai goon enrolls in medical college to make his father proud,armed with 'jadoo ki jhappi' instead of textbooks. Warm, witty, and endlessly quotable.",
+    "tags": [
+      "Jadoo Ki Jhappi",
+      "Heartwarming",
+      "Quotable",
+      "Satire"
+    ],
+    "moodProfile": {
+      "hasna": 55,
+      "sukoon": 65
+    }
+  },
+  {
+    "id": "chupke-chupke-1975",
+    "title": "Chupke Chupke",
+    "year": 1975,
+    "runtime": "2h 26m",
+    "runtimeMinutes": 146,
+    "imdbRating": 8.3,
+    "director": "Hrishikesh Mukherjee",
+    "cast": [
+      "Dharmendra",
+      "Sharmila Tagore",
+      "Amitabh Bachchan",
+      "Jaya Bachchan"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "purane-din",
+      "sukoon"
+    ],
+    "intensity": 25,
+    "synopsis": "A botany professor poses as a Hindi-obsessed chauffeur to prank his pompous brother-in-law. Clean, gentle, and sparkling with wordplay, it's the ultimate low-intensity comfort comedy.",
+    "tags": [
+      "Clean Comedy",
+      "70s Classic",
+      "Wordplay",
+      "Family Watch"
+    ],
+    "moodProfile": {
+      "hasna": 25,
+      "purane-din": 35,
+      "sukoon": 13
+    }
+  },
+  {
+    "id": "andaz-apna-apna-1994",
+    "title": "Andaz Apna Apna",
+    "year": 1994,
+    "runtime": "2h 40m",
+    "runtimeMinutes": 160,
+    "imdbRating": 8,
+    "director": "Rajkumar Santoshi",
+    "cast": [
+      "Aamir Khan",
+      "Salman Khan",
+      "Paresh Rawal",
+      "Shakti Kapoor"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "purane-din"
+    ],
+    "intensity": 92,
+    "synopsis": "Two daydreaming slackers compete to marry a millionaire heiress, stumbling into Crime Master Gogo's absurd plot. Pure, unhinged 90s madness at peak comedic intensity.",
+    "tags": [
+      "Cult Classic",
+      "Absurdist",
+      "90s Nostalgia",
+      "Quotable"
+    ],
+    "moodProfile": {
+      "hasna": 92,
+      "purane-din": 95
+    }
+  },
+  {
+    "id": "khosla-ka-ghosla-2006",
+    "title": "Khosla Ka Ghosla!",
+    "year": 2006,
+    "runtime": "2h 15m",
+    "runtimeMinutes": 135,
+    "imdbRating": 8.2,
+    "director": "Dibakar Banerjee",
+    "cast": [
+      "Anupam Kher",
+      "Boman Irani",
+      "Ranvir Shorey",
+      "Vinay Pathak"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon"
+    ],
+    "intensity": 42,
+    "synopsis": "A retired Delhi middle-class father recruits his quirky family and a theater actor to outsmart a crooked land-grabber. Smart, grounded, and dryly hilarious.",
+    "tags": [
+      "Delhi",
+      "Smart Satire",
+      "Heist Comedy",
+      "Ensemble Cast"
+    ],
+    "moodProfile": {
+      "hasna": 42,
+      "sukoon": 52
+    }
+  },
+  {
+    "id": "stree-2018",
+    "title": "Stree",
+    "year": 2018,
+    "runtime": "2h 8m",
+    "runtimeMinutes": 128,
+    "imdbRating": 7.5,
+    "director": "Amar Kaushik",
+    "cast": [
+      "Rajkummar Rao",
+      "Shraddha Kapoor",
+      "Pankaj Tripathi"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "dimag"
+    ],
+    "intensity": 72,
+    "synopsis": "In a small town haunted by a spirit that abducts men at night, a tailor and his friends try to survive with hilarious results. Punchy horror-comedy with sharp, high-energy laughs.",
+    "tags": [
+      "Horror Comedy",
+      "Small Town",
+      "Pankaj Tripathi",
+      "Great Soundtrack"
+    ],
+    "moodProfile": {
+      "hasna": 72,
+      "dimag": 82
+    }
+  },
+  {
+    "id": "andhadhun-2018",
+    "title": "Andhadhun",
+    "year": 2018,
+    "runtime": "2h 19m",
+    "runtimeMinutes": 139,
+    "imdbRating": 8.2,
+    "director": "Sriram Raghavan",
+    "cast": [
+      "Ayushmann Khurrana",
+      "Tabu",
+      "Radhika Apte"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "hasna"
+    ],
+    "intensity": 88,
+    "synopsis": "A pianist pretending to be blind 'witnesses' a murder and gets trapped in a wicked web of lies. Wickedly funny, unpredictable, and relentlessly twisty—peak mind-bending suspense.",
+    "tags": [
+      "Twist Ending",
+      "Dark Comedy",
+      "Thriller",
+      "Tabu"
+    ],
+    "moodProfile": {
+      "dimag": 88,
+      "hasna": 52
+    }
+  },
+  {
+    "id": "drishyam-2015",
+    "title": "Drishyam",
+    "year": 2015,
+    "runtime": "2h 43m",
+    "runtimeMinutes": 163,
+    "imdbRating": 8.2,
+    "director": "Nishikant Kamat",
+    "cast": [
+      "Ajay Devgn",
+      "Tabu",
+      "Shriya Saran"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu"
+    ],
+    "intensity": 82,
+    "synopsis": "A cable operator uses his encyclopedic love of cinema to construct an airtight alibi when his family is cornered by a ruthless cop. Edge-of-your-seat cat-and-mouse brilliance.",
+    "tags": [
+      "Cat and Mouse",
+      "Alibi",
+      "Suspense",
+      "Family"
+    ],
+    "moodProfile": {
+      "dimag": 82,
+      "aansu": 92
+    }
+  },
+  {
+    "id": "kahaani-2012",
+    "title": "Kahaani",
+    "year": 2012,
+    "runtime": "2h 2m",
+    "runtimeMinutes": 122,
+    "imdbRating": 8.1,
+    "director": "Sujoy Ghosh",
+    "cast": [
+      "Vidya Balan",
+      "Parambrata Chatterjee",
+      "Nawazuddin Siddiqui"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag"
+    ],
+    "intensity": 85,
+    "synopsis": "A pregnant woman arrives in Kolkata during Durga Puja searching for her missing husband, uncovering a chilling conspiracy. Atmospheric, taut, and capped by an unforgettable climax.",
+    "tags": [
+      "Kolkata",
+      "Twist Ending",
+      "Female Lead",
+      "Suspense"
+    ],
+    "moodProfile": {
+      "dimag": 85
+    }
+  },
+  {
+    "id": "talaash-2012",
+    "title": "Talaash",
+    "year": 2012,
+    "runtime": "2h 20m",
+    "runtimeMinutes": 140,
+    "imdbRating": 7.2,
+    "director": "Reema Kagti",
+    "cast": [
+      "Aamir Khan",
+      "Rani Mukerji",
+      "Kareena Kapoor",
+      "Nawazuddin Siddiqui"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu"
+    ],
+    "intensity": 30,
+    "synopsis": "A grieving Mumbai inspector investigates a film star's mysterious car crash, drawn into the city's nocturnal underbelly. Moody, melancholic, and simmering—ideal for a low-intensity noir night.",
+    "tags": [
+      "Neo-Noir",
+      "Slow Burn",
+      "Mumbai Nights",
+      "Atmospheric"
+    ],
+    "moodProfile": {
+      "dimag": 30,
+      "aansu": 40
+    }
+  },
+  {
+    "id": "a-wednesday-2008",
+    "title": "A Wednesday!",
+    "year": 2008,
+    "runtime": "1h 44m",
+    "runtimeMinutes": 104,
+    "imdbRating": 8.1,
+    "director": "Neeraj Pandey",
+    "cast": [
+      "Naseeruddin Shah",
+      "Anupam Kher",
+      "Jimmy Sheirgill"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh"
+    ],
+    "intensity": 76,
+    "synopsis": "An ordinary man calls the Mumbai Police Commissioner with an ultimatum that paralyzes the city for four hours. Crisp, claustrophobic, and razor-sharp from start to finish.",
+    "tags": [
+      "Tightly Paced",
+      "Under 2 Hours",
+      "Powerhouse Acting",
+      "Suspense"
+    ],
+    "moodProfile": {
+      "dimag": 76,
+      "josh": 86
+    }
+  },
+  {
+    "id": "badla-2019",
+    "title": "Badla",
+    "year": 2019,
+    "runtime": "1h 58m",
+    "runtimeMinutes": 118,
+    "imdbRating": 7.8,
+    "director": "Sujoy Ghosh",
+    "cast": [
+      "Amitabh Bachchan",
+      "Taapsee Pannu",
+      "Amrita Singh"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag"
+    ],
+    "intensity": 55,
+    "synopsis": "A businesswoman accused of murder locks horns with a sharp defense lawyer over one evening of shifting truths. A sleek, dialogue-driven chamber mystery with balanced tension.",
+    "tags": [
+      "Whodunit",
+      "Chamber Drama",
+      "Twist Ending",
+      "Smart"
+    ],
+    "moodProfile": {
+      "dimag": 55
+    }
+  },
+  {
+    "id": "tumbbad-2018",
+    "title": "Tumbbad",
+    "year": 2018,
+    "runtime": "1h 44m",
+    "runtimeMinutes": 104,
+    "imdbRating": 8.2,
+    "director": "Rahi Anil Barve",
+    "cast": [
+      "Sohum Shah",
+      "Jyoti Malshe",
+      "Anita Date"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh"
+    ],
+    "intensity": 94,
+    "synopsis": "In a rain-drenched ancestral mansion, a man's greed leads him into the mythological womb of a cursed deity. Visually hypnotic and terrifyingly intense, it's peak folk-horror cinema.",
+    "tags": [
+      "Folk Horror",
+      "Visual Masterpiece",
+      "Greed",
+      "Atmospheric"
+    ],
+    "moodProfile": {
+      "dimag": 94,
+      "josh": 95
+    }
+  },
+  {
+    "id": "taare-zameen-par-2007",
+    "title": "Taare Zameen Par",
+    "year": 2007,
+    "runtime": "2h 45m",
+    "runtimeMinutes": 165,
+    "imdbRating": 8.3,
+    "director": "Aamir Khan",
+    "cast": [
+      "Darsheel Safary",
+      "Aamir Khan",
+      "Tisca Chopra"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "sukoon"
+    ],
+    "intensity": 75,
+    "synopsis": "An imaginative eight-year-old struggling with dyslexia is misunderstood until an art teacher unlocks his world. Deeply empathetic and tear-jerking, it delivers cathartic emotional release.",
+    "tags": [
+      "Tearjerker",
+      "Childhood",
+      "Empathy",
+      "Great Soundtrack"
+    ],
+    "moodProfile": {
+      "aansu": 75,
+      "sukoon": 85
+    }
+  },
+  {
+    "id": "rang-de-basanti-2006",
+    "title": "Rang De Basanti",
+    "year": 2006,
+    "runtime": "2h 47m",
+    "runtimeMinutes": 167,
+    "imdbRating": 8.1,
+    "director": "Rakeysh Omprakash Mehra",
+    "cast": [
+      "Aamir Khan",
+      "Siddharth",
+      "Sharman Joshi",
+      "Soha Ali Khan"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "josh",
+      "safar"
+    ],
+    "intensity": 88,
+    "synopsis": "Carefree Delhi friends portraying Indian freedom fighters in a documentary are jolted into real-world rebellion by tragedy. A shattering, unforgettable emotional storm.",
+    "tags": [
+      "Youth Awakening",
+      "Great Soundtrack",
+      "Iconic",
+      "Cathartic"
+    ],
+    "moodProfile": {
+      "aansu": 88,
+      "josh": 80,
+      "safar": 52
+    }
+  },
+  {
+    "id": "udaan-2010",
+    "title": "Udaan",
+    "year": 2010,
+    "runtime": "2h 14m",
+    "runtimeMinutes": 134,
+    "imdbRating": 8.1,
+    "director": "Vikramaditya Motwane",
+    "cast": [
+      "Rajat Barmecha",
+      "Ronit Roy",
+      "Ram Kapoor"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "safar"
+    ],
+    "intensity": 52,
+    "synopsis": "Expelled from boarding school, a teenage poet returns to an authoritarian father and a younger half-brother he never knew. Raw, restrained, and deeply moving.",
+    "tags": [
+      "Coming of Age",
+      "Indie Classic",
+      "Poetry",
+      "Father-Son"
+    ],
+    "moodProfile": {
+      "aansu": 52,
+      "safar": 62
+    }
+  },
+  {
+    "id": "sardar-udham-2021",
+    "title": "Sardar Udham",
+    "year": 2021,
+    "runtime": "2h 42m",
+    "runtimeMinutes": 162,
+    "imdbRating": 8.4,
+    "director": "Shoojit Sircar",
+    "cast": [
+      "Vicky Kaushal",
+      "Shaun Scott",
+      "Banita Sandhu"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "josh"
+    ],
+    "intensity": 92,
+    "synopsis": "A haunting, meticulously crafted portrait of revolutionary Udham Singh and the Jallianwala Bagh massacre. Unflinching and devastating, it's peak-intensity historical catharsis.",
+    "tags": [
+      "Historical",
+      "Devastating",
+      "Vicky Kaushal",
+      "Masterpiece"
+    ],
+    "moodProfile": {
+      "aansu": 92,
+      "josh": 95
+    }
+  },
+  {
+    "id": "black-2005",
+    "title": "Black",
+    "year": 2005,
+    "runtime": "2h 2m",
+    "runtimeMinutes": 122,
+    "imdbRating": 8.1,
+    "director": "Sanjay Leela Bhansali",
+    "cast": [
+      "Amitabh Bachchan",
+      "Rani Mukerji",
+      "Ayesha Kapur"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "sukoon"
+    ],
+    "intensity": 64,
+    "synopsis": "An eccentric, aging teacher fights to bring light and language to a blind-and-deaf girl's silent world. Theatrical, powerful, and deeply moving.",
+    "tags": [
+      "Teacher-Student",
+      "Visual Drama",
+      "Powerhouse Acting",
+      "Inspiring"
+    ],
+    "moodProfile": {
+      "aansu": 64,
+      "sukoon": 74
+    }
+  },
+  {
+    "id": "kapoor-and-sons-2016",
+    "title": "Kapoor & Sons",
+    "year": 2016,
+    "runtime": "2h 12m",
+    "runtimeMinutes": 132,
+    "imdbRating": 7.7,
+    "director": "Shakun Batra",
+    "cast": [
+      "Fawad Khan",
+      "Sidharth Malhotra",
+      "Alia Bhatt",
+      "Rishi Kapoor"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "sukoon"
+    ],
+    "intensity": 58,
+    "synopsis": "Two estranged brothers return to their Coonoor home for their grandfather's 90th birthday, where buried family secrets erupt. Honest, messy, and achingly relatable.",
+    "tags": [
+      "Family Drama",
+      "Ensemble Cast",
+      "Coonoor",
+      "Relatable"
+    ],
+    "moodProfile": {
+      "aansu": 58,
+      "sukoon": 68
+    }
+  },
+  {
+    "id": "guzaarish-2010",
+    "title": "Guzaarish",
+    "year": 2010,
+    "runtime": "2h 6m",
+    "runtimeMinutes": 126,
+    "imdbRating": 7.4,
+    "director": "Sanjay Leela Bhansali",
+    "cast": [
+      "Hrithik Roshan",
+      "Aishwarya Rai",
+      "Aditya Roy Kapur"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "aashiqui"
+    ],
+    "intensity": 28,
+    "synopsis": "A former world-famous magician, paralyzed for fourteen years, petitions for the right to die with dignity. Lush, operatic, and tender, it's a quiet, bittersweet meditation on life.",
+    "tags": [
+      "Poetic",
+      "Goa",
+      "Bittersweet",
+      "Visual Poetry"
+    ],
+    "moodProfile": {
+      "aansu": 28,
+      "aashiqui": 38
+    }
+  },
+  {
+    "id": "zindagi-na-milegi-dobara-2011",
+    "title": "Zindagi Na Milegi Dobara",
+    "year": 2011,
+    "runtime": "2h 35m",
+    "runtimeMinutes": 155,
+    "imdbRating": 8.2,
+    "director": "Zoya Akhtar",
+    "cast": [
+      "Hrithik Roshan",
+      "Farhan Akhtar",
+      "Abhay Deol",
+      "Katrina Kaif"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "sukoon",
+      "hasna"
+    ],
+    "intensity": 56,
+    "synopsis": "Three childhood friends embark on a bachelor road trip across Spain, confronting their deepest fears along the way. Sun-drenched, poetic, and liberating—the ultimate balanced wanderlust film.",
+    "tags": [
+      "Road Trip",
+      "Spain",
+      "Friendship",
+      "Poetry"
+    ],
+    "moodProfile": {
+      "safar": 56,
+      "sukoon": 68,
+      "hasna": 48
+    }
+  },
+  {
+    "id": "dil-chahta-hai-2001",
+    "title": "Dil Chahta Hai",
+    "year": 2001,
+    "runtime": "3h 3m",
+    "runtimeMinutes": 183,
+    "imdbRating": 8.1,
+    "director": "Farhan Akhtar",
+    "cast": [
+      "Aamir Khan",
+      "Saif Ali Khan",
+      "Akshaye Khanna",
+      "Preity Zinta"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "aashiqui",
+      "purane-din"
+    ],
+    "intensity": 50,
+    "synopsis": "Three inseparable Mumbai friends navigate love, ego, and adulthood from Goa's forts to Sydney's harbors. Fresh, witty, and timelessly cool.",
+    "tags": [
+      "Friendship",
+      "Goa",
+      "Great Soundtrack",
+      "Trendsetter"
+    ],
+    "moodProfile": {
+      "safar": 50,
+      "aashiqui": 56,
+      "purane-din": 64
+    }
+  },
+  {
+    "id": "queen-2013",
+    "title": "Queen",
+    "year": 2013,
+    "runtime": "2h 26m",
+    "runtimeMinutes": 146,
+    "imdbRating": 8.1,
+    "director": "Vikas Bahl",
+    "cast": [
+      "Kangana Ranaut",
+      "Rajkummar Rao",
+      "Lisa Haydon"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "sukoon",
+      "hasna"
+    ],
+    "intensity": 64,
+    "synopsis": "Jilted a day before her wedding, a sheltered Delhi girl flies solo on her honeymoon to Paris and Amsterdam. Joyful, liberating, and endlessly charming.",
+    "tags": [
+      "Solo Travel",
+      "Self-Discovery",
+      "Empowering",
+      "Paris"
+    ],
+    "moodProfile": {
+      "safar": 64,
+      "sukoon": 74,
+      "hasna": 52
+    }
+  },
+  {
+    "id": "wake-up-sid-2009",
+    "title": "Wake Up Sid",
+    "year": 2009,
+    "runtime": "2h 18m",
+    "runtimeMinutes": 138,
+    "imdbRating": 7.6,
+    "director": "Ayan Mukerji",
+    "cast": [
+      "Ranbir Kapoor",
+      "Konkona Sen Sharma",
+      "Anupam Kher"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "sukoon",
+      "aashiqui"
+    ],
+    "intensity": 26,
+    "synopsis": "A spoiled Mumbai college graduate drifts through life until an aspiring writer helps him find purpose and independence. Rain-washed, gentle, and comforting—pure low-intensity coming-of-age.",
+    "tags": [
+      "Mumbai Rains",
+      "Coming of Age",
+      "Gentle",
+      "Great Soundtrack"
+    ],
+    "moodProfile": {
+      "safar": 26,
+      "sukoon": 36,
+      "aashiqui": 14
+    }
+  },
+  {
+    "id": "highway-2014",
+    "title": "Highway",
+    "year": 2014,
+    "runtime": "2h 13m",
+    "runtimeMinutes": 133,
+    "imdbRating": 7.6,
+    "director": "Imtiaz Ali",
+    "cast": [
+      "Alia Bhatt",
+      "Randeep Hooda",
+      "Durgesh Kumar"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "aansu"
+    ],
+    "intensity": 78,
+    "synopsis": "A sheltered bride-to-be is kidnapped days before her wedding and discovers unexpected freedom on the open highways of North India. Raw, scenic, and emotionally intense.",
+    "tags": [
+      "Open Road",
+      "North India",
+      "Great Soundtrack",
+      "Liberation"
+    ],
+    "moodProfile": {
+      "safar": 78,
+      "aansu": 88
+    }
+  },
+  {
+    "id": "tamasha-2015",
+    "title": "Tamasha",
+    "year": 2015,
+    "runtime": "2h 19m",
+    "runtimeMinutes": 139,
+    "imdbRating": 7.3,
+    "director": "Imtiaz Ali",
+    "cast": [
+      "Ranbir Kapoor",
+      "Deepika Padukone",
+      "Piyush Mishra"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "aashiqui",
+      "aansu"
+    ],
+    "intensity": 82,
+    "synopsis": "A man trapped in corporate conformity remembers who he truly is after a carefree week in Corsica. Theatrical, deeply introspective, and emotionally charged.",
+    "tags": [
+      "Identity",
+      "Corsica",
+      "Great Soundtrack",
+      "Cult Favorite"
+    ],
+    "moodProfile": {
+      "safar": 82,
+      "aashiqui": 92,
+      "aansu": 70
+    }
+  },
+  {
+    "id": "karwaan-2018",
+    "title": "Karwaan",
+    "year": 2018,
+    "runtime": "1h 54m",
+    "runtimeMinutes": 114,
+    "imdbRating": 7.6,
+    "director": "Akarsh Khurana",
+    "cast": [
+      "Irrfan Khan",
+      "Dulquer Salmaan",
+      "Mithila Palkar"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "sukoon",
+      "hasna"
+    ],
+    "intensity": 24,
+    "synopsis": "A corpse mix-up forces a cynical IT worker, his deadpan friend, and a spirited teenager onto a road trip through Kerala. Breezy, witty, and effortlessly soothing.",
+    "tags": [
+      "Kerala",
+      "Road Trip",
+      "Irrfan Magic",
+      "Low-Key"
+    ],
+    "moodProfile": {
+      "safar": 24,
+      "sukoon": 34,
+      "hasna": 12
+    }
+  },
+  {
+    "id": "sholay-1975",
+    "title": "Sholay",
+    "year": 1975,
+    "runtime": "3h 24m",
+    "runtimeMinutes": 204,
+    "imdbRating": 8.1,
+    "director": "Ramesh Sippy",
+    "cast": [
+      "Amitabh Bachchan",
+      "Dharmendra",
+      "Amjad Khan",
+      "Sanjeev Kumar"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "josh"
+    ],
+    "intensity": 88,
+    "synopsis": "Two charismatic outlaws are hired by a retired police officer to capture the ruthless dacoit Gabbar Singh. The ultimate larger-than-life Indian masala epic at peak retro intensity.",
+    "tags": [
+      "All-Time Classic",
+      "Gabbar Singh",
+      "Dacoit Western",
+      "Iconic"
+    ],
+    "moodProfile": {
+      "purane-din": 88,
+      "josh": 95
+    }
+  },
+  {
+    "id": "ddlj-1995",
+    "title": "Dilwale Dulhania Le Jayenge",
+    "year": 1995,
+    "runtime": "3h 9m",
+    "runtimeMinutes": 189,
+    "imdbRating": 8,
+    "director": "Aditya Chopra",
+    "cast": [
+      "Shah Rukh Khan",
+      "Kajol",
+      "Amrish Puri"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "aashiqui"
+    ],
+    "intensity": 62,
+    "synopsis": "Raj and Simran fall in love on a Eurail trip and must win over her traditional father in Punjab. Pure 90s nostalgia, iconic music, and balanced romantic charm.",
+    "tags": [
+      "90s Classic",
+      "Great Soundtrack",
+      "Europe & Punjab",
+      "Iconic"
+    ],
+    "moodProfile": {
+      "purane-din": 62,
+      "aashiqui": 72
+    }
+  },
+  {
+    "id": "anand-1971",
+    "title": "Anand",
+    "year": 1971,
+    "runtime": "2h 2m",
+    "runtimeMinutes": 122,
+    "imdbRating": 8.1,
+    "director": "Hrishikesh Mukherjee",
+    "cast": [
+      "Rajesh Khanna",
+      "Amitabh Bachchan",
+      "Sumita Sanyal"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "sukoon",
+      "aansu"
+    ],
+    "intensity": 45,
+    "synopsis": "A terminally ill man radiates infectious joy to everyone around him, transforming a cynical doctor's outlook on life. Gentle, luminous, and timeless.",
+    "tags": [
+      "Golden Era",
+      "Friendship",
+      "Life Affirming",
+      "70s Classic"
+    ],
+    "moodProfile": {
+      "purane-din": 45,
+      "sukoon": 55,
+      "aansu": 33
+    }
+  },
+  {
+    "id": "gol-maal-1979",
+    "title": "Gol Maal",
+    "year": 1979,
+    "runtime": "2h 0m",
+    "runtimeMinutes": 120,
+    "imdbRating": 8.5,
+    "director": "Hrishikesh Mukherjee",
+    "cast": [
+      "Amol Palekar",
+      "Utpal Dutt",
+      "Bindiya Goswami"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "hasna"
+    ],
+    "intensity": 30,
+    "synopsis": "A young man invents a fictional mustache-less twin to keep his job under a traditionalist boss. Effortless, clean, and endlessly charming—low-intensity retro perfection.",
+    "tags": [
+      "70s Comedy",
+      "Amol Palekar",
+      "Clean Humor",
+      "Timeless"
+    ],
+    "moodProfile": {
+      "purane-din": 30,
+      "hasna": 40
+    }
+  },
+  {
+    "id": "deewaar-1975",
+    "title": "Deewaar",
+    "year": 1975,
+    "runtime": "2h 54m",
+    "runtimeMinutes": 174,
+    "imdbRating": 8,
+    "director": "Yash Chopra",
+    "cast": [
+      "Amitabh Bachchan",
+      "Shashi Kapoor",
+      "Nirupa Roy"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "aansu",
+      "josh"
+    ],
+    "intensity": 84,
+    "synopsis": "Two brothers raised in poverty take opposite paths—one into Mumbai's underworld, the other into the police force. Electrifying 70s drama with peak 'Angry Young Man' intensity.",
+    "tags": [
+      "Angry Young Man",
+      "70s Classic",
+      "Iconic Dialogues",
+      "Brotherhood"
+    ],
+    "moodProfile": {
+      "purane-din": 84,
+      "aansu": 94,
+      "josh": 72
+    }
+  },
+  {
+    "id": "jaane-bhi-do-yaaro-1983",
+    "title": "Jaane Bhi Do Yaaro",
+    "year": 1983,
+    "runtime": "2h 12m",
+    "runtimeMinutes": 132,
+    "imdbRating": 8.3,
+    "director": "Kundan Shah",
+    "cast": [
+      "Naseeruddin Shah",
+      "Ravi Baswani",
+      "Om Puri",
+      "Satish Shah"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "hasna"
+    ],
+    "intensity": 72,
+    "synopsis": "Two struggling photographers stumble upon a municipal corruption scandal and a corpse in this razor-sharp 80s satire. Anarchic, witty, and unforgettable.",
+    "tags": [
+      "80s Satire",
+      "Cult Classic",
+      "Ensemble Cast",
+      "Dark Humor"
+    ],
+    "moodProfile": {
+      "purane-din": 72,
+      "hasna": 82
+    }
+  },
+  {
+    "id": "rangeela-1995",
+    "title": "Rangeela",
+    "year": 1995,
+    "runtime": "2h 22m",
+    "runtimeMinutes": 142,
+    "imdbRating": 7.4,
+    "director": "Ram Gopal Varma",
+    "cast": [
+      "Aamir Khan",
+      "Urmila Matondkar",
+      "Jackie Shroff"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "aashiqui",
+      "josh"
+    ],
+    "intensity": 55,
+    "synopsis": "A spirited Mumbai dancer dreams of stardom while caught between her street-smart best friend and a suave film star. Vibrant 90s energy with A.R. Rahman's iconic score.",
+    "tags": [
+      "90s Nostalgia",
+      "Great Soundtrack",
+      "Mumbai",
+      "Vibrant"
+    ],
+    "moodProfile": {
+      "purane-din": 55,
+      "aashiqui": 65,
+      "josh": 43
+    }
+  },
+  {
+    "id": "kabhie-kabhie-1976",
+    "title": "Kabhie Kabhie",
+    "year": 1976,
+    "runtime": "2h 57m",
+    "runtimeMinutes": 177,
+    "imdbRating": 7.2,
+    "director": "Yash Chopra",
+    "cast": [
+      "Amitabh Bachchan",
+      "Rakhee Gulzar",
+      "Shashi Kapoor",
+      "Waheeda Rehman"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "aashiqui"
+    ],
+    "intensity": 24,
+    "synopsis": "A poet's lost love echoes across generations in this lush, lyrical saga of memory and marriage. Soft, nostalgic, and steeped in 70s melody.",
+    "tags": [
+      "70s Romance",
+      "Poetry",
+      "Great Soundtrack",
+      "Slow Burn"
+    ],
+    "moodProfile": {
+      "purane-din": 24,
+      "aashiqui": 34
+    }
+  },
+  {
+    "id": "pyaasa-1957",
+    "title": "Pyaasa",
+    "year": 1957,
+    "runtime": "2h 26m",
+    "runtimeMinutes": 146,
+    "imdbRating": 8.3,
+    "director": "Guru Dutt",
+    "cast": [
+      "Guru Dutt",
+      "Waheeda Rehman",
+      "Mala Sinha"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "purane-din",
+      "aashiqui"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "aansu": 82,
+      "purane-din": 75,
+      "aashiqui": 60
+    },
+    "synopsis": "A struggling poet is rejected by society until his presumed death turns his verses into gold. Hauntingly lyrical and deeply moving.",
+    "tags": [
+      "Golden Era",
+      "Poetry",
+      "Tragic",
+      "Masterpiece"
+    ]
+  },
+  {
+    "id": "mother-india-1957",
+    "title": "Mother India",
+    "year": 1957,
+    "runtime": "2h 52m",
+    "runtimeMinutes": 172,
+    "imdbRating": 7.8,
+    "director": "Mehboob Khan",
+    "cast": [
+      "Nargis",
+      "Sunil Dutt",
+      "Rajendra Kumar"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "aansu",
+      "josh"
+    ],
+    "intensity": 92,
+    "moodProfile": {
+      "purane-din": 92,
+      "aansu": 88,
+      "josh": 72
+    },
+    "synopsis": "A resilient village woman endures poverty, betrayal, and heartbreak to raise her sons with unwavering moral strength. Monumental Indian cinema.",
+    "tags": [
+      "Epic",
+      "50s Classic",
+      "Oscar Nominee",
+      "Iconic"
+    ]
+  },
+  {
+    "id": "mughal-e-azam-1960",
+    "title": "Mughal-e-Azam",
+    "year": 1960,
+    "runtime": "3h 17m",
+    "runtimeMinutes": 197,
+    "imdbRating": 8.1,
+    "director": "K. Asif",
+    "cast": [
+      "Prithviraj Kapoor",
+      "Dilip Kumar",
+      "Madhubala"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "aashiqui"
+    ],
+    "intensity": 95,
+    "moodProfile": {
+      "purane-din": 95,
+      "aashiqui": 90
+    },
+    "synopsis": "Prince Salim defies Emperor Akbar for the love of courtesan Anarkali in a lavish, timeless spectacle of passion and grandeur.",
+    "tags": [
+      "60s Classic",
+      "Epic Romance",
+      "Great Soundtrack",
+      "Timeless"
+    ]
+  },
+  {
+    "id": "guide-1965",
+    "title": "Guide",
+    "year": 1965,
+    "runtime": "3h 3m",
+    "runtimeMinutes": 183,
+    "imdbRating": 8.3,
+    "director": "Vijay Anand",
+    "cast": [
+      "Dev Anand",
+      "Waheeda Rehman",
+      "Leela Chitnis"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "purane-din",
+      "aashiqui"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "safar": 74,
+      "purane-din": 80,
+      "aashiqui": 64
+    },
+    "synopsis": "A charismatic tourist guide transforms a dancer's life before embarking on an unexpected spiritual journey of his own.",
+    "tags": [
+      "60s Classic",
+      "Self-Discovery",
+      "Great Soundtrack",
+      "Philosophical"
+    ]
+  },
+  {
+    "id": "padosan-1968",
+    "title": "Padosan",
+    "year": 1968,
+    "runtime": "2h 37m",
+    "runtimeMinutes": 157,
+    "imdbRating": 8,
+    "director": "Jyoti Swaroop",
+    "cast": [
+      "Sunil Dutt",
+      "Saira Banu",
+      "Kishore Kumar",
+      "Mehmood"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "purane-din",
+      "aashiqui"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "hasna": 84,
+      "purane-din": 78,
+      "aashiqui": 50
+    },
+    "synopsis": "A simpleton enlists his eccentric theatre-loving friends to woo his neighbor through hilarious musical deception.",
+    "tags": [
+      "60s Comedy",
+      "Musical",
+      "Kishore Kumar",
+      "Evergreen"
+    ]
+  },
+  {
+    "id": "bawarchi-1972",
+    "title": "Bawarchi",
+    "year": 1972,
+    "runtime": "2h 12m",
+    "runtimeMinutes": 132,
+    "imdbRating": 8,
+    "director": "Hrishikesh Mukherjee",
+    "cast": [
+      "Rajesh Khanna",
+      "Jaya Bachchan",
+      "Asrani"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "purane-din",
+      "hasna"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "sukoon": 82,
+      "purane-din": 70,
+      "hasna": 62
+    },
+    "synopsis": "A cheerful cook enters a bickering joint family and quietly heals their fractured bonds with warmth and wit.",
+    "tags": [
+      "70s Classic",
+      "Family Warmth",
+      "Comfort Watch",
+      "Rajesh Khanna"
+    ]
+  },
+  {
+    "id": "abhimaan-1973",
+    "title": "Abhimaan",
+    "year": 1973,
+    "runtime": "2h 10m",
+    "runtimeMinutes": 130,
+    "imdbRating": 7.9,
+    "director": "Hrishikesh Mukherjee",
+    "cast": [
+      "Amitabh Bachchan",
+      "Jaya Bachchan",
+      "Asrani"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "purane-din",
+      "aansu"
+    ],
+    "intensity": 68,
+    "moodProfile": {
+      "aashiqui": 68,
+      "purane-din": 72,
+      "aansu": 66
+    },
+    "synopsis": "A celebrated singer marries a gifted village vocalist, only for professional jealousy to test their tender bond.",
+    "tags": [
+      "70s Classic",
+      "Musical",
+      "Great Soundtrack",
+      "Marriage Drama"
+    ]
+  },
+  {
+    "id": "zanjeer-1973",
+    "title": "Zanjeer",
+    "year": 1973,
+    "runtime": "2h 25m",
+    "runtimeMinutes": 145,
+    "imdbRating": 7.5,
+    "director": "Prakash Mehra",
+    "cast": [
+      "Amitabh Bachchan",
+      "Jaya Bachchan",
+      "Pran"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "purane-din"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "josh": 84,
+      "purane-din": 82
+    },
+    "synopsis": "A brooding police inspector haunted by childhood trauma takes on a ruthless smuggling syndicate. The birth of the Angry Young Man.",
+    "tags": [
+      "Angry Young Man",
+      "70s Action",
+      "Iconic",
+      "Pran"
+    ]
+  },
+  {
+    "id": "don-1978",
+    "title": "Don",
+    "year": 1978,
+    "runtime": "2h 43m",
+    "runtimeMinutes": 163,
+    "imdbRating": 7.7,
+    "director": "Chandra Barot",
+    "cast": [
+      "Amitabh Bachchan",
+      "Zeenat Aman",
+      "Pran"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "josh",
+      "dimag"
+    ],
+    "intensity": 85,
+    "moodProfile": {
+      "purane-din": 85,
+      "josh": 80,
+      "dimag": 72
+    },
+    "synopsis": "A lookalike street performer is planted by police to infiltrate a deadly underworld gang after the real crime boss dies.",
+    "tags": [
+      "70s Thriller",
+      "Double Role",
+      "Iconic Dialogues",
+      "Great Soundtrack"
+    ]
+  },
+  {
+    "id": "chashme-buddoor-1981",
+    "title": "Chashme Buddoor",
+    "year": 1981,
+    "runtime": "2h 25m",
+    "runtimeMinutes": 145,
+    "imdbRating": 7.9,
+    "director": "Sai Paranjpye",
+    "cast": [
+      "Farooq Shaikh",
+      "Deepti Naval",
+      "Rakesh Bedi",
+      "Ravi Baswani"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon",
+      "purane-din"
+    ],
+    "intensity": 62,
+    "moodProfile": {
+      "hasna": 62,
+      "sukoon": 74,
+      "purane-din": 68
+    },
+    "synopsis": "Three Delhi roommates fall for the same charming neighbor, leading to gentle, sun-drenched romantic comedy.",
+    "tags": [
+      "80s Classic",
+      "Clean Comedy",
+      "Delhi",
+      "Feel-Good"
+    ]
+  },
+  {
+    "id": "arth-1982",
+    "title": "Arth",
+    "year": 1982,
+    "runtime": "2h 18m",
+    "runtimeMinutes": 138,
+    "imdbRating": 7.9,
+    "director": "Mahesh Bhatt",
+    "cast": [
+      "Shabana Azmi",
+      "Kulbhushan Kharbanda",
+      "Smita Patil"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "purane-din"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "aansu": 76,
+      "purane-din": 60
+    },
+    "synopsis": "A woman rebuilds her identity with quiet dignity after her filmmaker husband leaves her for another actress.",
+    "tags": [
+      "80s Parallel Cinema",
+      "Shabana Azmi",
+      "Empowering",
+      "Realist"
+    ]
+  },
+  {
+    "id": "masoom-1983",
+    "title": "Masoom",
+    "year": 1983,
+    "runtime": "2h 45m",
+    "runtimeMinutes": 165,
+    "imdbRating": 8.4,
+    "director": "Shekhar Kapur",
+    "cast": [
+      "Naseeruddin Shah",
+      "Shabana Azmi",
+      "Jugal Hansraj",
+      "Urmila Matondkar"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "sukoon",
+      "purane-din"
+    ],
+    "intensity": 86,
+    "moodProfile": {
+      "aansu": 86,
+      "sukoon": 58,
+      "purane-din": 74
+    },
+    "synopsis": "A happily married man's life is upended when his illegitimate young son arrives at his doorstep. Tender, humane, and deeply moving.",
+    "tags": [
+      "80s Classic",
+      "Family Drama",
+      "Great Soundtrack",
+      "Heartbreaking"
+    ]
+  },
+  {
+    "id": "saaransh-1984",
+    "title": "Saaransh",
+    "year": 1984,
+    "runtime": "2h 18m",
+    "runtimeMinutes": 138,
+    "imdbRating": 8.1,
+    "director": "Mahesh Bhatt",
+    "cast": [
+      "Anupam Kher",
+      "Rohini Hattangadi",
+      "Soni Razdan"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "purane-din"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "aansu": 84,
+      "purane-din": 64
+    },
+    "synopsis": "An elderly couple in Mumbai grapples with grief and bureaucratic apathy after losing their only son abroad.",
+    "tags": [
+      "80s Classic",
+      "Anupam Kher",
+      "Grief",
+      "Masterpiece"
+    ]
+  },
+  {
+    "id": "mr-india-1987",
+    "title": "Mr. India",
+    "year": 1987,
+    "runtime": "2h 59m",
+    "runtimeMinutes": 179,
+    "imdbRating": 7.7,
+    "director": "Shekhar Kapur",
+    "cast": [
+      "Anil Kapoor",
+      "Sridevi",
+      "Amrish Puri"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "josh",
+      "hasna"
+    ],
+    "intensity": 88,
+    "moodProfile": {
+      "purane-din": 88,
+      "josh": 78,
+      "hasna": 64
+    },
+    "synopsis": "A kind-hearted violinist discovers an invisibility bracelet and uses it to protect orphans from the megalomaniac Mogambo.",
+    "tags": [
+      "80s Classic",
+      "Sci-Fi Masala",
+      "Mogambo",
+      "Family Entertainer"
+    ]
+  },
+  {
+    "id": "qayamat-se-qayamat-tak-1988",
+    "title": "Qayamat Se Qayamat Tak",
+    "year": 1988,
+    "runtime": "2h 43m",
+    "runtimeMinutes": 163,
+    "imdbRating": 7.4,
+    "director": "Mansoor Khan",
+    "cast": [
+      "Aamir Khan",
+      "Juhi Chawla",
+      "Dalip Tahil"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "purane-din",
+      "aansu"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "aashiqui": 82,
+      "purane-din": 76,
+      "aansu": 70
+    },
+    "synopsis": "Two young lovers from feuding Rajput families elope into the wilderness, igniting a fresh, tragic 80s romance.",
+    "tags": [
+      "80s Romance",
+      "Great Soundtrack",
+      "Aamir Khan",
+      "Tragic"
+    ]
+  },
+  {
+    "id": "parinda-1989",
+    "title": "Parinda",
+    "year": 1989,
+    "runtime": "2h 6m",
+    "runtimeMinutes": 126,
+    "imdbRating": 7.9,
+    "director": "Vidhu Vinod Chopra",
+    "cast": [
+      "Jackie Shroff",
+      "Anil Kapoor",
+      "Nana Patekar",
+      "Madhuri Dixit"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu",
+      "purane-din"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "dimag": 84,
+      "aansu": 74,
+      "purane-din": 72
+    },
+    "synopsis": "A young man returns from abroad only to find his elder brother entrenched in Mumbai's ruthless underworld.",
+    "tags": [
+      "Gangster Noir",
+      "Nana Patekar",
+      "80s Classic",
+      "Gritty"
+    ]
+  },
+  {
+    "id": "maine-pyar-kiya-1989",
+    "title": "Maine Pyar Kiya",
+    "year": 1989,
+    "runtime": "3h 12m",
+    "runtimeMinutes": 192,
+    "imdbRating": 7.3,
+    "director": "Sooraj Barjatya",
+    "cast": [
+      "Salman Khan",
+      "Bhagyashree",
+      "Alok Nath"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "purane-din",
+      "sukoon"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "aashiqui": 74,
+      "purane-din": 80,
+      "sukoon": 68
+    },
+    "synopsis": "A wealthy boy and a small-town girl fall in love against class barriers, anchored by innocence and evergreen melodies.",
+    "tags": [
+      "80s Romance",
+      "Great Soundtrack",
+      "Nostalgia",
+      "Family"
+    ]
+  },
+  {
+    "id": "agneepath-1990",
+    "title": "Agneepath",
+    "year": 1990,
+    "runtime": "2h 54m",
+    "runtimeMinutes": 174,
+    "imdbRating": 7.6,
+    "director": "Mukul S. Anand",
+    "cast": [
+      "Amitabh Bachchan",
+      "Mithun Chakraborty",
+      "Danny Denzongpa"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "purane-din",
+      "aansu"
+    ],
+    "intensity": 90,
+    "moodProfile": {
+      "josh": 90,
+      "purane-din": 84,
+      "aansu": 70
+    },
+    "synopsis": "Vijay Dinanath Chauhan vows to avenge his father's murder and reclaim his village from a ruthless crime lord.",
+    "tags": [
+      "Revenge Drama",
+      "Amitabh Bachchan",
+      "Iconic",
+      "90s Classic"
+    ]
+  },
+  {
+    "id": "jo-jeeta-wohi-sikandar-1992",
+    "title": "Jo Jeeta Wohi Sikandar",
+    "year": 1992,
+    "runtime": "2h 54m",
+    "runtimeMinutes": 174,
+    "imdbRating": 8.2,
+    "director": "Mansoor Khan",
+    "cast": [
+      "Aamir Khan",
+      "Ayesha Jhulka",
+      "Deepak Tijori"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "purane-din",
+      "safar"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "josh": 78,
+      "purane-din": 80,
+      "safar": 62
+    },
+    "synopsis": "A carefree youngster steps up to train for Dehradun's prestigious inter-college cycle race after his brother is injured.",
+    "tags": [
+      "Sports Drama",
+      "90s Nostalgia",
+      "Great Soundtrack",
+      "Underdog"
+    ]
+  },
+  {
+    "id": "roja-1992",
+    "title": "Roja",
+    "year": 1992,
+    "runtime": "2h 17m",
+    "runtimeMinutes": 137,
+    "imdbRating": 8.1,
+    "director": "Mani Ratnam",
+    "cast": [
+      "Arvind Swamy",
+      "Madhoo",
+      "Pankaj Kapur"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "dimag",
+      "purane-din"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "aashiqui": 76,
+      "dimag": 70,
+      "purane-din": 74
+    },
+    "synopsis": "A newlywed woman fights relentlessly to rescue her cryptologist husband after he is kidnapped by militants in Kashmir.",
+    "tags": [
+      "A.R. Rahman",
+      "90s Classic",
+      "Kashmir",
+      "Patriotic"
+    ]
+  },
+  {
+    "id": "damini-1993",
+    "title": "Damini",
+    "year": 1993,
+    "runtime": "2h 50m",
+    "runtimeMinutes": 170,
+    "imdbRating": 7.8,
+    "director": "Rajkumar Santoshi",
+    "cast": [
+      "Meenakshi Seshadri",
+      "Sunny Deol",
+      "Rishi Kapoor",
+      "Amrish Puri"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aansu",
+      "purane-din"
+    ],
+    "intensity": 88,
+    "moodProfile": {
+      "josh": 88,
+      "aansu": 76,
+      "purane-din": 72
+    },
+    "synopsis": "A courageous daughter-in-law battles her own wealthy family in court to get justice for an assaulted housemaid.",
+    "tags": [
+      "Courtroom Drama",
+      "Sunny Deol",
+      "90s Classic",
+      "Empowering"
+    ]
+  },
+  {
+    "id": "kabhi-haan-kabhi-naa-1994",
+    "title": "Kabhi Haan Kabhi Naa",
+    "year": 1994,
+    "runtime": "2h 38m",
+    "runtimeMinutes": 158,
+    "imdbRating": 7.7,
+    "director": "Kundan Shah",
+    "cast": [
+      "Shah Rukh Khan",
+      "Suchitra Krishnamoorthi",
+      "Deepak Tijori"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aashiqui",
+      "hasna"
+    ],
+    "intensity": 72,
+    "moodProfile": {
+      "sukoon": 72,
+      "aashiqui": 60,
+      "hasna": 58
+    },
+    "synopsis": "A lovable, clumsy musician tries every trick to win his best friend's heart in sun-soaked Goa.",
+    "tags": [
+      "90s Gem",
+      "Shah Rukh Khan",
+      "Bittersweet",
+      "Goa"
+    ]
+  },
+  {
+    "id": "hum-aapke-hain-koun-1994",
+    "title": "Hum Aapke Hain Koun..!",
+    "year": 1994,
+    "runtime": "3h 26m",
+    "runtimeMinutes": 206,
+    "imdbRating": 7.5,
+    "director": "Sooraj Barjatya",
+    "cast": [
+      "Salman Khan",
+      "Madhuri Dixit",
+      "Mohnish Bahl"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "sukoon",
+      "aashiqui"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "purane-din": 84,
+      "sukoon": 78,
+      "aashiqui": 66
+    },
+    "synopsis": "Two families celebrate love, weddings, and tradition until an unexpected tragedy tests their devotion.",
+    "tags": [
+      "90s Nostalgia",
+      "Family Wedding",
+      "Great Soundtrack",
+      "Evergreen"
+    ]
+  },
+  {
+    "id": "bombay-1995",
+    "title": "Bombay",
+    "year": 1995,
+    "runtime": "2h 21m",
+    "runtimeMinutes": 141,
+    "imdbRating": 8.1,
+    "director": "Mani Ratnam",
+    "cast": [
+      "Arvind Swamy",
+      "Manisha Koirala",
+      "Nasser"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "aashiqui",
+      "purane-din"
+    ],
+    "intensity": 88,
+    "moodProfile": {
+      "aansu": 88,
+      "aashiqui": 74,
+      "purane-din": 76
+    },
+    "synopsis": "An inter-faith couple elopes to Mumbai, only to be caught in the terrifying communal riots of 1992–93.",
+    "tags": [
+      "A.R. Rahman",
+      "90s Classic",
+      "Realist",
+      "Powerful"
+    ]
+  },
+  {
+    "id": "maachis-1996",
+    "title": "Maachis",
+    "year": 1996,
+    "runtime": "2h 38m",
+    "runtimeMinutes": 158,
+    "imdbRating": 7.6,
+    "director": "Gulzar",
+    "cast": [
+      "Chandrachur Singh",
+      "Tabu",
+      "Om Puri"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "dimag",
+      "purane-din"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "aansu": 84,
+      "dimag": 68,
+      "purane-din": 70
+    },
+    "synopsis": "A peaceful young man in 1980s Punjab is pushed into militancy after his friend is brutally framed by police.",
+    "tags": [
+      "Gulzar",
+      "90s Classic",
+      "Tragic",
+      "Great Soundtrack"
+    ]
+  },
+  {
+    "id": "border-1997",
+    "title": "Border",
+    "year": 1997,
+    "runtime": "2h 56m",
+    "runtimeMinutes": 176,
+    "imdbRating": 7.9,
+    "director": "J.P. Dutta",
+    "cast": [
+      "Sunny Deol",
+      "Suniel Shetty",
+      "Akshaye Khanna",
+      "Jackie Shroff"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aansu",
+      "purane-din"
+    ],
+    "intensity": 92,
+    "moodProfile": {
+      "josh": 92,
+      "aansu": 80,
+      "purane-din": 82
+    },
+    "synopsis": "A small battalion of Indian soldiers defends the Longewala post through a relentless night during the 1971 war.",
+    "tags": [
+      "War Epic",
+      "90s Classic",
+      "Patriotic",
+      "Great Soundtrack"
+    ]
+  },
+  {
+    "id": "dil-se-1998",
+    "title": "Dil Se..",
+    "year": 1998,
+    "runtime": "2h 43m",
+    "runtimeMinutes": 163,
+    "imdbRating": 7.5,
+    "director": "Mani Ratnam",
+    "cast": [
+      "Shah Rukh Khan",
+      "Manisha Koirala",
+      "Preity Zinta"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "dimag",
+      "purane-din"
+    ],
+    "intensity": 90,
+    "moodProfile": {
+      "aashiqui": 90,
+      "dimag": 68,
+      "purane-din": 72
+    },
+    "synopsis": "An All India Radio executive becomes obsessed with a mysterious woman carrying a dark, explosive secret.",
+    "tags": [
+      "A.R. Rahman",
+      "Obsessive Love",
+      "90s Classic",
+      "Visual Poetry"
+    ]
+  },
+  {
+    "id": "satya-1998",
+    "title": "Satya",
+    "year": 1998,
+    "runtime": "2h 50m",
+    "runtimeMinutes": 170,
+    "imdbRating": 8.3,
+    "director": "Ram Gopal Varma",
+    "cast": [
+      "J.D. Chakravarthy",
+      "Manoj Bajpayee",
+      "Urmila Matondkar"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu",
+      "purane-din"
+    ],
+    "intensity": 88,
+    "moodProfile": {
+      "dimag": 88,
+      "aansu": 74,
+      "purane-din": 76
+    },
+    "synopsis": "A newcomer to Mumbai drifts into the city's underworld alongside the unforgettable Bhiku Mhatre.",
+    "tags": [
+      "Mumbai Underworld",
+      "Manoj Bajpayee",
+      "90s Classic",
+      "Gritty"
+    ]
+  },
+  {
+    "id": "sarfarosh-1999",
+    "title": "Sarfarosh",
+    "year": 1999,
+    "runtime": "2h 54m",
+    "runtimeMinutes": 174,
+    "imdbRating": 8.1,
+    "director": "John Matthew Matthan",
+    "cast": [
+      "Aamir Khan",
+      "Naseeruddin Shah",
+      "Sonali Bendre"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh",
+      "purane-din"
+    ],
+    "intensity": 80,
+    "moodProfile": {
+      "dimag": 80,
+      "josh": 78,
+      "purane-din": 74
+    },
+    "synopsis": "A principled IPS officer tracks an arms-smuggling network linked to a celebrated ghazal singer.",
+    "tags": [
+      "90s Thriller",
+      "Smart Cop",
+      "Naseeruddin Shah",
+      "Great Soundtrack"
+    ]
+  },
+  {
+    "id": "vaastav-1999",
+    "title": "Vaastav: The Reality",
+    "year": 1999,
+    "runtime": "2h 25m",
+    "runtimeMinutes": 145,
+    "imdbRating": 8,
+    "director": "Mahesh Manjrekar",
+    "cast": [
+      "Sanjay Dutt",
+      "Namrata Shirodkar",
+      "Shivaji Satam"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu",
+      "purane-din"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "dimag": 82,
+      "aansu": 78,
+      "purane-din": 74
+    },
+    "synopsis": "An unemployed Mumbai youth accidentally kills a gangster and spirals into becoming the city's feared don.",
+    "tags": [
+      "Gangster Drama",
+      "Sanjay Dutt",
+      "90s Classic",
+      "Tragic"
+    ]
+  },
+  {
+    "id": "hum-dil-de-chuke-sanam-1999",
+    "title": "Hum Dil De Chuke Sanam",
+    "year": 1999,
+    "runtime": "3h 8m",
+    "runtimeMinutes": 188,
+    "imdbRating": 7.4,
+    "director": "Sanjay Leela Bhansali",
+    "cast": [
+      "Salman Khan",
+      "Aishwarya Rai",
+      "Ajay Devgn"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "aansu",
+      "purane-din"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "aashiqui": 84,
+      "aansu": 72,
+      "purane-din": 70
+    },
+    "synopsis": "A newlywed woman's husband travels across Europe to reunite her with the passionate lover she was forced to leave.",
+    "tags": [
+      "90s Romance",
+      "Great Soundtrack",
+      "Visual Grandeur",
+      "Bhansali"
+    ]
+  },
+  {
+    "id": "lagaan-2001",
+    "title": "Lagaan: Once Upon a Time in India",
+    "year": 2001,
+    "runtime": "3h 44m",
+    "runtimeMinutes": 224,
+    "imdbRating": 8.1,
+    "director": "Ashutosh Gowariker",
+    "cast": [
+      "Aamir Khan",
+      "Gracy Singh",
+      "Rachel Shelley"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "sukoon",
+      "purane-din"
+    ],
+    "intensity": 88,
+    "moodProfile": {
+      "josh": 88,
+      "sukoon": 72,
+      "purane-din": 76
+    },
+    "synopsis": "Victorian-era villagers stake their livelihood on a high-stakes cricket match against arrogant British officers.",
+    "tags": [
+      "Oscar Nominee",
+      "Cricket",
+      "Epic",
+      "Great Soundtrack"
+    ]
+  },
+  {
+    "id": "k3g-2001",
+    "title": "Kabhi Khushi Kabhie Gham...",
+    "year": 2001,
+    "runtime": "3h 30m",
+    "runtimeMinutes": 210,
+    "imdbRating": 7.4,
+    "director": "Karan Johar",
+    "cast": [
+      "Amitabh Bachchan",
+      "Shah Rukh Khan",
+      "Kajol",
+      "Hrithik Roshan"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "aansu",
+      "aashiqui"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "purane-din": 78,
+      "aansu": 72,
+      "aashiqui": 64
+    },
+    "synopsis": "A patriarch disowns his adopted son over love, prompting the younger brother to reunite the fractured family years later.",
+    "tags": [
+      "Family Drama",
+      "2000s Nostalgia",
+      "Great Soundtrack",
+      "Star-Studded"
+    ]
+  },
+  {
+    "id": "company-2002",
+    "title": "Company",
+    "year": 2002,
+    "runtime": "2h 35m",
+    "runtimeMinutes": 155,
+    "imdbRating": 8,
+    "director": "Ram Gopal Varma",
+    "cast": [
+      "Ajay Devgn",
+      "Vivek Oberoi",
+      "Mohanlal"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "dimag": 84,
+      "josh": 70
+    },
+    "synopsis": "Two ambitious gangsters rise to rule Mumbai's underworld before ego and paranoia tear their empire apart.",
+    "tags": [
+      "Underworld",
+      "Gritty",
+      "2000s Classic",
+      "Sharp"
+    ]
+  },
+  {
+    "id": "devdas-2002",
+    "title": "Devdas",
+    "year": 2002,
+    "runtime": "3h 5m",
+    "runtimeMinutes": 185,
+    "imdbRating": 7.5,
+    "director": "Sanjay Leela Bhansali",
+    "cast": [
+      "Shah Rukh Khan",
+      "Aishwarya Rai",
+      "Madhuri Dixit"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "aashiqui"
+    ],
+    "intensity": 86,
+    "moodProfile": {
+      "aansu": 86,
+      "aashiqui": 84
+    },
+    "synopsis": "After his childhood sweetheart is married off, a heartbroken heir spirals into self-destruction.",
+    "tags": [
+      "Tragic Romance",
+      "Opulent",
+      "Great Soundtrack",
+      "Bhansali"
+    ]
+  },
+  {
+    "id": "kal-ho-naa-ho-2003",
+    "title": "Kal Ho Naa Ho",
+    "year": 2003,
+    "runtime": "3h 6m",
+    "runtimeMinutes": 186,
+    "imdbRating": 7.9,
+    "director": "Nikkhil Advani",
+    "cast": [
+      "Shah Rukh Khan",
+      "Preity Zinta",
+      "Saif Ali Khan"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "aashiqui",
+      "hasna"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "aansu": 84,
+      "aashiqui": 74,
+      "hasna": 54
+    },
+    "synopsis": "A terminally ill neighbor brings laughter and love back into a troubled New York family before quietly stepping aside.",
+    "tags": [
+      "Tearjerker",
+      "New York",
+      "Great Soundtrack",
+      "2000s Classic"
+    ]
+  },
+  {
+    "id": "maqbool-2003",
+    "title": "Maqbool",
+    "year": 2003,
+    "runtime": "2h 12m",
+    "runtimeMinutes": 132,
+    "imdbRating": 8,
+    "director": "Vishal Bhardwaj",
+    "cast": [
+      "Irrfan Khan",
+      "Tabu",
+      "Pankaj Kapur",
+      "Naseeruddin Shah"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu"
+    ],
+    "intensity": 86,
+    "moodProfile": {
+      "dimag": 86,
+      "aansu": 70
+    },
+    "synopsis": "Shakespeare's Macbeth reimagined inside Mumbai's underworld, driven by ambition, guilt, and forbidden desire.",
+    "tags": [
+      "Shakespeare",
+      "Irrfan Khan",
+      "Tabu",
+      "Noir"
+    ]
+  },
+  {
+    "id": "hungama-2003",
+    "title": "Hungama",
+    "year": 2003,
+    "runtime": "2h 33m",
+    "runtimeMinutes": 153,
+    "imdbRating": 7.6,
+    "director": "Priyadarshan",
+    "cast": [
+      "Akshaye Khanna",
+      "Aftab Shivdasani",
+      "Paresh Rawal",
+      "Rimi Sen"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "purane-din"
+    ],
+    "intensity": 88,
+    "moodProfile": {
+      "hasna": 88,
+      "purane-din": 62
+    },
+    "synopsis": "A series of hilarious mistaken identities entangles a millionaire, a struggling singer, and a bachelor in chaos.",
+    "tags": [
+      "Slapstick",
+      "2000s Comedy",
+      "Paresh Rawal",
+      "Laugh Riot"
+    ]
+  },
+  {
+    "id": "swades-2004",
+    "title": "Swades",
+    "year": 2004,
+    "runtime": "3h 9m",
+    "runtimeMinutes": 189,
+    "imdbRating": 8.2,
+    "director": "Ashutosh Gowariker",
+    "cast": [
+      "Shah Rukh Khan",
+      "Gayatri Joshi",
+      "Kishori Ballal"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "safar",
+      "aansu"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "sukoon": 78,
+      "safar": 70,
+      "aansu": 64
+    },
+    "synopsis": "A NASA scientist visits rural India to bring his nanny back, and discovers a deeper purpose in his homeland.",
+    "tags": [
+      "Masterpiece",
+      "A.R. Rahman",
+      "Inspiring",
+      "Shah Rukh Khan"
+    ]
+  },
+  {
+    "id": "socha-na-tha-2005",
+    "title": "Socha Na Tha",
+    "year": 2005,
+    "runtime": "2h 17m",
+    "runtimeMinutes": 137,
+    "imdbRating": 7.4,
+    "director": "Imtiaz Ali",
+    "cast": [
+      "Abhay Deol",
+      "Ayesha Takia",
+      "Ayesha Jhulka"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "sukoon",
+      "hasna"
+    ],
+    "intensity": 46,
+    "moodProfile": {
+      "aashiqui": 46,
+      "sukoon": 64,
+      "hasna": 48
+    },
+    "synopsis": "Two young people reject an arranged match only to realize they've fallen in love while helping each other out.",
+    "tags": [
+      "Breezy Romance",
+      "Imtiaz Ali",
+      "2000s Gem",
+      "Comfort Watch"
+    ]
+  },
+  {
+    "id": "omkara-2006",
+    "title": "Omkara",
+    "year": 2006,
+    "runtime": "2h 35m",
+    "runtimeMinutes": 155,
+    "imdbRating": 8,
+    "director": "Vishal Bhardwaj",
+    "cast": [
+      "Ajay Devgn",
+      "Saif Ali Khan",
+      "Kareena Kapoor",
+      "Konkona Sen Sharma"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu"
+    ],
+    "intensity": 88,
+    "moodProfile": {
+      "dimag": 88,
+      "aansu": 74
+    },
+    "synopsis": "Othello transplanted to the badlands of Uttar Pradesh, where Langda Tyagi's jealousy poisons everything.",
+    "tags": [
+      "Shakespeare",
+      "Saif Ali Khan",
+      "Gritty",
+      "2000s Classic"
+    ]
+  },
+  {
+    "id": "lage-raho-munna-bhai-2006",
+    "title": "Lage Raho Munna Bhai",
+    "year": 2006,
+    "runtime": "2h 24m",
+    "runtimeMinutes": 144,
+    "imdbRating": 8,
+    "director": "Rajkumar Hirani",
+    "cast": [
+      "Sanjay Dutt",
+      "Arshad Warsi",
+      "Vidya Balan",
+      "Boman Irani"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon"
+    ],
+    "intensity": 68,
+    "moodProfile": {
+      "hasna": 68,
+      "sukoon": 80
+    },
+    "synopsis": "Mumbai's favorite goon begins seeing Mahatma Gandhi and solves modern problems using 'Gandhigiri'.",
+    "tags": [
+      "Gandhigiri",
+      "Feel-Good",
+      "Witty",
+      "Crowd Pleaser"
+    ]
+  },
+  {
+    "id": "phir-hera-pheri-2006",
+    "title": "Phir Hera Pheri",
+    "year": 2006,
+    "runtime": "2h 33m",
+    "runtimeMinutes": 153,
+    "imdbRating": 7.3,
+    "director": "Neeraj Vora",
+    "cast": [
+      "Akshay Kumar",
+      "Suniel Shetty",
+      "Paresh Rawal",
+      "Rajpal Yadav"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna"
+    ],
+    "intensity": 92,
+    "moodProfile": {
+      "hasna": 92
+    },
+    "synopsis": "Raju, Shyam, and Baburao lose their fortune to a chit-fund scam and scramble to repay a dreaded don.",
+    "tags": [
+      "Meme Goldmine",
+      "Slapstick",
+      "2000s Comedy",
+      "Chaos"
+    ]
+  },
+  {
+    "id": "johnny-gaddaar-2007",
+    "title": "Johnny Gaddaar",
+    "year": 2007,
+    "runtime": "2h 16m",
+    "runtimeMinutes": 136,
+    "imdbRating": 7.9,
+    "director": "Sriram Raghavan",
+    "cast": [
+      "Neil Nitin Mukesh",
+      "Dharmendra",
+      "Vinay Pathak",
+      "Zakir Hussain"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh"
+    ],
+    "intensity": 86,
+    "moodProfile": {
+      "dimag": 86,
+      "josh": 68
+    },
+    "synopsis": "A young member of a five-man crime syndicate double-crosses his crew, triggering a taut, retro-noir spiral.",
+    "tags": [
+      "Neo-Noir",
+      "Sriram Raghavan",
+      "Twist Ending",
+      "Tightly Paced"
+    ]
+  },
+  {
+    "id": "bheja-fry-2007",
+    "title": "Bheja Fry",
+    "year": 2007,
+    "runtime": "1h 35m",
+    "runtimeMinutes": 95,
+    "imdbRating": 7.6,
+    "director": "Sagar Ballary",
+    "cast": [
+      "Vinay Pathak",
+      "Rajat Kapoor",
+      "Sarika"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon"
+    ],
+    "intensity": 72,
+    "moodProfile": {
+      "hasna": 72,
+      "sukoon": 45
+    },
+    "synopsis": "A smug music producer invites a painfully earnest tax inspector to dinner, only for his evening to unravel.",
+    "tags": [
+      "95 Minutes",
+      "Dry Wit",
+      "Indie Comedy",
+      "Vinay Pathak"
+    ]
+  },
+  {
+    "id": "bhool-bhulaiyaa-2007",
+    "title": "Bhool Bhulaiyaa",
+    "year": 2007,
+    "runtime": "2h 39m",
+    "runtimeMinutes": 159,
+    "imdbRating": 7.4,
+    "director": "Priyadarshan",
+    "cast": [
+      "Akshay Kumar",
+      "Vidya Balan",
+      "Shiney Ahuja",
+      "Paresh Rawal"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "dimag"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "hasna": 76,
+      "dimag": 72
+    },
+    "synopsis": "A psychiatrist investigates a supposedly haunted ancestral palace where a vengeful spirit threatens a newlywed couple.",
+    "tags": [
+      "Horror Comedy",
+      "Vidya Balan",
+      "2000s Classic",
+      "Twist"
+    ]
+  },
+  {
+    "id": "welcome-2007",
+    "title": "Welcome",
+    "year": 2007,
+    "runtime": "2h 39m",
+    "runtimeMinutes": 159,
+    "imdbRating": 7.1,
+    "director": "Anees Bazmee",
+    "cast": [
+      "Akshay Kumar",
+      "Katrina Kaif",
+      "Nana Patekar",
+      "Anil Kapoor"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna"
+    ],
+    "intensity": 90,
+    "moodProfile": {
+      "hasna": 90
+    },
+    "synopsis": "Two lovable underworld dons try to marry off their sister into a respectable family, sparking nonstop absurdity.",
+    "tags": [
+      "Uday & Majnu",
+      "Slapstick",
+      "2000s Comedy",
+      "Laugh Riot"
+    ]
+  },
+  {
+    "id": "jodhaa-akbar-2008",
+    "title": "Jodhaa Akbar",
+    "year": 2008,
+    "runtime": "3h 33m",
+    "runtimeMinutes": 213,
+    "imdbRating": 7.5,
+    "director": "Ashutosh Gowariker",
+    "cast": [
+      "Hrithik Roshan",
+      "Aishwarya Rai",
+      "Sonu Sood"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "josh",
+      "sukoon"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "aashiqui": 74,
+      "josh": 68,
+      "sukoon": 60
+    },
+    "synopsis": "A political marriage between Emperor Akbar and Rajput princess Jodhaa blossoms into mutual respect and sweeping love.",
+    "tags": [
+      "Historical Romance",
+      "A.R. Rahman",
+      "Grandeur",
+      "2000s Classic"
+    ]
+  },
+  {
+    "id": "jaane-tu-ya-jaane-na-2008",
+    "title": "Jaane Tu... Ya Jaane Na",
+    "year": 2008,
+    "runtime": "2h 35m",
+    "runtimeMinutes": 155,
+    "imdbRating": 7.4,
+    "director": "Abbas Tyrewala",
+    "cast": [
+      "Imran Khan",
+      "Genelia D'Souza",
+      "Ratna Pathak Shah"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "sukoon",
+      "hasna"
+    ],
+    "intensity": 60,
+    "moodProfile": {
+      "aashiqui": 60,
+      "sukoon": 72,
+      "hasna": 54
+    },
+    "synopsis": "Two inseparable college best friends insist they aren't in love until life forces them to confront the truth.",
+    "tags": [
+      "College Romance",
+      "Great Soundtrack",
+      "2000s Nostalgia",
+      "Feel-Good"
+    ]
+  },
+  {
+    "id": "oye-lucky-lucky-oye-2008",
+    "title": "Oye Lucky! Lucky Oye!",
+    "year": 2008,
+    "runtime": "2h 6m",
+    "runtimeMinutes": 126,
+    "imdbRating": 7.7,
+    "director": "Dibakar Banerjee",
+    "cast": [
+      "Abhay Deol",
+      "Paresh Rawal",
+      "Neetu Chandra"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "dimag",
+      "safar"
+    ],
+    "intensity": 64,
+    "moodProfile": {
+      "hasna": 64,
+      "dimag": 54,
+      "safar": 48
+    },
+    "synopsis": "A charismatic Delhi burglar steals from the rich with effortless charm, chasing status in a class-obsessed city.",
+    "tags": [
+      "Delhi",
+      "Smart Satire",
+      "Abhay Deol",
+      "Indie Gem"
+    ]
+  },
+  {
+    "id": "dev-d-2009",
+    "title": "Dev.D",
+    "year": 2009,
+    "runtime": "2h 24m",
+    "runtimeMinutes": 144,
+    "imdbRating": 7.9,
+    "director": "Anurag Kashyap",
+    "cast": [
+      "Abhay Deol",
+      "Mahi Gill",
+      "Kalki Koechlin"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "aashiqui",
+      "dimag"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "aansu": 74,
+      "aashiqui": 68,
+      "dimag": 62
+    },
+    "synopsis": "A rebellious, neon-soaked modern retelling of Devdas set across Punjab and Delhi's gritty underbelly.",
+    "tags": [
+      "Modern Classic",
+      "Great Soundtrack",
+      "Anurag Kashyap",
+      "Edgy"
+    ]
+  },
+  {
+    "id": "kaminey-2009",
+    "title": "Kaminey",
+    "year": 2009,
+    "runtime": "2h 10m",
+    "runtimeMinutes": 130,
+    "imdbRating": 7.4,
+    "director": "Vishal Bhardwaj",
+    "cast": [
+      "Shahid Kapoor",
+      "Priyanka Chopra",
+      "Amole Gupte"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "dimag": 82,
+      "josh": 80
+    },
+    "synopsis": "Twin brothers—one with a lisp, one with a stutter—collide over one chaotic Mumbai night involving a stolen guitar case.",
+    "tags": [
+      "Vishal Bhardwaj",
+      "Double Role",
+      "Great Soundtrack",
+      "Fast-Paced"
+    ]
+  },
+  {
+    "id": "rocket-singh-2009",
+    "title": "Rocket Singh: Salesman of the Year",
+    "year": 2009,
+    "runtime": "2h 30m",
+    "runtimeMinutes": 150,
+    "imdbRating": 7.5,
+    "director": "Shimit Amin",
+    "cast": [
+      "Ranbir Kapoor",
+      "Prem Chopra",
+      "Gauahar Khan"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "josh",
+      "hasna"
+    ],
+    "intensity": 68,
+    "moodProfile": {
+      "sukoon": 68,
+      "josh": 60,
+      "hasna": 48
+    },
+    "synopsis": "An honest, average-scoring graduate starts a secret parallel sales company inside his corrupt corporate office.",
+    "tags": [
+      "Underdog",
+      "Workplace",
+      "Ranbir Kapoor",
+      "Feel-Good"
+    ]
+  },
+  {
+    "id": "my-name-is-khan-2010",
+    "title": "My Name Is Khan",
+    "year": 2010,
+    "runtime": "2h 45m",
+    "runtimeMinutes": 165,
+    "imdbRating": 7.9,
+    "director": "Karan Johar",
+    "cast": [
+      "Shah Rukh Khan",
+      "Kajol",
+      "Jimmy Sheirgill"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "safar",
+      "sukoon"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "aansu": 84,
+      "safar": 66,
+      "sukoon": 60
+    },
+    "synopsis": "An Indian man with Asperger's syndrome embarks on an extraordinary journey across post-9/11 America to win back his wife.",
+    "tags": [
+      "Emotional",
+      "Shah Rukh Khan",
+      "Inspiring",
+      "Cross-Country"
+    ]
+  },
+  {
+    "id": "do-dooni-chaar-2010",
+    "title": "Do Dooni Chaar",
+    "year": 2010,
+    "runtime": "1h 50m",
+    "runtimeMinutes": 110,
+    "imdbRating": 7.5,
+    "director": "Habib Faisal",
+    "cast": [
+      "Rishi Kapoor",
+      "Neetu Singh",
+      "Aditi Vasudev"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "hasna"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "sukoon": 76,
+      "hasna": 62
+    },
+    "synopsis": "A middle-class Delhi schoolteacher schemes to buy a car for his family's dignity in this warm slice-of-life gem.",
+    "tags": [
+      "Middle Class",
+      "Delhi",
+      "Rishi Kapoor",
+      "Heartwarming"
+    ]
+  },
+  {
+    "id": "delhi-belly-2011",
+    "title": "Delhi Belly",
+    "year": 2011,
+    "runtime": "1h 43m",
+    "runtimeMinutes": 103,
+    "imdbRating": 7.5,
+    "director": "Abhinay Deo",
+    "cast": [
+      "Imran Khan",
+      "Vir Das",
+      "Kunaal Roy Kapur",
+      "Vijay Raaz"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "josh"
+    ],
+    "intensity": 94,
+    "moodProfile": {
+      "hasna": 94,
+      "josh": 72
+    },
+    "synopsis": "Three hapless roommates accidentally swap a mobster's diamonds with a stool sample in this wild, irreverent caper.",
+    "tags": [
+      "Adult Comedy",
+      "Cult Classic",
+      "Fast-Paced",
+      "Great Soundtrack"
+    ]
+  },
+  {
+    "id": "stanley-ka-dabba-2011",
+    "title": "Stanley Ka Dabba",
+    "year": 2011,
+    "runtime": "1h 36m",
+    "runtimeMinutes": 96,
+    "imdbRating": 7.8,
+    "director": "Amole Gupte",
+    "cast": [
+      "Partho Gupte",
+      "Divya Dutta",
+      "Divya Jagdale"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aansu"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "sukoon": 74,
+      "aansu": 68
+    },
+    "synopsis": "A beloved schoolboy without a lunchbox charms his classmates while hiding a poignant secret from his strict teacher.",
+    "tags": [
+      "Childhood",
+      "Heartwarming",
+      "Indie Gem",
+      "96 Minutes"
+    ]
+  },
+  {
+    "id": "gangs-of-wasseypur-2012",
+    "title": "Gangs of Wasseypur",
+    "year": 2012,
+    "runtime": "2h 40m",
+    "runtimeMinutes": 160,
+    "imdbRating": 8.2,
+    "director": "Anurag Kashyap",
+    "cast": [
+      "Manoj Bajpayee",
+      "Nawazuddin Siddiqui",
+      "Richa Chadha",
+      "Tigmanshu Dhulia"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "dimag",
+      "hasna"
+    ],
+    "intensity": 90,
+    "moodProfile": {
+      "josh": 90,
+      "dimag": 82,
+      "hasna": 58
+    },
+    "synopsis": "Three generations of coal-mafia rivalry unfold in Dhanbad with ferocious wit, blood, and unforgettable swagger.",
+    "tags": [
+      "Cult Epic",
+      "Anurag Kashyap",
+      "Manoj Bajpayee",
+      "Gritty"
+    ]
+  },
+  {
+    "id": "gangs-of-wasseypur-2-2012",
+    "title": "Gangs of Wasseypur – Part 2",
+    "year": 2012,
+    "runtime": "2h 39m",
+    "runtimeMinutes": 159,
+    "imdbRating": 8.2,
+    "director": "Anurag Kashyap",
+    "cast": [
+      "Nawazuddin Siddiqui",
+      "Huma Qureshi",
+      "Rajkummar Rao"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "dimag",
+      "aansu"
+    ],
+    "intensity": 92,
+    "moodProfile": {
+      "josh": 92,
+      "dimag": 84,
+      "aansu": 66
+    },
+    "synopsis": "Faizal Khan steps out of the shadows to avenge his family's bloodline in an explosive, operatic crime saga.",
+    "tags": [
+      "Crime Saga",
+      "Nawazuddin",
+      "Iconic Dialogues",
+      "Peak Intensity"
+    ]
+  },
+  {
+    "id": "paan-singh-tomar-2012",
+    "title": "Paan Singh Tomar",
+    "year": 2012,
+    "runtime": "2h 15m",
+    "runtimeMinutes": 135,
+    "imdbRating": 8.2,
+    "director": "Tigmanshu Dhulia",
+    "cast": [
+      "Irrfan Khan",
+      "Mahie Gill",
+      "Vipin Sharma"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aansu",
+      "dimag"
+    ],
+    "intensity": 80,
+    "moodProfile": {
+      "josh": 80,
+      "aansu": 72,
+      "dimag": 66
+    },
+    "synopsis": "A decorated Indian Army steeplechase champion is driven by systemic injustice to become a dreaded Chambal rebel.",
+    "tags": [
+      "Biopic",
+      "Irrfan Khan",
+      "True Story",
+      "National Award"
+    ]
+  },
+  {
+    "id": "vicky-donor-2012",
+    "title": "Vicky Donor",
+    "year": 2012,
+    "runtime": "2h 6m",
+    "runtimeMinutes": 126,
+    "imdbRating": 7.8,
+    "director": "Shoojit Sircar",
+    "cast": [
+      "Ayushmann Khurrana",
+      "Yami Gautam",
+      "Annu Kapoor"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon",
+      "aashiqui"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "hasna": 76,
+      "sukoon": 68,
+      "aashiqui": 50
+    },
+    "synopsis": "A carefree Delhi boy becomes a star sperm donor for a fertility clinic, sparking hilarious family friction.",
+    "tags": [
+      "Smart Comedy",
+      "Delhi",
+      "Ayushmann",
+      "Feel-Good"
+    ]
+  },
+  {
+    "id": "omg-2012",
+    "title": "OMG – Oh My God!",
+    "year": 2012,
+    "runtime": "2h 5m",
+    "runtimeMinutes": 125,
+    "imdbRating": 8.1,
+    "director": "Umesh Shukla",
+    "cast": [
+      "Paresh Rawal",
+      "Akshay Kumar",
+      "Mithun Chakraborty"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "hasna": 74,
+      "sukoon": 66
+    },
+    "synopsis": "An atheist shopkeeper sues God in court after an earthquake destroys his livelihood, exposing commercialized religion.",
+    "tags": [
+      "Satire",
+      "Courtroom",
+      "Paresh Rawal",
+      "Thought-Provoking"
+    ]
+  },
+  {
+    "id": "shahid-2012",
+    "title": "Shahid",
+    "year": 2012,
+    "runtime": "2h 9m",
+    "runtimeMinutes": 129,
+    "imdbRating": 8.2,
+    "director": "Hansal Mehta",
+    "cast": [
+      "Rajkummar Rao",
+      "Mohammed Zeeshan Ayyub",
+      "Prabhleen Sandhu"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "josh"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "aansu": 82,
+      "josh": 70
+    },
+    "synopsis": "The true story of lawyer and human-rights activist Shahid Azmi, who fought for justice despite relentless threats.",
+    "tags": [
+      "Biopic",
+      "Rajkummar Rao",
+      "Courtroom",
+      "Inspiring"
+    ]
+  },
+  {
+    "id": "special-26-2013",
+    "title": "Special 26",
+    "year": 2013,
+    "runtime": "2h 24m",
+    "runtimeMinutes": 144,
+    "imdbRating": 8,
+    "director": "Neeraj Pandey",
+    "cast": [
+      "Akshay Kumar",
+      "Manoj Bajpayee",
+      "Anupam Kher",
+      "Jimmy Sheirgill"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "hasna",
+      "josh"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "dimag": 78,
+      "hasna": 52,
+      "josh": 68
+    },
+    "synopsis": "A clever gang poses as CBI officers to pull off brazen daylight raids on corrupt politicians and businessmen in the 1980s.",
+    "tags": [
+      "Heist",
+      "True Story",
+      "Twist Ending",
+      "Smart"
+    ]
+  },
+  {
+    "id": "ugly-2013",
+    "title": "Ugly",
+    "year": 2013,
+    "runtime": "2h 8m",
+    "runtimeMinutes": 128,
+    "imdbRating": 7.9,
+    "director": "Anurag Kashyap",
+    "cast": [
+      "Rahul Bhat",
+      "Ronit Roy",
+      "Tejaswini Kolhapure",
+      "Vineet Kumar Singh"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu"
+    ],
+    "intensity": 92,
+    "moodProfile": {
+      "dimag": 92,
+      "aansu": 78
+    },
+    "synopsis": "When a young girl vanishes from a car, her estranged parents and a ruthless cop expose their darkest greed.",
+    "tags": [
+      "Dark Thriller",
+      "Unflinching",
+      "Anurag Kashyap",
+      "Psychological"
+    ]
+  },
+  {
+    "id": "lootera-2013",
+    "title": "Lootera",
+    "year": 2013,
+    "runtime": "2h 16m",
+    "runtimeMinutes": 136,
+    "imdbRating": 7.4,
+    "director": "Vikramaditya Motwane",
+    "cast": [
+      "Ranveer Singh",
+      "Sonakshi Sinha",
+      "Vikrant Massey"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "aansu",
+      "sukoon"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "aashiqui": 76,
+      "aansu": 72,
+      "sukoon": 40
+    },
+    "synopsis": "A charming conman posing as an archaeologist falls for a zamindar's daughter in 1950s Bengal, leaving heartbreak behind.",
+    "tags": [
+      "Period Romance",
+      "Great Soundtrack",
+      "Visual Poetry",
+      "O. Henry"
+    ]
+  },
+  {
+    "id": "yjhd-2013",
+    "title": "Yeh Jawaani Hai Deewani",
+    "year": 2013,
+    "runtime": "2h 40m",
+    "runtimeMinutes": 160,
+    "imdbRating": 7.2,
+    "director": "Ayan Mukerji",
+    "cast": [
+      "Ranbir Kapoor",
+      "Deepika Padukone",
+      "Kalki Koechlin",
+      "Aditya Roy Kapur"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "aashiqui",
+      "hasna"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "safar": 74,
+      "aashiqui": 68,
+      "hasna": 56
+    },
+    "synopsis": "A shy medical student joins her former classmates on a Himalayan trek, sparking lifelong friendship and love.",
+    "tags": [
+      "Wanderlust",
+      "Manali",
+      "Great Soundtrack",
+      "Youth"
+    ]
+  },
+  {
+    "id": "raanjhanaa-2013",
+    "title": "Raanjhanaa",
+    "year": 2013,
+    "runtime": "2h 20m",
+    "runtimeMinutes": 140,
+    "imdbRating": 7.6,
+    "director": "Aanand L. Rai",
+    "cast": [
+      "Dhanush",
+      "Sonam Kapoor",
+      "Abhay Deol",
+      "Swara Bhasker"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "aansu"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "aashiqui": 84,
+      "aansu": 80
+    },
+    "synopsis": "A Varanasi boy's relentless childhood crush turns into a turbulent, bittersweet saga of devotion and politics.",
+    "tags": [
+      "Varanasi",
+      "A.R. Rahman",
+      "Dhanush",
+      "Passionate"
+    ]
+  },
+  {
+    "id": "kai-po-che-2013",
+    "title": "Kai Po Che!",
+    "year": 2013,
+    "runtime": "2h 0m",
+    "runtimeMinutes": 120,
+    "imdbRating": 7.8,
+    "director": "Abhishek Kapoor",
+    "cast": [
+      "Sushant Singh Rajput",
+      "Rajkummar Rao",
+      "Amit Sadh"
+    ],
+    "primaryMood": "safar",
+    "moods": [
+      "safar",
+      "aansu",
+      "josh"
+    ],
+    "intensity": 62,
+    "moodProfile": {
+      "safar": 62,
+      "aansu": 76,
+      "josh": 64
+    },
+    "synopsis": "Three inseparable friends in Gujarat start a cricket academy, only for politics and tragedy to test their bond.",
+    "tags": [
+      "Friendship",
+      "Cricket",
+      "Sushant Singh Rajput",
+      "Emotional"
+    ]
+  },
+  {
+    "id": "jolly-llb-2013",
+    "title": "Jolly LLB",
+    "year": 2013,
+    "runtime": "2h 15m",
+    "runtimeMinutes": 135,
+    "imdbRating": 7.5,
+    "director": "Subhash Kapoor",
+    "cast": [
+      "Arshad Warsi",
+      "Boman Irani",
+      "Amrita Rao",
+      "Saurabh Shukla"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "josh",
+      "sukoon"
+    ],
+    "intensity": 68,
+    "moodProfile": {
+      "hasna": 68,
+      "josh": 64,
+      "sukoon": 52
+    },
+    "synopsis": "A small-time Meerut lawyer takes on a powerful defense attorney in a high-profile hit-and-run case.",
+    "tags": [
+      "Courtroom Satire",
+      "Saurabh Shukla",
+      "Underdog",
+      "Witty"
+    ]
+  },
+  {
+    "id": "madras-cafe-2013",
+    "title": "Madras Cafe",
+    "year": 2013,
+    "runtime": "2h 10m",
+    "runtimeMinutes": 130,
+    "imdbRating": 7.6,
+    "director": "Shoojit Sircar",
+    "cast": [
+      "John Abraham",
+      "Nargis Fakhri",
+      "Raashii Khanna"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh"
+    ],
+    "intensity": 80,
+    "moodProfile": {
+      "dimag": 80,
+      "josh": 72
+    },
+    "synopsis": "An Indian intelligence officer is drawn into the Sri Lankan civil war and a chilling assassination conspiracy.",
+    "tags": [
+      "Espionage",
+      "Political Thriller",
+      "Gritty",
+      "Shoojit Sircar"
+    ]
+  },
+  {
+    "id": "aankhon-dekhi-2013",
+    "title": "Aankhon Dekhi",
+    "year": 2013,
+    "runtime": "1h 48m",
+    "runtimeMinutes": 108,
+    "imdbRating": 7.9,
+    "director": "Rajat Kapoor",
+    "cast": [
+      "Sanjay Mishra",
+      "Seema Pahwa",
+      "Rajat Kapoor"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "hasna",
+      "aansu"
+    ],
+    "intensity": 72,
+    "moodProfile": {
+      "sukoon": 72,
+      "hasna": 54,
+      "aansu": 48
+    },
+    "synopsis": "A 55-year-old Delhi man vows to believe only what he sees with his own eyes, upending his household.",
+    "tags": [
+      "Philosophical",
+      "Delhi",
+      "Sanjay Mishra",
+      "Indie Gem"
+    ]
+  },
+  {
+    "id": "haider-2014",
+    "title": "Haider",
+    "year": 2014,
+    "runtime": "2h 40m",
+    "runtimeMinutes": 160,
+    "imdbRating": 8,
+    "director": "Vishal Bhardwaj",
+    "cast": [
+      "Shahid Kapoor",
+      "Tabu",
+      "Kay Kay Menon",
+      "Irrfan Khan"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "dimag"
+    ],
+    "intensity": 88,
+    "moodProfile": {
+      "aansu": 88,
+      "dimag": 84
+    },
+    "synopsis": "Hamlet set in 1995 Kashmir: a young poet returns home to uncover his father's disappearance and his mother's betrayal.",
+    "tags": [
+      "Shakespeare",
+      "Kashmir",
+      "Powerhouse Acting",
+      "Masterpiece"
+    ]
+  },
+  {
+    "id": "pk-2014",
+    "title": "PK",
+    "year": 2014,
+    "runtime": "2h 33m",
+    "runtimeMinutes": 153,
+    "imdbRating": 8.1,
+    "director": "Rajkumar Hirani",
+    "cast": [
+      "Aamir Khan",
+      "Anushka Sharma",
+      "Sushant Singh Rajput",
+      "Saurabh Shukla"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon",
+      "aashiqui"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "hasna": 76,
+      "sukoon": 70,
+      "aashiqui": 46
+    },
+    "synopsis": "An innocent alien stranded on Earth questions blind faith and human contradictions while searching for his remote.",
+    "tags": [
+      "Social Satire",
+      "Aamir Khan",
+      "Crowd Pleaser",
+      "Thought-Provoking"
+    ]
+  },
+  {
+    "id": "baby-2015",
+    "title": "Baby",
+    "year": 2015,
+    "runtime": "2h 39m",
+    "runtimeMinutes": 159,
+    "imdbRating": 7.9,
+    "director": "Neeraj Pandey",
+    "cast": [
+      "Akshay Kumar",
+      "Kay Kay Menon",
+      "Rana Daggubati",
+      "Taapsee Pannu"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "dimag"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "josh": 84,
+      "dimag": 82
+    },
+    "synopsis": "An elite covert counter-intelligence unit races across borders to thwart a deadly terror plot.",
+    "tags": [
+      "Espionage",
+      "Tactical Action",
+      "Tightly Paced",
+      "Kay Kay Menon"
+    ]
+  },
+  {
+    "id": "dum-laga-ke-haisha-2015",
+    "title": "Dum Laga Ke Haisha",
+    "year": 2015,
+    "runtime": "1h 50m",
+    "runtimeMinutes": 110,
+    "imdbRating": 7.5,
+    "director": "Sharat Katariya",
+    "cast": [
+      "Ayushmann Khurrana",
+      "Bhumi Pednekar",
+      "Sanjay Mishra"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aashiqui",
+      "hasna"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "sukoon": 76,
+      "aashiqui": 60,
+      "hasna": 56
+    },
+    "synopsis": "A reluctant 90s Haridwar groom learns to respect and love his spirited, plus-size wife during a local race.",
+    "tags": [
+      "90s Vibe",
+      "Haridwar",
+      "Heartwarming",
+      "Feel-Good"
+    ]
+  },
+  {
+    "id": "tanu-weds-manu-returns-2015",
+    "title": "Tanu Weds Manu Returns",
+    "year": 2015,
+    "runtime": "2h 8m",
+    "runtimeMinutes": 128,
+    "imdbRating": 7.6,
+    "director": "Aanand L. Rai",
+    "cast": [
+      "Kangana Ranaut",
+      "R. Madhavan",
+      "Jimmy Sheirgill",
+      "Deepak Dobriyal"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "aashiqui"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "hasna": 82,
+      "aashiqui": 60
+    },
+    "synopsis": "A rocky marriage sends Manu back to India, where he falls for Tanu's Haryanvi athlete lookalike.",
+    "tags": [
+      "Double Role",
+      "Sharp Wit",
+      "Deepak Dobriyal",
+      "2010s Comedy"
+    ]
+  },
+  {
+    "id": "bajirao-mastani-2015",
+    "title": "Bajirao Mastani",
+    "year": 2015,
+    "runtime": "2h 38m",
+    "runtimeMinutes": 158,
+    "imdbRating": 7.2,
+    "director": "Sanjay Leela Bhansali",
+    "cast": [
+      "Ranveer Singh",
+      "Deepika Padukone",
+      "Priyanka Chopra"
+    ],
+    "primaryMood": "aashiqui",
+    "moods": [
+      "aashiqui",
+      "josh",
+      "aansu"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "aashiqui": 82,
+      "josh": 78,
+      "aansu": 70
+    },
+    "synopsis": "Maratha Peshwa Bajirao's fierce love for warrior-princess Mastani clashes with his orthodox court.",
+    "tags": [
+      "Historical Epic",
+      "Bhansali",
+      "Great Soundtrack",
+      "Grandeur"
+    ]
+  },
+  {
+    "id": "aligarh-2015",
+    "title": "Aligarh",
+    "year": 2015,
+    "runtime": "1h 54m",
+    "runtimeMinutes": 114,
+    "imdbRating": 7.8,
+    "director": "Hansal Mehta",
+    "cast": [
+      "Manoj Bajpayee",
+      "Rajkummar Rao",
+      "Ashish Vidyarthi"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "sukoon"
+    ],
+    "intensity": 80,
+    "moodProfile": {
+      "aansu": 80,
+      "sukoon": 38
+    },
+    "synopsis": "Based on true events, a quiet university professor fights for dignity and privacy after his sexuality is exposed.",
+    "tags": [
+      "Manoj Bajpayee",
+      "Poignant",
+      "Realist",
+      "Indie Gem"
+    ]
+  },
+  {
+    "id": "neerja-2016",
+    "title": "Neerja",
+    "year": 2016,
+    "runtime": "2h 2m",
+    "runtimeMinutes": 122,
+    "imdbRating": 7.6,
+    "director": "Ram Madhvani",
+    "cast": [
+      "Sonam Kapoor",
+      "Shabana Azmi",
+      "Jim Sarbh"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aansu",
+      "dimag"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "josh": 84,
+      "aansu": 82,
+      "dimag": 76
+    },
+    "synopsis": "Flight purser Neerja Bhanot risks everything to save 359 passengers during the 1986 Pan Am 73 hijacking.",
+    "tags": [
+      "True Story",
+      "Courage",
+      "Emotional",
+      "Edge of Seat"
+    ]
+  },
+  {
+    "id": "pink-2016",
+    "title": "Pink",
+    "year": 2016,
+    "runtime": "2h 16m",
+    "runtimeMinutes": 136,
+    "imdbRating": 8.1,
+    "director": "Aniruddha Roy Chowdhury",
+    "cast": [
+      "Amitabh Bachchan",
+      "Taapsee Pannu",
+      "Kirti Kulhari",
+      "Andrea Tariang"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "dimag",
+      "aansu"
+    ],
+    "intensity": 80,
+    "moodProfile": {
+      "josh": 80,
+      "dimag": 74,
+      "aansu": 68
+    },
+    "synopsis": "Three young women fight a gripping courtroom battle against influential men after an assault in Delhi.",
+    "tags": [
+      "Courtroom Drama",
+      "No Means No",
+      "Amitabh Bachchan",
+      "Powerful"
+    ]
+  },
+  {
+    "id": "dear-zindagi-2016",
+    "title": "Dear Zindagi",
+    "year": 2016,
+    "runtime": "2h 31m",
+    "runtimeMinutes": 151,
+    "imdbRating": 7.4,
+    "director": "Gauri Shinde",
+    "cast": [
+      "Alia Bhatt",
+      "Shah Rukh Khan",
+      "Kunal Kapoor"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "safar",
+      "aansu"
+    ],
+    "intensity": 70,
+    "moodProfile": {
+      "sukoon": 70,
+      "safar": 62,
+      "aansu": 48
+    },
+    "synopsis": "A restless cinematographer finds clarity on love, family, and self-worth through unconventional therapy sessions.",
+    "tags": [
+      "Mental Health",
+      "Goa",
+      "Comfort Watch",
+      "Shah Rukh Khan"
+    ]
+  },
+  {
+    "id": "udta-punjab-2016",
+    "title": "Udta Punjab",
+    "year": 2016,
+    "runtime": "2h 28m",
+    "runtimeMinutes": 148,
+    "imdbRating": 7.7,
+    "director": "Abhishek Chaubey",
+    "cast": [
+      "Shahid Kapoor",
+      "Alia Bhatt",
+      "Kareena Kapoor",
+      "Diljit Dosanjh"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu",
+      "josh"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "dimag": 84,
+      "aansu": 76,
+      "josh": 74
+    },
+    "synopsis": "Four intersecting lives confront Punjab's devastating drug crisis in a raw, uncompromising drama.",
+    "tags": [
+      "Gritty",
+      "Alia Bhatt",
+      "Hard-Hitting",
+      "Ensemble"
+    ]
+  },
+  {
+    "id": "ms-dhoni-2016",
+    "title": "M.S. Dhoni: The Untold Story",
+    "year": 2016,
+    "runtime": "3h 4m",
+    "runtimeMinutes": 184,
+    "imdbRating": 7.9,
+    "director": "Neeraj Pandey",
+    "cast": [
+      "Sushant Singh Rajput",
+      "Kiara Advani",
+      "Disha Patani",
+      "Anupam Kher"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "sukoon",
+      "safar"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "josh": 78,
+      "sukoon": 68,
+      "safar": 60
+    },
+    "synopsis": "From a ticket collector in Kharagpur to India's World Cup-winning captain, the inspiring rise of Mahendra Singh Dhoni.",
+    "tags": [
+      "Cricket",
+      "Biopic",
+      "Sushant Singh Rajput",
+      "Inspiring"
+    ]
+  },
+  {
+    "id": "trapped-2016",
+    "title": "Trapped",
+    "year": 2016,
+    "runtime": "1h 45m",
+    "runtimeMinutes": 105,
+    "imdbRating": 7.5,
+    "director": "Vikramaditya Motwane",
+    "cast": [
+      "Rajkummar Rao",
+      "Geetanjali Thapa"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh"
+    ],
+    "intensity": 86,
+    "moodProfile": {
+      "dimag": 86,
+      "josh": 72
+    },
+    "synopsis": "A man accidentally locks himself inside a deserted high-rise apartment in Mumbai with no food, water, or phone.",
+    "tags": [
+      "Survival Thriller",
+      "Rajkummar Rao",
+      "Claustrophobic",
+      "105 Minutes"
+    ]
+  },
+  {
+    "id": "newton-2017",
+    "title": "Newton",
+    "year": 2017,
+    "runtime": "1h 46m",
+    "runtimeMinutes": 106,
+    "imdbRating": 7.7,
+    "director": "Amit V. Masurkar",
+    "cast": [
+      "Rajkummar Rao",
+      "Pankaj Tripathi",
+      "Anjali Patil",
+      "Raghubir Yadav"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon",
+      "dimag"
+    ],
+    "intensity": 60,
+    "moodProfile": {
+      "hasna": 60,
+      "sukoon": 52,
+      "dimag": 54
+    },
+    "synopsis": "An idealistic clerk is sent to conduct elections in a conflict-ridden Chhattisgarh jungle against cynical odds.",
+    "tags": [
+      "Dark Satire",
+      "Pankaj Tripathi",
+      "Oscar Entry",
+      "Smart"
+    ]
+  },
+  {
+    "id": "bareilly-ki-barfi-2017",
+    "title": "Bareilly Ki Barfi",
+    "year": 2017,
+    "runtime": "1h 56m",
+    "runtimeMinutes": 116,
+    "imdbRating": 7.5,
+    "director": "Ashwiny Iyer Tiwari",
+    "cast": [
+      "Kriti Sanon",
+      "Ayushmann Khurrana",
+      "Rajkummar Rao",
+      "Pankaj Tripathi"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "aashiqui",
+      "sukoon"
+    ],
+    "intensity": 72,
+    "moodProfile": {
+      "hasna": 72,
+      "aashiqui": 64,
+      "sukoon": 68
+    },
+    "synopsis": "A free-spirited small-town girl falls for an author, triggering a sweet, hilarious triangle of mistaken authorship.",
+    "tags": [
+      "Small Town",
+      "Rajkummar Rao",
+      "Feel-Good",
+      "Rom-Com"
+    ]
+  },
+  {
+    "id": "hindi-medium-2017",
+    "title": "Hindi Medium",
+    "year": 2017,
+    "runtime": "2h 12m",
+    "runtimeMinutes": 132,
+    "imdbRating": 7.8,
+    "director": "Saket Chaudhary",
+    "cast": [
+      "Irrfan Khan",
+      "Saba Qamar",
+      "Deepak Dobriyal"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon"
+    ],
+    "intensity": 72,
+    "moodProfile": {
+      "hasna": 72,
+      "sukoon": 68
+    },
+    "synopsis": "A wealthy Chandni Chowk couple goes to absurd lengths to get their daughter admitted into an elite Delhi school.",
+    "tags": [
+      "Satire",
+      "Irrfan Khan",
+      "Delhi",
+      "Family Comedy"
+    ]
+  },
+  {
+    "id": "secret-superstar-2017",
+    "title": "Secret Superstar",
+    "year": 2017,
+    "runtime": "2h 30m",
+    "runtimeMinutes": 150,
+    "imdbRating": 7.8,
+    "director": "Advait Chandan",
+    "cast": [
+      "Zaira Wasim",
+      "Meher Vij",
+      "Aamir Khan"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aansu",
+      "josh"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "sukoon": 78,
+      "aansu": 74,
+      "josh": 64
+    },
+    "synopsis": "A teenage girl in Baroda uploads her songs anonymously in a burqa while standing up for her mother.",
+    "tags": [
+      "Inspiring",
+      "Mother-Daughter",
+      "Music",
+      "Heartwarming"
+    ]
+  },
+  {
+    "id": "mukkabaaz-2017",
+    "title": "Mukkabaaz",
+    "year": 2017,
+    "runtime": "2h 34m",
+    "runtimeMinutes": 154,
+    "imdbRating": 8,
+    "director": "Anurag Kashyap",
+    "cast": [
+      "Vineet Kumar Singh",
+      "Zoya Hussain",
+      "Jimmy Sheirgill",
+      "Ravi Kishan"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aashiqui",
+      "aansu"
+    ],
+    "intensity": 86,
+    "moodProfile": {
+      "josh": 86,
+      "aashiqui": 54,
+      "aansu": 68
+    },
+    "synopsis": "A lower-caste boxer in Uttar Pradesh battles corrupt sports politics to win both the ring and his love.",
+    "tags": [
+      "Boxing",
+      "Underdog",
+      "Gritty",
+      "Anurag Kashyap"
+    ]
+  },
+  {
+    "id": "raazi-2018",
+    "title": "Raazi",
+    "year": 2018,
+    "runtime": "2h 18m",
+    "runtimeMinutes": 138,
+    "imdbRating": 7.7,
+    "director": "Meghna Gulzar",
+    "cast": [
+      "Alia Bhatt",
+      "Vicky Kaushal",
+      "Jaideep Ahlawat"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu",
+      "josh"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "dimag": 82,
+      "aansu": 74,
+      "josh": 70
+    },
+    "synopsis": "An ordinary Kashmiri girl is trained as an Indian spy and married into a Pakistani military family in 1971.",
+    "tags": [
+      "Espionage",
+      "True Story",
+      "Alia Bhatt",
+      "Tense"
+    ]
+  },
+  {
+    "id": "badhaai-ho-2018",
+    "title": "Badhaai Ho",
+    "year": 2018,
+    "runtime": "2h 4m",
+    "runtimeMinutes": 124,
+    "imdbRating": 7.9,
+    "director": "Amit Ravindernath Sharma",
+    "cast": [
+      "Ayushmann Khurrana",
+      "Neena Gupta",
+      "Gajraj Rao",
+      "Sanya Malhotra"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "hasna": 76,
+      "sukoon": 78
+    },
+    "synopsis": "A twenty-something Delhi man is mortified when his middle-aged parents unexpectedly announce they are pregnant.",
+    "tags": [
+      "Family Comedy",
+      "Neena Gupta",
+      "Feel-Good",
+      "Delhi"
+    ]
+  },
+  {
+    "id": "gully-boy-2019",
+    "title": "Gully Boy",
+    "year": 2019,
+    "runtime": "2h 34m",
+    "runtimeMinutes": 154,
+    "imdbRating": 7.9,
+    "director": "Zoya Akhtar",
+    "cast": [
+      "Ranveer Singh",
+      "Alia Bhatt",
+      "Siddhant Chaturvedi",
+      "Vijay Varma"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "safar",
+      "sukoon"
+    ],
+    "intensity": 82,
+    "moodProfile": {
+      "josh": 82,
+      "safar": 68,
+      "sukoon": 58
+    },
+    "synopsis": "Inspired by Mumbai street rappers, a Dharavi college student finds his voice and refuses to stay in his lane.",
+    "tags": [
+      "Hip-Hop",
+      "Mumbai",
+      "Apna Time Aayega",
+      "Inspiring"
+    ]
+  },
+  {
+    "id": "chhichhore-2019",
+    "title": "Chhichhore",
+    "year": 2019,
+    "runtime": "2h 23m",
+    "runtimeMinutes": 143,
+    "imdbRating": 8.3,
+    "director": "Nitesh Tiwari",
+    "cast": [
+      "Sushant Singh Rajput",
+      "Shraddha Kapoor",
+      "Varun Sharma"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "hasna",
+      "aansu"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "sukoon": 78,
+      "hasna": 72,
+      "aansu": 68
+    },
+    "synopsis": "A group of middle-aged college friends reunites at a hospital to remind a teenager that losing isn't the end.",
+    "tags": [
+      "College Nostalgia",
+      "Friendship",
+      "Heartwarming",
+      "Comedy"
+    ]
+  },
+  {
+    "id": "article-15-2019",
+    "title": "Article 15",
+    "year": 2019,
+    "runtime": "2h 10m",
+    "runtimeMinutes": 130,
+    "imdbRating": 8.1,
+    "director": "Anubhav Sinha",
+    "cast": [
+      "Ayushmann Khurrana",
+      "Sayani Gupta",
+      "Kumud Mishra",
+      "Manoj Pahwa"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh",
+      "aansu"
+    ],
+    "intensity": 80,
+    "moodProfile": {
+      "dimag": 80,
+      "josh": 72,
+      "aansu": 66
+    },
+    "synopsis": "A city-bred IPS officer confronts brutal caste hierarchies while investigating the disappearance of three girls in rural UP.",
+    "tags": [
+      "Crime Drama",
+      "Social Justice",
+      "Gritty",
+      "Smart"
+    ]
+  },
+  {
+    "id": "super-30-2019",
+    "title": "Super 30",
+    "year": 2019,
+    "runtime": "2h 34m",
+    "runtimeMinutes": 154,
+    "imdbRating": 7.9,
+    "director": "Vikas Bahl",
+    "cast": [
+      "Hrithik Roshan",
+      "Mrunal Thakur",
+      "Pankaj Tripathi"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "sukoon",
+      "aansu"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "josh": 76,
+      "sukoon": 74,
+      "aansu": 62
+    },
+    "synopsis": "Mathematician Anand Kumar gives up lucrative coaching to train 30 underprivileged students for the IIT entrance.",
+    "tags": [
+      "Biopic",
+      "Education",
+      "Inspiring",
+      "Underdog"
+    ]
+  },
+  {
+    "id": "section-375-2019",
+    "title": "Section 375",
+    "year": 2019,
+    "runtime": "2h 4m",
+    "runtimeMinutes": 124,
+    "imdbRating": 8.1,
+    "director": "Ajay Bahl",
+    "cast": [
+      "Akshaye Khanna",
+      "Richa Chadha",
+      "Meera Chopra",
+      "Rahul Bhat"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "dimag": 78,
+      "josh": 60
+    },
+    "synopsis": "Two razor-sharp lawyers clash over law versus truth in a high-profile sexual assault trial.",
+    "tags": [
+      "Courtroom Thriller",
+      "Akshaye Khanna",
+      "Richa Chadha",
+      "Sharp"
+    ]
+  },
+  {
+    "id": "sonchiriya-2019",
+    "title": "Sonchiriya",
+    "year": 2019,
+    "runtime": "2h 23m",
+    "runtimeMinutes": 143,
+    "imdbRating": 7.9,
+    "director": "Abhishek Chaubey",
+    "cast": [
+      "Sushant Singh Rajput",
+      "Bhumi Pednekar",
+      "Manoj Bajpayee",
+      "Ranvir Shorey"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu",
+      "josh"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "dimag": 76,
+      "aansu": 74,
+      "josh": 68
+    },
+    "synopsis": "A band of haunted Chambal dacoits seeks redemption while protecting a young girl on the run in 1975.",
+    "tags": [
+      "Chambal",
+      "Dacoit Western",
+      "Underrated",
+      "Atmospheric"
+    ]
+  },
+  {
+    "id": "photograph-2019",
+    "title": "Photograph",
+    "year": 2019,
+    "runtime": "1h 50m",
+    "runtimeMinutes": 110,
+    "imdbRating": 7,
+    "director": "Ritesh Batra",
+    "cast": [
+      "Nawazuddin Siddiqui",
+      "Sanya Malhotra",
+      "Farrukh Jaffar"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aashiqui"
+    ],
+    "intensity": 32,
+    "moodProfile": {
+      "sukoon": 32,
+      "aashiqui": 38
+    },
+    "synopsis": "A struggling Mumbai street photographer convinces a shy student to pose as his fiancée for his grandmother.",
+    "tags": [
+      "Slow Burn",
+      "Mumbai",
+      "Poetic",
+      "Low-Key"
+    ]
+  },
+  {
+    "id": "ludo-2020",
+    "title": "Ludo",
+    "year": 2020,
+    "runtime": "2h 29m",
+    "runtimeMinutes": 149,
+    "imdbRating": 7.6,
+    "director": "Anurag Basu",
+    "cast": [
+      "Pankaj Tripathi",
+      "Abhishek Bachchan",
+      "Rajkummar Rao",
+      "Aditya Roy Kapur"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "dimag",
+      "sukoon"
+    ],
+    "intensity": 72,
+    "moodProfile": {
+      "hasna": 72,
+      "dimag": 68,
+      "sukoon": 52
+    },
+    "synopsis": "Four wildly different stories collide through a ruthless gangster's ledger in a colorful dark-comedy anthology.",
+    "tags": [
+      "Anthology",
+      "Dark Comedy",
+      "Pankaj Tripathi",
+      "Quirky"
+    ]
+  },
+  {
+    "id": "raat-akeli-hai-2020",
+    "title": "Raat Akeli Hai",
+    "year": 2020,
+    "runtime": "2h 29m",
+    "runtimeMinutes": 149,
+    "imdbRating": 7.2,
+    "director": "Honey Trehan",
+    "cast": [
+      "Nawazuddin Siddiqui",
+      "Radhika Apte",
+      "Shweta Tripathi",
+      "Tigmanshu Dhulia"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "aansu"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "dimag": 74,
+      "aansu": 48
+    },
+    "synopsis": "A stubborn small-town inspector investigates a wealthy patriarch's wedding-night murder amid a web of family secrets.",
+    "tags": [
+      "Whodunit",
+      "Nawazuddin",
+      "Atmospheric",
+      "Mystery"
+    ]
+  },
+  {
+    "id": "thappad-2020",
+    "title": "Thappad",
+    "year": 2020,
+    "runtime": "2h 22m",
+    "runtimeMinutes": 142,
+    "imdbRating": 7,
+    "director": "Anubhav Sinha",
+    "cast": [
+      "Taapsee Pannu",
+      "Pavail Gulati",
+      "Kumud Mishra",
+      "Ratna Pathak Shah"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "sukoon"
+    ],
+    "intensity": 68,
+    "moodProfile": {
+      "aansu": 68,
+      "sukoon": 42
+    },
+    "synopsis": "A single slap at a house party forces a devoted homemaker to question everything she accepted in her marriage.",
+    "tags": [
+      "Self-Respect",
+      "Taapsee Pannu",
+      "Realist",
+      "Thought-Provoking"
+    ]
+  },
+  {
+    "id": "shershaah-2021",
+    "title": "Shershaah",
+    "year": 2021,
+    "runtime": "2h 15m",
+    "runtimeMinutes": 135,
+    "imdbRating": 8.3,
+    "director": "Vishnuvardhan",
+    "cast": [
+      "Sidharth Malhotra",
+      "Kiara Advani",
+      "Shiv Panditt"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aashiqui",
+      "aansu"
+    ],
+    "intensity": 88,
+    "moodProfile": {
+      "josh": 88,
+      "aashiqui": 70,
+      "aansu": 84
+    },
+    "synopsis": "The inspiring true story of Kargil war hero Captain Vikram Batra—his fearless leadership and enduring love.",
+    "tags": [
+      "Kargil",
+      "Biopic",
+      "Patriotic",
+      "Emotional"
+    ]
+  },
+  {
+    "id": "mimi-2021",
+    "title": "Mimi",
+    "year": 2021,
+    "runtime": "2h 12m",
+    "runtimeMinutes": 132,
+    "imdbRating": 7.8,
+    "director": "Laxman Utekar",
+    "cast": [
+      "Kriti Sanon",
+      "Pankaj Tripathi",
+      "Sai Tamhankar",
+      "Supriya Pathak"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "hasna",
+      "aansu"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "sukoon": 74,
+      "hasna": 68,
+      "aansu": 70
+    },
+    "synopsis": "An aspiring actress in Rajasthan agrees to be a surrogate for a foreign couple, only for plans to turn upside down.",
+    "tags": [
+      "Motherhood",
+      "Heartwarming",
+      "Kriti Sanon",
+      "Comedy-Drama"
+    ]
+  },
+  {
+    "id": "monica-o-my-darling-2022",
+    "title": "Monica, O My Darling",
+    "year": 2022,
+    "runtime": "2h 9m",
+    "runtimeMinutes": 129,
+    "imdbRating": 7.4,
+    "director": "Vasan Bala",
+    "cast": [
+      "Rajkummar Rao",
+      "Huma Qureshi",
+      "Radhika Apte",
+      "Sikandar Kher"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "hasna"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "dimag": 78,
+      "hasna": 72
+    },
+    "synopsis": "A slick robotics engineer's affair turns into a blackmail-and-murder spiral in this retro-styled neo-noir.",
+    "tags": [
+      "Neo-Noir",
+      "Dark Comedy",
+      "Great Soundtrack",
+      "Vasan Bala"
+    ]
+  },
+  {
+    "id": "qala-2022",
+    "title": "Qala",
+    "year": 2022,
+    "runtime": "1h 59m",
+    "runtimeMinutes": 119,
+    "imdbRating": 7.2,
+    "director": "Anvita Dutt",
+    "cast": [
+      "Triptii Dimri",
+      "Swastika Mukherjee",
+      "Babil Khan"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "dimag"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "aansu": 78,
+      "dimag": 60
+    },
+    "synopsis": "In 1940s Kolkata, a celebrated playback singer is haunted by her mother's disapproval and a rival's memory.",
+    "tags": [
+      "Visual Poetry",
+      "1940s",
+      "Great Soundtrack",
+      "Psychological"
+    ]
+  },
+  {
+    "id": "drishyam-2-2022",
+    "title": "Drishyam 2",
+    "year": 2022,
+    "runtime": "2h 20m",
+    "runtimeMinutes": 140,
+    "imdbRating": 8.2,
+    "director": "Abhishek Pathak",
+    "cast": [
+      "Ajay Devgn",
+      "Akshaye Khanna",
+      "Tabu",
+      "Shriya Saran"
+    ],
+    "primaryMood": "dimag",
+    "moods": [
+      "dimag",
+      "josh"
+    ],
+    "intensity": 86,
+    "moodProfile": {
+      "dimag": 86,
+      "josh": 70
+    },
+    "synopsis": "Seven years after covering up a crime, Vijay Salgaonkar faces a razor-sharp IG determined to crack his alibi.",
+    "tags": [
+      "Sequel",
+      "Twist Ending",
+      "Akshaye Khanna",
+      "Cat and Mouse"
+    ]
+  },
+  {
+    "id": "three-of-us-2022",
+    "title": "Three of Us",
+    "year": 2022,
+    "runtime": "1h 40m",
+    "runtimeMinutes": 100,
+    "imdbRating": 7.5,
+    "director": "Avinash Arun",
+    "cast": [
+      "Shefali Shah",
+      "Jaideep Ahlawat",
+      "Swanand Kirkire"
+    ],
+    "primaryMood": "sukoon",
+    "moods": [
+      "sukoon",
+      "aansu",
+      "safar"
+    ],
+    "intensity": 26,
+    "moodProfile": {
+      "sukoon": 26,
+      "aansu": 48,
+      "safar": 44
+    },
+    "synopsis": "A woman with early-onset dementia revisits her Konkan childhood town with her husband and first love.",
+    "tags": [
+      "Slow Burn",
+      "Shefali Shah",
+      "Konkan",
+      "Poetic"
+    ]
+  },
+  {
+    "id": "omg-2-2023",
+    "title": "OMG 2",
+    "year": 2023,
+    "runtime": "2h 36m",
+    "runtimeMinutes": 156,
+    "imdbRating": 7.5,
+    "director": "Amit Rai",
+    "cast": [
+      "Pankaj Tripathi",
+      "Akshay Kumar",
+      "Yami Gautam"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "sukoon"
+    ],
+    "intensity": 70,
+    "moodProfile": {
+      "hasna": 70,
+      "sukoon": 68
+    },
+    "synopsis": "A devout father fights a landmark courtroom battle for sex education in schools after his son is expelled.",
+    "tags": [
+      "Courtroom",
+      "Pankaj Tripathi",
+      "Social Satire",
+      "Progressive"
+    ]
+  },
+  {
+    "id": "sam-bahadur-2023",
+    "title": "Sam Bahadur",
+    "year": 2023,
+    "runtime": "2h 30m",
+    "runtimeMinutes": 150,
+    "imdbRating": 7.7,
+    "director": "Meghna Gulzar",
+    "cast": [
+      "Vicky Kaushal",
+      "Fatima Sana Shaikh",
+      "Sanya Malhotra"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "sukoon"
+    ],
+    "intensity": 76,
+    "moodProfile": {
+      "josh": 76,
+      "sukoon": 58
+    },
+    "synopsis": "The charismatic life and military brilliance of India's first Field Marshal, Sam Manekshaw.",
+    "tags": [
+      "Biopic",
+      "Vicky Kaushal",
+      "Military",
+      "Witty"
+    ]
+  },
+  {
+    "id": "kill-2023",
+    "title": "Kill",
+    "year": 2023,
+    "runtime": "1h 45m",
+    "runtimeMinutes": 105,
+    "imdbRating": 7.6,
+    "director": "Nikhil Nagesh Bhat",
+    "cast": [
+      "Lakshya",
+      "Raghav Juyal",
+      "Tanya Maniktala"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "dimag"
+    ],
+    "intensity": 96,
+    "moodProfile": {
+      "josh": 96,
+      "dimag": 72
+    },
+    "synopsis": "An NSG commando wages a relentless, close-quarters war against ruthless bandits aboard a night train to New Delhi.",
+    "tags": [
+      "Pure Action",
+      "Adrenaline",
+      "Train",
+      "Unrelenting"
+    ]
+  },
+  {
+    "id": "amar-singh-chamkila-2024",
+    "title": "Amar Singh Chamkila",
+    "year": 2024,
+    "runtime": "2h 25m",
+    "runtimeMinutes": 145,
+    "imdbRating": 7.9,
+    "director": "Imtiaz Ali",
+    "cast": [
+      "Diljit Dosanjh",
+      "Parineeti Chopra",
+      "Anjum Batra"
+    ],
+    "primaryMood": "aansu",
+    "moods": [
+      "aansu",
+      "josh",
+      "safar"
+    ],
+    "intensity": 74,
+    "moodProfile": {
+      "aansu": 74,
+      "josh": 70,
+      "safar": 56
+    },
+    "synopsis": "The rise and tragic silencing of Punjab's highest-selling folk singer, told with electrifying live music.",
+    "tags": [
+      "Biopic",
+      "A.R. Rahman",
+      "Diljit Dosanjh",
+      "Musical"
+    ]
+  },
+  {
+    "id": "maidaan-2024",
+    "title": "Maidaan",
+    "year": 2024,
+    "runtime": "3h 1m",
+    "runtimeMinutes": 181,
+    "imdbRating": 7.9,
+    "director": "Amit Ravindernath Sharma",
+    "cast": [
+      "Ajay Devgn",
+      "Priyamani",
+      "Gajraj Rao"
+    ],
+    "primaryMood": "josh",
+    "moods": [
+      "josh",
+      "aansu",
+      "sukoon"
+    ],
+    "intensity": 84,
+    "moodProfile": {
+      "josh": 84,
+      "aansu": 72,
+      "sukoon": 64
+    },
+    "synopsis": "Coach Syed Abdul Rahim builds India's golden-era football team from scratch against bureaucratic sabotage.",
+    "tags": [
+      "Sports Drama",
+      "Football",
+      "Inspiring",
+      "True Story"
+    ]
+  },
+  {
+    "id": "madgaon-express-2024",
+    "title": "Madgaon Express",
+    "year": 2024,
+    "runtime": "2h 23m",
+    "runtimeMinutes": 143,
+    "imdbRating": 7.3,
+    "director": "Kunal Kemmu",
+    "cast": [
+      "Divyenndu",
+      "Pratik Gandhi",
+      "Avinash Tiwary",
+      "Nora Fatehi"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "safar"
+    ],
+    "intensity": 86,
+    "moodProfile": {
+      "hasna": 86,
+      "safar": 68
+    },
+    "synopsis": "Three childhood friends finally take their dream Goa trip, only to land in a hilarious cocaine-and-mobster mess.",
+    "tags": [
+      "Goa",
+      "Buddy Comedy",
+      "2020s",
+      "Laugh Riot"
+    ]
+  }
+]

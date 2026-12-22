@@ -1,0 +1,10 @@
+{
+  "name": "bollywood-mood-meter",
+  "version": "1.0.0",
+  "description": "Cinematic Hindi movie recommender based on mood, intensity, and quality preferences.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "test": "node tests/verify.mjs"
+  }
+}
