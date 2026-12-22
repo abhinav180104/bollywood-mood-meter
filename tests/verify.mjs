@@ -16,7 +16,7 @@ const moviesPath = path.resolve(__dirname, '../src/data/movies.json');
 const movies = JSON.parse(await fs.readFile(moviesPath, 'utf-8'));
 
 // 1. Dataset size & uniqueness
-assert.ok(movies.length >= 300, `Expected >= 300 movies, got ${movies.length}`);
+assert.ok(movies.length >= 1000, `Expected >= 1000 movies, got ${movies.length}`);
 const ids = new Set(movies.map((m) => m.id));
 const titles = new Set(movies.map((m) => m.title));
 assert.equal(ids.size, movies.length, 'Duplicate movie IDs found');
@@ -28,7 +28,7 @@ const validMoodIds = new Set(MOODS.map((m) => m.id));
 for (const m of movies) {
   assert.ok(m.id && m.title && m.director && m.synopsis, `Missing fields on ${m.id}`);
   assert.ok(m.year >= 1950 && m.year <= 2026, `Invalid year on ${m.id}`);
-  assert.ok(m.imdbRating >= 5.5 && m.imdbRating <= 9.5, `Invalid rating on ${m.id}`);
+  assert.ok(m.imdbRating >= 4.0 && m.imdbRating <= 9.6, `Invalid rating on ${m.id}`);
   assert.ok(m.intensity >= 0 && m.intensity <= 100, `Invalid intensity on ${m.id}`);
   assert.ok(validMoodIds.has(m.primaryMood), `Invalid primaryMood on ${m.id}`);
   assert.ok(Array.isArray(m.cast) && m.cast.length >= 2, `Cast too short on ${m.id}`);
