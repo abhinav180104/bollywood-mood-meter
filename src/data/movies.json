@@ -583,7 +583,7 @@
       "josh",
       "safar"
     ],
-    "intensity": 86,
+    "intensity": 72,
     "synopsis": "An aimless young man joins the Indian Army on a whim and discovers his true calling on the icy peaks of Kargil. Its steady, coming-of-age arc delivers balanced, deeply satisfying inspiration.",
     "tags": [
       "Coming of Age",
@@ -592,8 +592,8 @@
       "Great Soundtrack"
     ],
     "moodProfile": {
-      "josh": 86,
-      "safar": 58
+      "josh": 72,
+      "safar": 64
     }
   },
   {
@@ -1324,9 +1324,10 @@
     "moods": [
       "hasna",
       "safar",
-      "sukoon"
+      "sukoon",
+      "josh"
     ],
-    "intensity": 95,
+    "intensity": 76,
     "synopsis": "Three childhood friends embark on a bachelor road trip across Spain, confronting their deepest fears along the way. Sun-drenched, poetic, and liberating—the ultimate balanced wanderlust film.",
     "tags": [
       "Road Trip",
@@ -1336,8 +1337,9 @@
     ],
     "moodProfile": {
       "hasna": 62,
-      "safar": 95,
-      "sukoon": 82
+      "safar": 76,
+      "sukoon": 82,
+      "josh": 62
     }
   },
   {
@@ -1357,9 +1359,10 @@
     "primaryMood": "safar",
     "moods": [
       "aashiqui",
-      "safar"
+      "safar",
+      "purane-din"
     ],
-    "intensity": 84,
+    "intensity": 62,
     "synopsis": "Three inseparable Mumbai friends navigate love, ego, and adulthood from Goa's forts to Sydney's harbors. Fresh, witty, and timelessly cool.",
     "tags": [
       "Friendship",
@@ -1369,7 +1372,8 @@
     ],
     "moodProfile": {
       "aashiqui": 72,
-      "safar": 84
+      "safar": 62,
+      "purane-din": 66
     }
   },
   {
@@ -1888,12 +1892,14 @@
     "primaryMood": "purane-din",
     "moods": [
       "aashiqui",
-      "purane-din"
+      "purane-din",
+      "safar"
     ],
-    "intensity": 86,
+    "intensity": 84,
     "moodProfile": {
       "aashiqui": 72,
-      "purane-din": 86
+      "purane-din": 84,
+      "safar": 74
     },
     "synopsis": "A charismatic tourist guide transforms a dancer's life before embarking on an unexpected spiritual journey of his own.",
     "tags": [
@@ -3750,12 +3756,14 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "josh"
+      "josh",
+      "sukoon"
     ],
-    "intensity": 82,
+    "intensity": 80,
     "moodProfile": {
-      "dimag": 82,
-      "josh": 70
+      "dimag": 80,
+      "josh": 70,
+      "sukoon": 52
     },
     "synopsis": "A clever gang poses as CBI officers to pull off brazen daylight raids on corrupt politicians and businessmen in the 1980s.",
     "tags": [
@@ -5670,11 +5678,15 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag"
+      "dimag",
+      "safar",
+      "sukoon"
     ],
     "intensity": 84,
     "moodProfile": {
-      "dimag": 84
+      "dimag": 84,
+      "safar": 56,
+      "sukoon": 54
     },
     "synopsis": "A suave gem expert is mistaken for an international jewel thief in a twisty, stylish Hitchcockian caper.",
     "tags": [
@@ -8085,12 +8097,14 @@
     "primaryMood": "josh",
     "moods": [
       "josh",
-      "sukoon"
+      "sukoon",
+      "safar"
     ],
-    "intensity": 82,
+    "intensity": 70,
     "moodProfile": {
-      "josh": 82,
-      "sukoon": 70
+      "josh": 70,
+      "sukoon": 70,
+      "safar": 68
     },
     "synopsis": "Four estranged members of a once-promising Mumbai rock band reunite a decade later to reclaim their music.",
     "tags": [
@@ -9079,12 +9093,14 @@
     "primaryMood": "dimag",
     "moods": [
       "dimag",
-      "josh"
+      "josh",
+      "safar"
     ],
     "intensity": 86,
     "moodProfile": {
       "dimag": 86,
-      "josh": 78
+      "josh": 78,
+      "safar": 62
     },
     "synopsis": "A couple's highway getaway turns into a relentless night of survival after witnessing an honor killing.",
     "tags": [
@@ -10384,11 +10400,13 @@
     ],
     "primaryMood": "dimag",
     "moods": [
-      "dimag"
+      "dimag",
+      "safar"
     ],
     "intensity": 80,
     "moodProfile": {
-      "dimag": 80
+      "dimag": 80,
+      "safar": 58
     },
     "synopsis": "A suspended Haryana cop and a corporate banker on the run hide in a quiet border town in Uttarakhand.",
     "tags": [
@@ -10448,10 +10466,10 @@
       "dimag",
       "sukoon"
     ],
-    "intensity": 62,
+    "intensity": 54,
     "moodProfile": {
-      "dimag": 62,
-      "sukoon": 48
+      "dimag": 54,
+      "sukoon": 44
     },
     "synopsis": "An understated forest officer navigates local politics and bureaucracy to safely capture a wandering tigress.",
     "tags": [
@@ -10572,12 +10590,14 @@
     "primaryMood": "josh",
     "moods": [
       "aansu",
-      "josh"
+      "josh",
+      "safar"
     ],
-    "intensity": 82,
+    "intensity": 78,
     "moodProfile": {
       "aansu": 62,
-      "josh": 82
+      "josh": 78,
+      "safar": 58
     },
     "synopsis": "A retired Nagpur sports teacher channels slum teenagers into a national-level slum-soccer team.",
     "tags": [
@@ -10699,12 +10719,14 @@
     "primaryMood": "hasna",
     "moods": [
       "hasna",
-      "sukoon"
+      "sukoon",
+      "dimag"
     ],
-    "intensity": 72,
+    "intensity": 68,
     "moodProfile": {
-      "hasna": 72,
-      "sukoon": 62
+      "hasna": 68,
+      "sukoon": 64,
+      "dimag": 56
     },
     "synopsis": "A sincere small-town inspector is forced to investigate the theft of two prized jackfruits from a politician's garden.",
     "tags": [
@@ -10823,12 +10845,14 @@
     "primaryMood": "dimag",
     "moods": [
       "aansu",
-      "dimag"
+      "dimag",
+      "safar"
     ],
     "intensity": 78,
     "moodProfile": {
       "aansu": 74,
-      "dimag": 78
+      "dimag": 78,
+      "safar": 66
     },
     "synopsis": "A displaced Jharkhand father flees across the country with his infant daughter to escape a vengeful politician.",
     "tags": [
@@ -11113,6 +11137,74 @@
       "Vicky Kaushal",
       "2025",
       "Peak Intensity"
+    ]
+  },
+  {
+    "id": "bombay-to-goa-1972",
+    "title": "Bombay to Goa",
+    "year": 1972,
+    "runtime": "2h 16m",
+    "runtimeMinutes": 136,
+    "imdbRating": 7,
+    "director": "S. Ramanathan",
+    "cast": [
+      "Amitabh Bachchan",
+      "Aruna Irani",
+      "Shatrughan Sinha",
+      "Mehmood"
+    ],
+    "primaryMood": "hasna",
+    "moods": [
+      "hasna",
+      "safar",
+      "purane-din"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "hasna": 78,
+      "safar": 72,
+      "purane-din": 74
+    },
+    "synopsis": "A runaway witness boards a bus from Bombay to Goa, turning a tense escape into a joyful, music-filled 70s road comedy.",
+    "tags": [
+      "Road Trip",
+      "70s Comedy",
+      "Great Soundtrack",
+      "Bus Journey"
+    ]
+  },
+  {
+    "id": "caravan-1971",
+    "title": "Caravan",
+    "year": 1971,
+    "runtime": "2h 39m",
+    "runtimeMinutes": 159,
+    "imdbRating": 7,
+    "director": "Nasir Hussain",
+    "cast": [
+      "Jeetendra",
+      "Asha Parekh",
+      "Aruna Irani",
+      "Helen"
+    ],
+    "primaryMood": "purane-din",
+    "moods": [
+      "purane-din",
+      "safar",
+      "dimag"
+    ],
+    "intensity": 78,
+    "moodProfile": {
+      "purane-din": 78,
+      "safar": 68,
+      "dimag": 64
+    },
+    "synopsis": "A young heiress on the run from her scheming husband joins a traveling gypsy caravan, blending 70s mystery with open-road adventure.",
+    "tags": [
+      "70s Classic",
+      "Road Trip",
+      "Great Soundtrack",
+      "Mystery"
     ]
   }
 ]

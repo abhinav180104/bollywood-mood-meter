@@ -105,7 +105,7 @@ function renderFilters() {
     minRating: state.minRating,
     era: state.era,
     matchCount: matches.length,
-    exactBlendCount,
+    matchTier: matches[0]?.matchTier || 'exact',
     selectedMoodCount: state.selectedMoodIds.length,
     onRatingChange: (rating) => {
       state.minRating = rating;

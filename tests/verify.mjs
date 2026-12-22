@@ -144,4 +144,35 @@ assert.ok(
 const jabWeMet = movies.find((m) => m.id === 'jab-we-met-2007');
 assert.ok(jabWeMet && !jabWeMet.moods.includes('safar'), 'Jab We Met must not be tagged under safar');
 
+// 7. Every 2-mood pair (28) and 3-mood triple (56) returns >= 1 match at IMDb >= 7.0
+for (let i = 0; i < MOODS.length; i += 1) {
+  for (let j = i + 1; j < MOODS.length; j += 1) {
+    const pairRes = filterAndRankMovies({
+      movies,
+      moodIntensities: { [MOODS[i].id]: 50, [MOODS[j].id]: 50 },
+      minRating: 7.0,
+      era: 'all'
+    });
+    assert.ok(pairRes.length >= 1, `2-mood pair ${MOODS[i].id} + ${MOODS[j].id} returned 0`);
+    assert.equal(pairRes[0].matchTier, 'exact', `Expected exact match for ${MOODS[i].id} + ${MOODS[j].id}`);
+
+    for (let k = j + 1; k < MOODS.length; k += 1) {
+      const tripleRes = filterAndRankMovies({
+        movies,
+        moodIntensities: { [MOODS[i].id]: 50, [MOODS[j].id]: 50, [MOODS[k].id]: 50 },
+        minRating: 7.0,
+        era: 'all'
+      });
+      assert.ok(
+        tripleRes.length >= 1,
+        `3-mood triple ${MOODS[i].id} + ${MOODS[j].id} + ${MOODS[k].id} returned 0`
+      );
+      assert.ok(
+        tripleRes.every((m) => m.overlapCount >= 2),
+        '3-mood triple must never return 1-of-3 unrelated films'
+      );
+    }
+  }
+}
+
 console.log(`All verification checks passed! (${movies.length} movies across ${MOODS.length} moods)`);

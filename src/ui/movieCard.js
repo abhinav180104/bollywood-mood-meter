@@ -70,7 +70,7 @@ export function renderMovieCard(
 
       <div class="dossier-body">
         <div class="dossier-top">
-          <span class="pick-slate">PICK ${pickNum} OF ${totalNum}${cycled ? ' &middot; CYCLED' : ''}</span>
+          <span class="pick-slate">PICK ${pickNum} OF ${totalNum}${movie.matchTier === 'closest-blend' ? ' &middot; 2 OF 3 MOODS' : ''}${cycled ? ' &middot; CYCLED' : ''}</span>
           <div class="dossier-scores">
             <span class="match-tag">${movie.matchScore}% Match</span>
             <span class="imdb-tag" aria-label="IMDb rating ${movie.imdbRating}">IMDb ${movie.imdbRating.toFixed(1)}</span>

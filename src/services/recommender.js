@@ -28,6 +28,51 @@ export function computeMatchScore(movie, activeMoods, avgIntensityDiff, overlapC
   return isExact ? clamped : Math.min(82, clamped);
 }
 
+function buildRankedEntry(movie, activeMoods, matchedMoods, moodIntensities, intensity, matchTier) {
+  let maxDiff = 0;
+  let totalDiff = 0;
+  for (const id of matchedMoods) {
+    const movieVal = movie.moodProfile?.[id] ?? movie.intensity;
+    const targetVal = moodIntensities?.[id] ?? intensity;
+    const diff = Math.abs(movieVal - targetVal);
+    if (diff > maxDiff) maxDiff = diff;
+    totalDiff += diff;
+  }
+
+  const avgIntensityDiff = totalDiff / matchedMoods.length;
+  const overlapCount = matchedMoods.length;
+
+  return {
+    ...movie,
+    matchedMoods,
+    overlapCount,
+    isExactBlend: overlapCount === activeMoods.length,
+    matchTier,
+    maxDiff,
+    avgIntensityDiff,
+    matchScore: computeMatchScore(movie, activeMoods, avgIntensityDiff, overlapCount)
+  };
+}
+
+function sortAndApplyWindow(entries, activeMoods, intensityTolerance) {
+  const withinWindow = entries.filter((m) => m.maxDiff <= intensityTolerance);
+  const pool = withinWindow.length > 0 ? withinWindow : entries;
+
+  return pool.sort((a, b) => {
+    if (a.overlapCount !== b.overlapCount) {
+      return b.overlapCount - a.overlapCount;
+    }
+    if (a.avgIntensityDiff !== b.avgIntensityDiff) {
+      return a.avgIntensityDiff - b.avgIntensityDiff;
+    }
+    const primaryA = activeMoods.includes(a.primaryMood) ? 1 : 0;
+    const primaryB = activeMoods.includes(b.primaryMood) ? 1 : 0;
+    if (primaryA !== primaryB) return primaryB - primaryA;
+
+    return b.imdbRating - a.imdbRating;
+  });
+}
+
 export function filterAndRankMovies({
   movies,
   moodId,
@@ -50,60 +95,68 @@ export function filterAndRankMovies({
 
   if (activeMoods.length === 0) return [];
 
-  const candidates = [];
+  const baseFiltered = movies.filter(
+    (movie) => movie.imdbRating >= minRating && (era === 'all' || getEra(movie.year) === era)
+  );
 
-  for (const movie of movies) {
-    if (movie.imdbRating < minRating) continue;
-    if (era !== 'all' && getEra(movie.year) !== era) continue;
-
+  // Tier 1: Exact match (all selected moods)
+  const exactEntries = [];
+  for (const movie of baseFiltered) {
     const matchedMoods = activeMoods.filter(
       (id) => movie.primaryMood === id || movie.moods.includes(id)
     );
-    if (matchedMoods.length === 0) continue;
-
-    const isExactBlend = matchedMoods.length === activeMoods.length;
-    if (!allowPartial && !isExactBlend) continue;
-
-    let maxDiff = 0;
-    let totalDiff = 0;
-    for (const id of matchedMoods) {
-      const movieVal = movie.moodProfile?.[id] ?? movie.intensity;
-      const targetVal = moodIntensities?.[id] ?? intensity;
-      const diff = Math.abs(movieVal - targetVal);
-      if (diff > maxDiff) maxDiff = diff;
-      totalDiff += diff;
+    if (matchedMoods.length === activeMoods.length) {
+      exactEntries.push(
+        buildRankedEntry(movie, activeMoods, matchedMoods, moodIntensities, intensity, 'exact')
+      );
     }
-
-    const avgIntensityDiff = totalDiff / matchedMoods.length;
-    const overlapCount = matchedMoods.length;
-
-    candidates.push({
-      ...movie,
-      matchedMoods,
-      overlapCount,
-      isExactBlend,
-      maxDiff,
-      avgIntensityDiff,
-      matchScore: computeMatchScore(movie, activeMoods, avgIntensityDiff, overlapCount)
-    });
+  }
+  if (exactEntries.length > 0) {
+    return sortAndApplyWindow(exactEntries, activeMoods, intensityTolerance);
   }
 
-  const withinWindow = candidates.filter((m) => m.maxDiff <= intensityTolerance);
-  const finalPool = withinWindow.length > 0 ? withinWindow : candidates;
-
-  return finalPool.sort((a, b) => {
-    if (a.overlapCount !== b.overlapCount) {
-      return b.overlapCount - a.overlapCount;
+  // Tier 2: Auto closest 2-of-3 blend for 3-mood selections
+  if (activeMoods.length === 3 && !allowPartial) {
+    const twoOfThree = [];
+    for (const movie of baseFiltered) {
+      const matchedMoods = activeMoods.filter(
+        (id) => movie.primaryMood === id || movie.moods.includes(id)
+      );
+      if (matchedMoods.length === 2) {
+        twoOfThree.push(
+          buildRankedEntry(
+            movie,
+            activeMoods,
+            matchedMoods,
+            moodIntensities,
+            intensity,
+            'closest-blend'
+          )
+        );
+      }
     }
-    if (a.avgIntensityDiff !== b.avgIntensityDiff) {
-      return a.avgIntensityDiff - b.avgIntensityDiff;
+    if (twoOfThree.length > 0) {
+      return sortAndApplyWindow(twoOfThree, activeMoods, intensityTolerance).slice(0, 12);
     }
-    const primaryA = activeMoods.includes(a.primaryMood) ? 1 : 0;
-    const primaryB = activeMoods.includes(b.primaryMood) ? 1 : 0;
-    if (primaryA !== primaryB) return primaryB - primaryA;
+  }
 
-    return b.imdbRating - a.imdbRating;
-  });
+  // Explicit partial opt-in
+  if (allowPartial) {
+    const partialEntries = [];
+    for (const movie of baseFiltered) {
+      const matchedMoods = activeMoods.filter(
+        (id) => movie.primaryMood === id || movie.moods.includes(id)
+      );
+      if (matchedMoods.length > 0) {
+        partialEntries.push(
+          buildRankedEntry(movie, activeMoods, matchedMoods, moodIntensities, intensity, 'partial')
+        );
+      }
+    }
+    return sortAndApplyWindow(partialEntries, activeMoods, intensityTolerance);
+  }
+
+  return [];
 }
 
 export function pickNextMovie({ rankedMovies, seenIds }) {

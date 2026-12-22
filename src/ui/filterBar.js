@@ -18,7 +18,7 @@ export function renderFilterBar(
     minRating,
     era,
     matchCount,
-    exactBlendCount = 0,
+    matchTier = 'exact',
     selectedMoodCount = 1,
     onRatingChange,
     onEraChange,
@@ -30,7 +30,9 @@ export function renderFilterBar(
     ? 'Select at least 1 vibe to match films'
     : matchCount === 0
       ? '0 exact matches for this mix'
-      : `<span class="match-count">${matchCount}</span> ${matchCount === 1 ? 'film' : 'films'} matching your mix`;
+      : matchTier === 'closest-blend'
+        ? `<span class="match-count">${matchCount}</span> closest blends &middot; 2 of 3 moods`
+        : `<span class="match-count">${matchCount}</span> ${matchCount === 1 ? 'film' : 'films'} matching your mix`;
 
   container.innerHTML = `
     <div class="filter-stack">
