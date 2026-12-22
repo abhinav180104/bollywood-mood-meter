@@ -1,8 +1,10 @@
 const RATING_OPTIONS = [
-  { label: '7.0+ IMDb', value: 7.0 },
+  { label: 'Any', value: 0 },
+  { label: '5.0+', value: 5.0 },
+  { label: '6.0+', value: 6.0 },
+  { label: '7.0+', value: 7.0 },
   { label: '7.5+', value: 7.5 },
-  { label: '8.0+', value: 8.0 },
-  { label: 'Any', value: 0 }
+  { label: '8.0+', value: 8.0 }
 ];
 
 const ERA_OPTIONS = [

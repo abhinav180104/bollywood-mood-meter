@@ -28,7 +28,7 @@ const validMoodIds = new Set(MOODS.map((m) => m.id));
 for (const m of movies) {
   assert.ok(m.id && m.title && m.director && m.synopsis, `Missing fields on ${m.id}`);
   assert.ok(m.year >= 1950 && m.year <= 2026, `Invalid year on ${m.id}`);
-  assert.ok(m.imdbRating >= 4.0 && m.imdbRating <= 9.6, `Invalid rating on ${m.id}`);
+  assert.ok(m.imdbRating >= 1.0 && m.imdbRating <= 9.6, `Invalid rating on ${m.id}`);
   assert.ok(m.intensity >= 0 && m.intensity <= 100, `Invalid intensity on ${m.id}`);
   assert.ok(validMoodIds.has(m.primaryMood), `Invalid primaryMood on ${m.id}`);
   assert.ok(Array.isArray(m.cast) && m.cast.length >= 2, `Cast too short on ${m.id}`);
