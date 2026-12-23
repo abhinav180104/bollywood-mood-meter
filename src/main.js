@@ -12,7 +12,7 @@ const state = {
   movies: [],
   selectedMoodIds: [],
   moodIntensities: {},
-  minRating: 7.0,
+  minRating: 6.0,
   era: 'all',
   allowPartial: false,
   seenIds: new Set(),
@@ -160,7 +160,7 @@ function recommendMovie(shouldScroll = true) {
       recommendMovie(false);
     },
     onLowerRating: () => {
-      state.minRating = 7.0;
+      state.minRating = state.minRating <= 6.0 ? 0 : 6.0;
       state.allowPartial = false;
       state.seenIds.clear();
       renderFilters();

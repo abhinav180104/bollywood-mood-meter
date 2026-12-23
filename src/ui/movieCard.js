@@ -29,7 +29,7 @@ export function renderMovieCard(
         <div class="dossier-actions">
           ${selectedMoods.length > 1 ? `<button type="button" class="primary-cta primary-cta--inline" id="empty-allow-partial">Show Closest Partial Matches</button>` : ''}
           <button type="button" class="quiet-btn" id="empty-all-eras">Show All Eras</button>
-          <button type="button" class="quiet-btn" id="empty-lower-rating">Set IMDb 7.0+</button>
+          <button type="button" class="quiet-btn" id="empty-lower-rating">Set IMDb 6.0+</button>
         </div>
       </div>
     `;
